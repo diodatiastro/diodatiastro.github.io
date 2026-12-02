@@ -13,7 +13,7 @@ Il principio di indeterminazione stabilisce che la posizione di una particella e
 
 [^planck]: La **costante di Planck** $h$ è la costante fondamentale della meccanica quantistica. Fu introdotta da Max Planck nel 1900 per spiegare lo spettro della radiazione di [corpo nero]({{< relref "/dizionario/corpo-nero/" >}}) e dal 2019 il suo valore è fissato per definizione in $h = 6{,}62607015 \times 10^{-34}\,\text{J\,s}$. La **costante di Planck ridotta** $\hbar$, che si legge "acca tagliato", è la stessa costante divisa per $2\pi$: $\hbar = h/2\pi \approx 1{,}0546 \times 10^{-34}\,\text{J\,s}$. Compare in quasi tutte le formule della meccanica quantistica, perché le onde si descrivono in modo naturale con gli angoli, misurati in radianti.
 
-## L'"imprecisione" di Heisenberg
+## Il nome
 
 Werner Heisenberg, che formulò il principio di indeterminazione nel 1927, in realtà non lo chiamò così. Parlò di **relazioni** e descrisse il limite soprattutto in termini di 'imprecisione'. Pochi mesi dopo il fisico americano Earle Hesse Kennard, che trascorreva un anno sabbatico in Europa, pubblicò sulla stessa rivista dell'articolo di Heisenberg, la tedesca *Zeitschrift für Physik*, uno studio in cui parlava di 'legge di indeterminazione'. Nel 1929 il termine 'principio' era già in uso: il fisico Howard Percy Robertson intitolò *The Uncertainty Principle* la [breve nota](https://journals.aps.org/pr/abstract/10.1103/PhysRev.34.163) con cui generalizzò la relazione.
 
