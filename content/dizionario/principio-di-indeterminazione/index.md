@@ -2,6 +2,7 @@
 title = "Principio di indeterminazione"
 description = "Il principio di indeterminazione stabilisce che la posizione e la quantità di moto di una particella non possono essere definite entrambe con precisione arbitraria: il prodotto delle loro indeterminazioni non può scendere sotto un valore minimo fissato dalla costante di Planck."
 date = "2026-12-02"
+anteprima = "immagini/anteprima-principio-di-indeterminazione.jpg"
 draft = false
 +++
 
