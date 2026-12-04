@@ -36,11 +36,9 @@ L 466.354286 303.737143
 z
 " clip-path="url(#p70c7dbc6b2)" style="fill: #f0a500; opacity: 0.15"/>
    </g>
+   <g id="asse_cono"><path d="M 342 542.88 L 342 303.737143" style="fill: none; stroke-dasharray: 5,4; stroke: #b07800; stroke-width: 1.5; opacity: 0.8"/></g>
    <g id="patch_3">
-    <path d="M 377.305348 474.985101 
-C 366.401325 469.315009 354.290144 466.354286 342 466.354286 
-C 329.709856 466.354286 317.598675 469.315009 306.694652 474.985101 
-" clip-path="url(#p70c7dbc6b2)" style="fill: none; stroke: #f0a500; stroke-width: 2.5; stroke-linejoin: miter"/>
+    <path d="M 342 466.354286 A 76.525714 76.525714 0 0 1 377.305348 474.985101" clip-path="url(#p70c7dbc6b2)" style="fill: none; stroke: #f0a500; stroke-width: 2.5; stroke-linejoin: miter"/>
    </g>
    <g id="line2d_1">
     <path d="M 342 542.88 
@@ -478,13 +476,13 @@ z
     <text style="font-size: 19px; font-family: Arial, Helvetica, 'DejaVu Sans', sans-serif; fill: #7b5ea7" transform="translate(31.114286 225.145937)">stesso punto</text>
    </g>
    <g id="text_4">
-    <text style="font-size: 26px; font-family: Arial, Helvetica, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #b07800" x="342" y="443.368192" transform="rotate(-0 342 443.368192)">α</text>
+    <text style="font-size: 26px; font-family: Arial, Helvetica, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #b07800" x="366" y="456" transform="rotate(-0 366 456)">α</text>
    </g>
    <g id="text_5">
-    <text style="font-size: 20px; font-family: Arial, Helvetica, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #b07800" x="143.511429" y="411.764665" transform="rotate(-0 143.511429 411.764665)">cono di</text>
+    <text style="font-size: 20px; font-family: Arial, Helvetica, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #b07800" x="143.511429" y="411.764665" transform="rotate(-0 143.511429 411.764665)">cono di luce</text>
    </g>
    <g id="text_6">
-    <text style="font-size: 20px; font-family: Arial, Helvetica, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #b07800" x="143.511429" y="435.199884" transform="rotate(-0 143.511429 435.199884)">apertura α</text>
+    <text style="font-size: 20px; font-family: Arial, Helvetica, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #b07800" x="143.511429" y="435.199884" transform="rotate(-0 143.511429 435.199884)">semiangolo α</text>
    </g>
    <g id="text_7">
     <text style="font-size: 22px; font-family: Arial, Helvetica, 'DejaVu Sans', sans-serif; text-anchor: start; fill: #e8735a" x="26.331429" y="506.506272" transform="rotate(-0 26.331429 506.506272)">fotone incidente</text>

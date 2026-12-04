@@ -4666,13 +4666,13 @@ L 898.42625 810.636562
     <text style="font-size: 20px; font-family: Arial, Helvetica, 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1d2a3a" x="254.066437" y="776.304021" transform="rotate(-0 254.066437 776.304021)">≈ 0,003 K</text>
    </g>
    <g id="text_28">
-    <text style="font-size: 20px; font-family: Arial, Helvetica, 'DejaVu Sans', sans-serif; text-anchor: start; fill: #7b5ea7" x="120.870456" y="721.368661" transform="rotate(-0 120.870456 721.368661)">larghezza naturale ≈ 100 MHz</text>
+    <text style="font-size: 20px; font-family: Arial, Helvetica, 'DejaVu Sans', sans-serif; text-anchor: start; fill: #7b5ea7" x="400" y="721.368661" transform="rotate(-0 400 721.368661)">larghezza naturale ≈ 100 MHz</text>
    </g>
    <g id="text_29">
-    <text style="font-size: 20px; font-family: Arial, Helvetica, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #e8735a" x="544.82625" y="559.600576" transform="rotate(-0 544.82625 559.600576)">allargamento termico</text>
+    <text style="font-size: 20px; font-family: Arial, Helvetica, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #e8735a" x="544.82625" y="559.600576" transform="rotate(-0 544.82625 559.600576)">allargamento Doppler</text>
    </g>
    <g id="text_30">
-    <text style="font-size: 22px; font-family: Arial, Helvetica, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #e8735a" x="500.62625" y="426.74788" transform="rotate(-0 500.62625 426.74788)">allargamento termico al variare della temperatura</text>
+    <text style="font-size: 22px; font-family: Arial, Helvetica, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #e8735a" x="500.62625" y="426.74788" transform="rotate(-0 500.62625 426.74788)">allargamento Doppler al variare della temperatura</text>
    </g>
   </g>
  </g>

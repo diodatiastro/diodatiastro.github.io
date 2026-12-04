@@ -21,3 +21,10 @@ other = "Copia link"
 
 [linkCopiato]
 other = "Link copiato"
+
+# Etichette dei box senza titolo (shortcode box)
+[boxDefinizione]
+other = "Definizione"
+
+[boxApprofondimento]
+other = "Approfondimento"

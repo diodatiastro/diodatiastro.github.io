@@ -1,7 +1,11 @@
 {{- $tipo := .Get "tipo" | default "approfondimento" -}}
+{{- /* L'id del box resta in italiano in tutte le lingue (box-definizione…), così i link
+     interni come #box-definizione funzionano anche nelle pagine tradotte;
+     l'etichetta visibile viene invece da i18n (boxDefinizione, boxApprofondimento). */ -}}
 {{- $etichette := dict "definizione" "Definizione" "approfondimento" "Approfondimento" -}}
-{{- $etichetta := .Get "titolo" | default (index $etichette $tipo) -}}
-{{- $baseId := printf "box-%s" ($etichetta | anchorize) -}}
+{{- $chiavi := dict "definizione" "boxDefinizione" "approfondimento" "boxApprofondimento" -}}
+{{- $etichetta := .Get "titolo" | default (i18n (index $chiavi $tipo)) | default (index $etichette $tipo) -}}
+{{- $baseId := printf "box-%s" (.Get "titolo" | default (index $etichette $tipo) | anchorize) -}}
 {{- $n := add (.Page.Store.Get $baseId | default 0) 1 -}}
 {{- .Page.Store.Set $baseId $n -}}
 {{- $id := $baseId -}}
