@@ -1,7 +1,7 @@
 +++
 title = "Uncertainty principle"
 description = "The uncertainty principle states that the position and the momentum of a particle cannot both be defined with arbitrary precision: the product of their uncertainties cannot fall below a minimum value set by the Planck constant."
-date = "2026-12-02"
+date = "2026-12-04"
 anteprima = "immagini/anteprima-principio-di-indeterminazione.jpg"
 draft = false
 +++
