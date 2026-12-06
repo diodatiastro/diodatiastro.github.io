@@ -1,7 +1,7 @@
 +++
 title = "Betelgeuse"
 subtitle = "The life and times of Orion's red supergiant"
-date = "2026-12-05"
+date = "2026-12-06"
 draft = false
 tags = ["red supergiant", "spectral type M1-M2Ia-Iab", "semiregular variable"]
 inEvidenza = false
