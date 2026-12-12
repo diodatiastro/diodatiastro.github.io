@@ -5,8 +5,6 @@ date = "2026-11-25"
 copertina = "immagini/wolf940b-rappresentazione-artistica.jpg"
 draft = false
 tags = ["nana bruna", "tipo spettrale T8.5", "metallicità", "compagna substellare", "sistema binario", "benchmark"]
-inEvidenza = true
-ordineEvidenza = 1
 +++
 
 {{< katex />}}
