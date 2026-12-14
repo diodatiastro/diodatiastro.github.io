@@ -156,8 +156,8 @@ La conferma decisiva arrivò poi nel 1998 e questa volta non fu più un'inferenz
 {{< figura 
 src="../immagini/magnetar.png" 
 width="" 
-alt="Rappresentazione artistica di una magnetar" 
-caption="Rappresentazione artistica di una magnetar. Crediti: Michele Diodati/ChatGPT"
+alt="Illustrazione di una magnetar" 
+caption="Illustrazione di una magnetar. Crediti: Michele Diodati/ChatGPT"
 >}}
 
 Il cerchio si chiuse, in un certo senso, proprio in quelle stesse settimane. Il 15 giugno 1998, appena un mese dopo la pubblicazione dei risultati di Kouveliotou su SGR 1806-20, lo strumento BATSE a bordo del *Compton Gamma-Ray Observatory* [registrò](http://www.cbat.eps.harvard.edu/iauc/06900/06944.html) una serie di brevi *burst* gamma molli provenienti da una posizione che non corrispondeva a nessuna sorgente ripetitiva nota: era la scoperta di **SGR 1627-41**, la prima *soft gamma repeater* individuata a partire dall'ormai lontano 1979, il quarto membro di una classe che fino ad allora ne contava solo tre.

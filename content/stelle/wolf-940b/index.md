@@ -140,8 +140,8 @@ Gli studi successivi hanno mostrato che la metallicità di Wolf 940A è meno cer
 {{< figura 
 src="immagini//wolf940b-rappresentazione-artistica.jpg" 
 width="" 
-alt="Una rappresentazione artistica del sistema binario Wolf 940" 
-caption="Una rappresentazione artistica del sistema binario: in primo piano la nana bruna Wolf 940B, in lontananza la nana rossa Wolf 940A. Crediti: Michele Diodati/Gemini"
+alt="Un'illustrazione del sistema binario Wolf 940" 
+caption="Un'illustrazione del sistema binario: in primo piano la nana bruna Wolf 940B, in lontananza la nana rossa Wolf 940A. Crediti: Michele Diodati/Gemini"
 >}}
 
 ## Un banco di prova non semplice per i modelli teorici

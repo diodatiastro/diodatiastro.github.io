@@ -4660,7 +4660,7 @@ L 898.42625 810.636562
 " style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_26">
-    <text style="font-size: 20px; font-family: Arial, Helvetica, 'DejaVu Sans', sans-serif; text-anchor: end; fill: #1d2a3a" x="783.415198" y="498.822801" transform="rotate(-0 783.415198 498.822801)">10 000 K: 176 GHz</text>
+    <text style="font-size: 20px; font-family: Arial, Helvetica, 'DejaVu Sans', sans-serif; text-anchor: end; fill: #1d2a3a" x="783.415198" y="498.822801" transform="rotate(-0 783.415198 498.822801)">10,000 K: 176 GHz</text>
    </g>
    <g id="text_27">
     <text style="font-size: 20px; font-family: Arial, Helvetica, 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1d2a3a" x="254.066437" y="776.304021" transform="rotate(-0 254.066437 776.304021)">≈ 0.003 K</text>

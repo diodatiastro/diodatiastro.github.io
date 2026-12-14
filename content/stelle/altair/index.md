@@ -210,8 +210,8 @@ Un ultimo aspetto degno di menzione riguarda l'**attività magnetica** di Altair
 {{< figura 
 src="immagini/altair12.jpg" 
 width="60%" 
-alt="Illustrazione artistica di Altair" 
-caption="Illustrazione artistica di Altair"
+alt="Illustrazione di Altair" 
+caption="Illustrazione di Altair. Crediti: Michele Diodati/Grok"
 >}}
 
 ## Una composizione chimica sorprendentemente normale

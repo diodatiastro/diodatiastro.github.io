@@ -28,7 +28,7 @@ Betelgeuse[^etim] is one of the easiest stars in the sky to recognize, thanks to
 
 ### A semiregular variable
 
-Known and admired since antiquity, it is one of the most observed and studied stars of all time. Photoelectric measurements of its brightness began about a century ago [^foto]. Far more reliable than purely visual observations, they have let astronomers reconstruct the star's cycles of variability in great detail. Betelgeuse is a **semiregular variable**, with complex oscillations produced by the overlap of at least three different periods: one of $\sim 200$ days, one of $\sim 400$ days, and a third of $\sim 2000\text{-}2200$ days, known as the LSP (long secondary period), often attributed to an unseen companion.
+Known and admired since antiquity, it is one of the most observed and studied stars of all time. Photoelectric measurements of its brightness began about a century ago [^foto]. Far more reliable than purely visual observations, they have let astronomers reconstruct the star's cycles of variability in great detail. Betelgeuse is a **semiregular variable**, with complex oscillations produced by the overlap of at least three different periods: one of $\sim 200$ days, one of $\sim 400$ days, and a third of $\sim 2{,}000\text{-}2{,}200$ days, known as the LSP (long secondary period), often attributed to an unseen companion.
 
 At maximum brightness, the red supergiant in Orion reaches a [visual magnitude]({{< relref "/dizionario/magnitudine-apparente/" >}}) of around $+0.3$. It is then the sixth or seventh brightest star in the sky. At minimum, its visual magnitude can sink to $+1.3$, which takes it out of the top twenty brightest stars visible to the naked eye.
 
@@ -47,7 +47,7 @@ caption="A photo taken on December 22, 2019. Betelgeuse looks clearly fainter th
 
 From mid-January 2020 onward, the red supergiant's fading began to slow, though it never stopped. At the end of the month, a new low [was recorded](http://www.astronomerstelegram.org/?read=13439), the lowest since instrumental measurements began. On January 30, Betelgeuse's visual magnitude had reached $+1.614$, practically equal to that of the blue star **Bellatrix** ($m_V = +1.62$), normally Orion's third-brightest star after Rigel and Betelgeuse itself.
 
-Compared with September 2019, the red supergiant had faded by about $1$ magnitude, which means it appeared $2.5$ times *fainter* than five months earlier. The drop from its maximum was even larger (about $1.3$ magnitudes). The observations also showed that it was getting *cooler*. Since September 2019, its [effective temperature]({{< relref "/dizionario/temperatura-efficace/" >}}) had fallen by $85$ kelvins, from $3650\,\text{K}$ to $3565\,\text{K}$.
+Compared with September 2019, the red supergiant had faded by about $1$ magnitude, which means it appeared $2.5$ times *fainter* than five months earlier. The drop from its maximum was even larger (about $1.3$ magnitudes). The observations also showed that it was getting *cooler*. Since September 2019, its [effective temperature]({{< relref "/dizionario/temperatura-efficace/" >}}) had fallen by $85$ kelvins, from $3{,}650\,\text{K}$ to $3{,}565\,\text{K}$.
 
 ### Searching for the cause
 
@@ -60,7 +60,7 @@ alt="Two photos showing the clear drop in Betelgeuse's brightness"
 caption="Two photos showing the clear drop in Betelgeuse's brightness. On the left, the red supergiant photographed in February 2016; on the right, the same star on December 31, 2019. The background stars are unchanged, while Betelgeuse is visibly fainter. Credit: Brian Ottum / EarthSky"
 >}}
 
-Many thought, and indeed hoped, that this sudden dimming was the prelude to Betelgeuse's supernova explosion. It is, after all, a massive, highly evolved star that we know has reached the final stages of its life. One day it will explode as a **Type II supernova**, for a while rivaling the full Moon and visible even in broad daylight. That fateful moment, however, is probably still far off. The most reliable predictions place it about $100\,000$ years in the future.
+Many thought, and indeed hoped, that this sudden dimming was the prelude to Betelgeuse's supernova explosion. It is, after all, a massive, highly evolved star that we know has reached the final stages of its life. One day it will explode as a **Type II supernova**, for a while rivaling the full Moon and visible even in broad daylight. That fateful moment, however, is probably still far off. The most reliable predictions place it about $100{,}000$ years in the future.
 
 Today, more than five years after Betelgeuse's Great Dimming, the picture astronomers have pieced together has become fairly solid, although a few details are still debated.
 
@@ -116,7 +116,7 @@ This parade of numbers only sharpens the initial question: how far away is Betel
 
 ### The difficult science of Betelgeuse's distance
 
-In August 1989, an Ariane 4 rocket carried the [Hipparcos satellite](http://www.esa.int/Our_Activities/Space_Science/Hipparcos_overview) of the European Space Agency (ESA) into orbit. Over its four-year mission, working above the distortions of Earth's atmosphere, Hipparcos made the most accurate astrometric observations up to that time, measuring the parallaxes and proper motions of almost $120\,000$ stars with high precision. The mission's scientific results were published in 1997. They gave Betelgeuse [^1] a parallax of $7.63\,\text{mas}$ (milliarcseconds). That angle corresponds to a distance of $131$ parsecs, or $427$ light-years (the value given by some of the sources quoted above).
+In August 1989, an Ariane 4 rocket carried the [Hipparcos satellite](http://www.esa.int/Our_Activities/Space_Science/Hipparcos_overview) of the European Space Agency (ESA) into orbit. Over its four-year mission, working above the distortions of Earth's atmosphere, Hipparcos made the most accurate astrometric observations up to that time, measuring the parallaxes and proper motions of almost $120{,}000$ stars with high precision. The mission's scientific results were published in 1997. They gave Betelgeuse [^1] a parallax of $7.63\,\text{mas}$ (milliarcseconds). That angle corresponds to a distance of $131$ parsecs, or $427$ light-years (the value given by some of the sources quoted above).
 
 Even taking that parallax at face value, we must also consider the **uncertainty** given in the Hipparcos catalog, $\pm1.64\, \text{mas}$ [^2]. Doing the math, we find that Betelgeuse could be anywhere between $108$ and $167$ parsecs away, that is, between $352$ and $544$ light-years: hardly a negligible difference.
 
@@ -128,7 +128,7 @@ caption="An image of Betelgeuse from the Digitized Sky Survey 2"
 
 Ten years later, in 2007, the Dutch astronomer Floor van Leeuwen published a [new version](https://www.cosmos.esa.int/web/hipparcos/hipparcos-2) of the Hipparcos catalog. Using a different method to reduce the satellite's raw data, he obtained parallaxes up to four times more precise than those in the first catalog. Betelgeuse's parallax was now smaller, $6.55\,\text{mas}$, and so was its uncertainty: $\pm0.83\,\text{mas}$. With this revision, the estimated distance of Betelgeuse became $153$ parsecs ($498$ light-years). But if we take the uncertainty into account, as we should, the supergiant could lie between $135$ and $175$ parsecs away, that is, between $442$ and $570$ light-years.
 
-At this point it seemed that Hipparcos had settled the long-standing question of Betelgeuse's distance. However, [a study published in _The Astronomical Journal_](http://iopscience.iop.org/article/10.1088/0004-6256/135/4/1430/meta) in April 2008 came up with a new estimate: about *two hundred light-years farther* than the original Hipparcos value. The new research combined the ESA satellite's data with radio data from a series of observations made at different epochs with the Very Large Array (VLA) of the National Radio Astronomy Observatory (NRAO). The three authors of the study, Harper, Brown, and Guinan, concluded:
+At this point it seemed that Hipparcos had settled the long-standing question of Betelgeuse's distance. However, [a study published in _The Astronomical Journal_](http://iopscience.iop.org/article/10.1088/0004-6256/135/4/1430/meta) in April 2008 came up with a new estimate: about *two hundred light-years farther* than the original Hipparcos value. The new research combined the ESA satellite's data with radio data from a series of observations made at different epochs with the Very Large Array (VLA) of the National Radio Astronomy Observatory (NRAO). The study's three authors, Harper, Brown, and Guinan, concluded:
 
 >Positions of Betelgeuse from high spatial resolution multiwavelength VLA observations have lead to a reduction in the parallax, and an increased distance, as compared to that measured by Hipparcos. (…) In a sense, the derived distance of $200$ pc is a balance between the $131$ pc Hipparcos distance and the radio which tends towards $250$ pc. Future new radio positions should lead to an improved astrometric solution.
 
@@ -209,12 +209,12 @@ Seen through Michelson and Pease's interferometer, then, the disk of Alpha Orion
 
 With hindsight, we can say that Michelson and Pease greatly underestimated Betelgeuse's true size, because the parallax angle they adopted, $18\,\text{mas}$, was much larger than the value measured by the Hipparcos satellite seventy years later. That angle gives a distance of $55$ parsecs, a mere $181$ light-years. This is only a quarter of [the distance now considered most reliable](https://iopscience.iop.org/article/10.3847/1538-3881/aa6ff9), $724$ light-years, which was obtained with technology far more advanced than anything available in Michelson and Pease's time.
 
-At $724$ light-years, an angular diameter of $47$ milliarcseconds corresponds to a linear diameter of $1.56$ billion $\text{km}$. Adding a further $17\%$ for limb darkening brings it to $1.83$ billion $\text{km}$: a truly colossal diameter, more than $1\,300$ times the Sun's!
+At $724$ light-years, an angular diameter of $47$ milliarcseconds corresponds to a linear diameter of $1.56$ billion $\text{km}$. Adding a further $17\%$ for limb darkening brings it to $1.83$ billion $\text{km}$: a truly colossal diameter, more than $1{,}300$ times the Sun's!
 
 {{< figura 
 src="immagini/orbite.jpg" 
-alt="Betelgeuse observed with the Atacama Large Millimeter/submillimeter Array (ALMA). In the millimeter continuum, the star is about $1\,400$ times larger than our Sun." 
-caption="Betelgeuse observed with the Atacama Large Millimeter/submillimeter Array (ALMA). In the millimeter continuum, the star is about $1\,400$ times larger than our Sun. Credit: ALMA (ESO/NAOJ/NRAO)/E. O'Gorman/P. Kervella"
+alt="Betelgeuse observed with the Atacama Large Millimeter/submillimeter Array (ALMA). In the millimeter continuum, the star is about $1{,}400$ times larger than our Sun." 
+caption="Betelgeuse observed with the Atacama Large Millimeter/submillimeter Array (ALMA). In the millimeter continuum, the star is about $1{,}400$ times larger than our Sun. Credit: ALMA (ESO/NAOJ/NRAO)/E. O'Gorman/P. Kervella"
 >}}
 
 If this was the red supergiant's diameter a century ago, how does it compare with the diameter derived from the most recent interferometric studies? A century may be next to nothing in a star's life, but Betelgeuse is a special case: it goes through pulsation cycles that change its size very quickly.
@@ -287,7 +287,7 @@ Betelgeuse, of course, remains under close watch. Observations with various inte
 | $43.15 \pm 0.50\,\text{mas}$     | [Montargès *et al.*, 2016](https://www.aanda.org/articles/aa/abs/2016/04/aa27028-15/aa27028-15.html) |
 
 
-If we take the $724$-light-year distance proposed by Harper and colleagues at face value, Betelgeuse's current angular diameter corresponds to a linear diameter of $1.44$ billion $\text{km}$, $1\,038$ times the Sun's. In the Sun's place, its photosphere would extend almost to Jupiter!
+If we take the $724$-light-year distance proposed by Harper and colleagues at face value, Betelgeuse's current angular diameter corresponds to a linear diameter of $1.44$ billion $\text{km}$, $1{,}038$ times the Sun's. In the Sun's place, its photosphere would extend almost to Jupiter!
 
 {{< figura 
 src="immagini/townes.jpg" 
@@ -308,7 +308,7 @@ Over recent decades, study after study has shown just how different from the Sun
 
 As early as 1990, Buscher, Haniff, Baldwin, and Warner [described](https://scixplorer.org/abs/1990MNRAS.245P...7B/abstract) a clearly asymmetric feature on Betelgeuse's photosphere, after observing the star with the $4.2\,\text{m}$ William Herschel Telescope, its aperture masked so that it worked as an interferometer:
 
-> We present high-resolution images of the M-supergiant Betelgeuse in 1989 February at wavelengths of $633$, $700$ and $710\,\text{nm}$, made using the non-redundant masking method. At all these wavelengths, there is **unambiguous evidence for an asymmetric feature on the surface of the star**, which contributes $10\text{-}15$ per cent of the total observed flux. This might be due to a close companion passing in front of the stellar disc or, more likely, to large-scale convection in the stellar atmosphere.
+> We present high-resolution images of the M-supergiant Betelgeuse in 1989 February at wavelengths of $633$, $700$ and $710\,\text{nm}$, made using the non-redundant masking method. At all these wavelengths, there is **unambiguous evidence for an asymmetric feature on the star's surface**, which contributes $10\text{-}15$ per cent of the total observed flux. This might be due to a close companion passing in front of the stellar disc or, more likely, to large-scale convection in the stellar atmosphere.
 
 In their conclusions, returning to the convection hypothesis, they added:
 
@@ -331,7 +331,7 @@ Betelgeuse was chosen for this historic observation not by chance or for sentime
 src="immagini/hubble.jpg" 
 width="60%"
 alt="The first direct image of the disk of a star other than the Sun, Betelgeuse, taken with the Hubble Space Telescope's Faint Object Camera on March 3, 1995." 
-caption="The first direct image of the disk of a star other than the Sun, Betelgeuse, taken with the Hubble Space Telescope's Faint Object Camera on March 3, 1995. Seen from Earth, the Moon's angular diameter is about $20\,000$ times that of the star's disk in the ultraviolet. Credit: Andrea Dupree (Harvard-Smithsonian CfA), Ronald Gilliland (STScI), NASA, ESA"
+caption="The first direct image of the disk of a star other than the Sun, Betelgeuse, taken with the Hubble Space Telescope's Faint Object Camera on March 3, 1995. Seen from Earth, the Moon's angular diameter is about $20{,}000$ times that of the star's disk in the ultraviolet. Credit: Andrea Dupree (Harvard-Smithsonian CfA), Ronald Gilliland (STScI), NASA, ESA"
 >}}
 
 Hubble revealed a very extended chromosphere around Betelgeuse: the star's disk measured in the ultraviolet was about twice as wide as in visible light, where we see the [photosphere]({{< relref "/dizionario/fotosfera/" >}}). The study's authors, Gilliland and Dupree, then turned their attention to what they called the Bright Region, clearly visible in the Hubble image:
@@ -365,7 +365,7 @@ Other studies have found the same asymmetry. Betelgeuse was observed, for exampl
 
 ### A hot spot wandering across the photosphere
 
-As the following image from that study shows, a gigantic bright "spot" appears on Betelgeuse's surface, offset from the physical center of the stellar disk. It is a hot spot that moves over time and hampers accurate measurement of the angular diameter. Its local temperature was about $1\,000\,\text{K}$ higher than the red supergiant's mean effective temperature.
+As the following image from that study shows, a gigantic bright "spot" appears on Betelgeuse's surface, offset from the physical center of the stellar disk. It is a hot spot that moves over time and hampers accurate measurement of the angular diameter. Its local temperature was about $1{,}000\,\text{K}$ higher than the red supergiant's mean effective temperature.
 
 {{< figura 
 src="immagini/pionier.jpg" 
@@ -374,7 +374,7 @@ alt="The bright spot, probably a huge convection cell, that appears on Betelgeus
 caption="The bright spot, probably a huge convection cell, that appears on Betelgeuse's photosphere in interferometric observations made with the PIONIER instrument on the VLTI. Credit: A&A, 588, A130"
 >}}
 
-The authors of the study interpreted the bright spot as the top of an enormous **convection cell** breaking through the stellar surface: a mass of hot, less dense plasma rising from the star's interior toward the photosphere. The solar photosphere, too, is covered with convection cells, known as [granules]({{< relref "/dizionario/fotosfera/" >}}#granulazione). But the structures visible on the Sun's surface are around $1\,000\text{-}1\,500\,\text{km}$ across: nothing like the monstrous bubble peering out from Betelgeuse's surface, roughly the size of Mars's orbit.
+The study's authors interpreted the bright spot as the top of an enormous **convection cell** breaking through the stellar surface: a mass of hot, less dense plasma rising from the star's interior toward the photosphere. The solar photosphere, too, is covered with convection cells, known as [granules]({{< relref "/dizionario/fotosfera/" >}}#granulazione). But the structures visible on the Sun's surface are around $1{,}000\text{-}1{,}500\,\text{km}$ across: nothing like the monstrous bubble peering out from Betelgeuse's surface, roughly the size of Mars's orbit.
 
 The red supergiant is like a pot that never stops boiling: it has no well-defined shape, because the great **bubbles** of plasma rising to its surface keep reshaping it. This marked asymmetry, in sharp contrast to the Sun's almost perfect roundness, appeared even more pronounced in observations with the ALMA interferometer, described in [another study](https://www.aanda.org/articles/aa/abs/2017/06/aa31171-17/aa31171-17.html) published in 2017 in _Astronomy & Astrophysics_.
 
@@ -391,13 +391,13 @@ caption="Betelgeuse observed at submillimeter wavelengths with the ALMA interfer
 
 ALMA imaged the red supergiant's **extended atmosphere**, the region beyond the photosphere that includes the chromosphere.
 
-The asymmetries are striking. One appears in the image as a bright spot in the upper-left quadrant. Another is the bulge that can be seen sticking out halfway up the disk, on the same side. Both features are about $1\,000\,\text{K}$ hotter than the mean temperature at $1.3$ stellar radii, which is $2\,760\,\text{K}$ (nearly $1\,000\,\text{K}$ lower than at the level of the photosphere).
+The asymmetries are striking. One appears in the image as a bright spot in the upper-left quadrant. Another is the bulge that can be seen sticking out halfway up the disk, on the same side. Both features are about $1{,}000\,\text{K}$ hotter than the mean temperature at $1.3$ stellar radii, which is $2{,}760\,\text{K}$ (nearly $1{,}000\,\text{K}$ lower than at the level of the photosphere).
 
-These two hot regions of the stellar atmosphere were interpreted as the effects of stronger local **magnetic activity**, driven by the gigantic convective motions that reach Betelgeuse's photosphere. Another interesting finding from the ALMA observation was the temperature **inversion** in the star's atmosphere. The temperature is $2\,760\,\text{K}$ at $1.3$ stellar radii, rises to $3\,600\,\text{K}$ (similar to the photosphere's) at $2$ stellar radii, and finally drops to $1\,400\,\text{K}$ at $6$ stellar radii.
+These two hot regions of the stellar atmosphere were interpreted as the effects of stronger local **magnetic activity**, driven by the gigantic convective motions that reach Betelgeuse's photosphere. Another interesting finding from the ALMA observation was the temperature **inversion** in the star's atmosphere. The temperature is $2{,}760\,\text{K}$ at $1.3$ stellar radii, rises to $3{,}600\,\text{K}$ (similar to the photosphere's) at $2$ stellar radii, and finally drops to $1{,}400\,\text{K}$ at $6$ stellar radii.
 
 Clearly, Betelgeuse's atmosphere is highly irregular. Its asymmetric structure and temperature inversion show that the physical processes shaping it are very different from those we see on the Sun.
 
-The diameter of Betelgeuse's extended atmosphere, as it appears in the ALMA image, is about $1\,400$ times the Sun's, just under $2$ billion $\text{km}$: enough, if the star took the Sun's place, to extend past Jupiter's orbit and about a third of the way to Saturn.
+The diameter of Betelgeuse's extended atmosphere, as it appears in the ALMA image, is about $1{,}400$ times the Sun's, just under $2$ billion $\text{km}$: enough, if the star took the Sun's place, to extend past Jupiter's orbit and about a third of the way to Saturn.
 
 ## Betelgeuse: smaller and closer than we thought
 
@@ -405,7 +405,7 @@ The diameter of Betelgeuse's extended atmosphere, as it appears in the ALMA imag
 A 2020 study recalculated all of Betelgeuse's parameters using three sets of astrophysical simulations. The red supergiant appears to be somewhat smaller than earlier calculations suggested, and somewhat closer too.
 {{% /box %}}
 
-Few stars have been studied as intensively as Orion's red supergiant. Yet despite [the roughly $1\,800$ scientific papers](http://simbad.u-strasbg.fr/simbad/sim-id?bibyear1=1850&bibyear2=%24currentYear&submit=Title%7CAbstract%7CKeyword&Ident=%40843879&Name=*+alf+Ori&bibdisplay=refsum#lab_bib) devoted to it since 1850, our knowledge of this magnificent star is still surprisingly imprecise. We have already seen how Betelgeuse's exact distance and radius have been the subject of a long series of estimates, with no consensus yet in sight.
+Few stars have been studied as intensively as Orion's red supergiant. Yet despite [the roughly $1{,}800$ scientific papers](http://simbad.u-strasbg.fr/simbad/sim-id?bibyear1=1850&bibyear2=%24currentYear&submit=Title%7CAbstract%7CKeyword&Ident=%40843879&Name=*+alf+Ori&bibdisplay=refsum#lab_bib) devoted to it since 1850, our knowledge of this magnificent star is still surprisingly imprecise. We have already seen how Betelgeuse's exact distance and radius have been the subject of a long series of estimates, with no consensus yet in sight.
 
 Among this broad and varied body of research is [a paper](https://iopscience.iop.org/article/10.3847/1538-4357/abb8db) published on October 13, 2020, in *The Astrophysical Journal* by Meridith Joyce and five coauthors, who presented one of the most comprehensive sets of astrophysical simulations ever devoted to Betelgeuse.
 
@@ -423,7 +423,7 @@ Among the study's most interesting results was a revision of two of the star's p
 
 Both pulsations are driven by the **κ (kappa) mechanism**, typical of giant and supergiant stars that have left the main sequence. In this mechanism, periodic variations in the opacity of the outer layers, together with changes in pressure and temperature, make those layers expand and contract. It is a kind of stellar "breathing," which observers see as regular swings in brightness and radial velocity.
 
-Betelgeuse also has a third period of variability, lasting $2050 \pm 460$ days, already identified in earlier studies and caused by something other than the κ mechanism. What that is remains unclear: it could be a cycle linked to the motion of convection cells rising to the stellar surface, or the result of interactions with an unseen binary companion (more on this later).
+Betelgeuse also has a third period of variability, lasting $2{,}050 \pm 460$ days, already identified in earlier studies and caused by something other than the κ mechanism. What that is remains unclear: it could be a cycle linked to the motion of convection cells rising to the stellar surface, or the result of interactions with an unseen binary companion (more on this later).
 
 ### Evolutionary stage
 
@@ -433,19 +433,19 @@ One of the most reliable results of the simulations described in the October 202
 
 The simulations also yielded estimates of Betelgeuse's **initial** and **current mass**. The former is between $18$ and $21$ solar masses, the latter between $16.5$ and $19$ solar masses [^8]. Of the current mass, about $6\text{-}7$ solar masses are in the helium core. These values broadly agree with those of earlier studies.
 
-As the table below shows, published estimates of Betelgeuse's **radius** range from $500$ to $1\,100$ solar radii. The asteroseismic simulations by Joyce and colleagues, however, placed a tighter constraint on the radius, which they estimated at $764$ solar radii, with an uncertainty of $+116$ and $-62$ solar radii at the $3\,\sigma$ level [^9]. Since the solar radius is $695\,700\,\text{km}$, $764$ solar radii correspond to $531.5$ million $\text{km}$, or $3.6$ times the mean distance between Earth and the Sun. In other words, with Betelgeuse at the center of the Solar System, our planet would lie deep inside the star, and so would Mars.
+As the table below shows, published estimates of Betelgeuse's **radius** range from $500$ to $1{,}100$ solar radii. The asteroseismic simulations by Joyce and colleagues, however, placed a tighter constraint on the radius, which they estimated at $764$ solar radii, with an uncertainty of $+116$ and $-62$ solar radii at the $3\,\sigma$ level [^9]. Since the solar radius is $695{,}700\,\text{km}$, $764$ solar radii correspond to $531.5$ million $\text{km}$, or $3.6$ times the mean distance between Earth and the Sun. In other words, with Betelgeuse at the center of the Solar System, our planet would lie deep inside the star, and so would Mars.
 
 The following table, from the same study, summarizes Betelgeuse's main stellar parameters: the first rows give values from earlier literature; the rest come from the new simulations.
 
 | Parameter                       | Value                                      | Notes                                                        | Source                                    |
 | ------------------------------- | ------------------------------------------ | ------------------------------------------------------------ | ----------------------------------------- |
-| effective temperature           | $3600 \pm 25\,\text{K}$                 | range extended to $\pm 200\,\text{K}$ for theoretical uncertainty | [Levesque and Massey, 2020](https://arxiv.org/abs/2002.10463)         |
+| effective temperature           | $3{,}600 \pm 25\,\text{K}$                 | range extended to $\pm 200\,\text{K}$ for theoretical uncertainty | [Levesque and Massey, 2020](https://arxiv.org/abs/2002.10463)         |
 | angular diameter                | $42.28 \pm 0.43\,\text{mas}$              | limb-darkened                                                 | [Montargès *et al.*, 2014](https://scixplorer.org/abs/2014A%26A...572A..17M/abstract)          |
-| radius, upper limit             | $\sim 1\,100\,R_{\odot}$                  | data collated from many sources                               | [Dolan *et al.*, 2016](https://iopscience.iop.org/article/10.3847/0004-637X/819/1/7)              |
+| radius, upper limit             | $\sim 1{,}100\,R_{\odot}$                  | data collated from many sources                               | [Dolan *et al.*, 2016](https://iopscience.iop.org/article/10.3847/0004-637X/819/1/7)              |
 | radius, lower limit             | $500\,R_{\odot}$                          | data collated from many sources                               | [Dolan *et al.*, 2016](https://iopscience.iop.org/article/10.3847/0004-637X/819/1/7)              |
 | distance                        | $197 \pm 45\,\text{pc}$                  | parallax adopted by Dolan *et al.* (2016)                     | [Harper *et al.*, 2008](http://iopscience.iop.org/article/10.1088/0004-6256/135/4/1430/meta)             |
 | period of variability           | $388 \pm 30$ days                         | dominant, higher frequency; likely fundamental mode           | [Kiss *et al.*, 2006](https://academic.oup.com/mnras/article/372/4/1721/1189711)               |
-| period of variability           | $2050 \pm 460$ days                       | lower frequency; likely LSP                                   | [Kiss *et al.*, 2006](https://academic.oup.com/mnras/article/372/4/1721/1189711)               |
+| period of variability           | $2{,}050 \pm 460$ days                       | lower frequency; likely LSP                                   | [Kiss *et al.*, 2006](https://academic.oup.com/mnras/article/372/4/1721/1189711)               |
 | period (fundamental mode)       | $416 \pm 24$ days                         | SMEI and $V$-band data; mode identified with GYRE             | [Joyce *et al.*, 2020](https://iopscience.iop.org/article/10.3847/1538-4357/abb8db)               |
 | period (first overtone)         | $185 \pm 14$ days                         | SMEI and $V$-band data; mode identified with GYRE             | [Joyce *et al.*, 2020](https://iopscience.iop.org/article/10.3847/1538-4357/abb8db)               |
 | period ratio                    | $0.445 \pm 0.041$                         | SMEI and $V$-band data                                        | [Joyce *et al.*, 2020](https://iopscience.iop.org/article/10.3847/1538-4357/abb8db)               |
@@ -463,7 +463,7 @@ The result was $5.95\,\text{mas}$, with an uncertainty of $+0.58$ and $-0.85\,\t
 
 ### Luminosity and rotation speed
 
-The new distance also allowed Joyce's team to update Betelgeuse's **luminosity** to $87\,000$ times that of the Sun [^11].
+The new distance also allowed Joyce's team to update Betelgeuse's **luminosity** to $87{,}000$ times that of the Sun [^11].
 
 One parameter, however, cannot be reconciled with any simulation or stellar model: the **rotation speed**. Spectroscopic data show Betelgeuse rotating at $5\,\text{km/s}$ or more, incredibly fast for a supergiant, which would normally be expected to spin at no more than $0.1\,\text{km/s}$. For now, the only plausible explanation is that the star spun up through a transfer of angular momentum when it merged with a hypothetical binary companion that the red supergiant **swallowed** whole.
 
@@ -473,14 +473,14 @@ Given its considerable mass, Betelgeuse's fate is already sealed: it will end in
 
 {{< figura 
 src="immagini/cas-a.jpg" 
-alt="Composite image (X-ray, visible, infrared, radio) of the supernova remnant Cassiopeia A, about $11\,000$ light-years from Earth." 
-caption="Composite image (X-ray, visible, infrared, radio) of the supernova remnant Cassiopeia A, about $11\,000$ light-years from Earth. Its spectrum shows that it was a Type IIb supernova, produced by the explosion of a massive star, probably a red supergiant with a helium core that had already lost most of its hydrogen envelope before exploding. Betelgeuse's explosion will leave a remnant like this one. Credit: NASA/DOE/Fermi LAT Collaboration, CXC/SAO/JPL-Caltech/Steward/O. Krause *et al.*, and NRAO/AUI"
+alt="Composite image (X-ray, visible, infrared, radio) of the supernova remnant Cassiopeia A, about $11{,}000$ light-years from Earth." 
+caption="Composite image (X-ray, visible, infrared, radio) of the supernova remnant Cassiopeia A, about $11{,}000$ light-years from Earth. Its spectrum shows that it was a Type IIb supernova, produced by the explosion of a massive star, probably a red supergiant with a helium core that had already lost most of its hydrogen envelope before exploding. Betelgeuse's explosion will leave a remnant like this one. Credit: NASA/DOE/Fermi LAT Collaboration, CXC/SAO/JPL-Caltech/Steward/O. Krause *et al.*, and NRAO/AUI"
 >}}
 
 ## Live fast, die young
 
 {{% box tipo="approfondimento" titolo="In brief" menu="no" %}} 
-Betelgeuse is in the final stages of its life. At some point we cannot predict with certainty, the supergiant will blow itself apart in a supernova explosion, leaving behind only a tiny, ultradense neutron star. While we wait for that great celestial show, many questions remain unanswered. One concerns Betelgeuse's high rotation speed, which a team of researchers has tried to explain with an intriguing hypothesis: an act of stellar cannibalism about $100\,000$ years ago.
+Betelgeuse is in the final stages of its life. At some point we cannot predict with certainty, the supergiant will blow itself apart in a supernova explosion, leaving behind only a tiny, ultradense neutron star. While we wait for that great celestial show, many questions remain unanswered. One concerns Betelgeuse's high rotation speed, which a team of researchers has tried to explain with an intriguing hypothesis: an act of stellar cannibalism about $100{,}000$ years ago.
 {{% /box %}}
 
 ### Betelgeuse's physical parameters
@@ -510,8 +510,8 @@ Here are the **main parameters** of Betelgeuse given in that study:
 | distance              | $197 \pm 45\,\text{pc}$                                                            |
 | radial velocity       | $21.91 \pm 0.51\,\text{km/s}$                                                      |
 | diameter              | $887 \pm 203$ solar diameters, or $(1.23 \pm 0.28)\times10^{9}\,\text{km}$         |
-| luminosity            | $125\,900\,L_{\odot}$  ($4.845\times10^{31}\,\text{W}$ ) [^12]                      |
-| effective temperature | $3500 \pm 200\,\text{K}$                                                           |
+| luminosity            | $125{,}900\,L_{\odot}$  ($4.845\times10^{31}\,\text{W}$ ) [^12]                      |
+| effective temperature | $3{,}500 \pm 200\,\text{K}$                                                           |
 | rotation speed        | $5\,\text{km/s}$  (inclination angle: $20°$)                                       |
 | rotation period       | $8.4$ years                                                                        |
 | composition           | $70\%$ hydrogen, $28\%$ helium, $2.4\%$ other elements                             |
@@ -521,7 +521,7 @@ Here are the **main parameters** of Betelgeuse given in that study:
 | age                   | $8\text{-}8.5$ million years                                                       |
 | expected fate         | Type II-P supernova                                                                |
 
-What stands out most in this table is the luminosity derived by Dolan's team, about $126\,000\, L_{\odot}$, much higher than the $87\,000$ times solar found in the October 2020 study by Joyce and colleagues. It is yet another sign of how uncertain, and how changeable, our knowledge remains, even for a star as bright as Betelgeuse.
+What stands out most in this table is the luminosity derived by Dolan's team, about $126{,}000\, L_{\odot}$, much higher than the $87{,}000$ times solar found in the October 2020 study by Joyce and colleagues. It is yet another sign of how uncertain, and how changeable, our knowledge remains, even for a star as bright as Betelgeuse.
 
 {{< figura 
 src="immagini/dr1.jpg" 
@@ -529,7 +529,7 @@ alt="Betelgeuse in an image from the Pan-STARRS DR1 survey."
 caption="Betelgeuse in an image from the Pan-STARRS DR1 survey. The field shown measures about $7.3$ by $6.7$ arcminutes. The star's disk, too small to see at the exact center of the image, covers only about $8$ billionths of the area observed. Yet Betelgeuse is so bright that it completely saturates the camera's sensors, hiding the background stars and turning the image into a kind of abstract painting."
 >}}
 
-Whatever the exact values, the parameters in the table above give us a sense of what kind of "monster" Betelgeuse is. With a diameter of $1$ to $1.5$ billion kilometers, the red supergiant would extend almost to the orbit of Jupiter if it took the Sun's place. It is also more than $125\,000$ times as luminous as the Sun: to receive the same amount of radiation it now gets from the Sun, Earth would have to be about $53$ billion kilometers from the star, some $355$ astronomical units [^13].
+Whatever the exact values, the parameters in the table above give us a sense of what kind of "monster" Betelgeuse is. With a diameter of $1$ to $1.5$ billion kilometers, the red supergiant would extend almost to the orbit of Jupiter if it took the Sun's place. It is also more than $125{,}000$ times as luminous as the Sun: to receive the same amount of radiation it now gets from the Sun, Earth would have to be about $53$ billion kilometers from the star, some $355$ astronomical units [^13].
 
 Betelgeuse's mass-loss rate is just as impressive: about eight orders of magnitude greater than the Sun's. Through its stellar wind, the red supergiant sheds about $2$ millionths of a solar mass per year. Put that way, it may sound negligible, but two millionths of a solar mass is just under $4\times10^{24}\,\text{kg}$, or $66\%$ of the mass of our planet. In just three years, then, Betelgeuse loses as much matter as two Earths into circumstellar space!
 
@@ -543,7 +543,7 @@ caption="Betelgeuse in an infrared image taken by the 2MASS survey. The field of
 
 ### The end of Betelgeuse
 
-Large amounts of carbon and oxygen, the products of helium fusion, are building up in Betelgeuse's core. According to stellar evolution models, **carbon** and **oxygen** currently make up $40\text{-}50\%$ of the core's mass and occupy its innermost part, amounting to about three solar masses. Here the density has reached $1\,000\,\text{g/cm}^3$, compared with $150\,\text{g/cm}^3$ at the center of the Sun. The core temperature is on the order of $100$ million $\text{K}$, compared with $15.6$ million $\text{K}$ in the solar core.
+Large amounts of carbon and oxygen, the products of helium fusion, are building up in Betelgeuse's core. According to stellar evolution models, **carbon** and **oxygen** currently make up $40\text{-}50\%$ of the core's mass and occupy its innermost part, amounting to about three solar masses. Here the density has reached $1{,}000\,\text{g/cm}^3$, compared with $150\,\text{g/cm}^3$ at the center of the Sun. The core temperature is on the order of $100$ million $\text{K}$, compared with $15.6$ million $\text{K}$ in the solar core.
 
 The outer region of the core holds the remaining **helium**, which accounts for another **three** solar masses. Once this helium too has been used up and converted into carbon and oxygen, Betelgeuse will truly be on the brink. A brief period will then begin, lasting a few thousand years at most, in which the enormous pressure and temperature of the core will ignite the fusion of **carbon**, then **neon**, **oxygen**, and finally **silicon**.
 
@@ -561,7 +561,7 @@ caption="One day a supernova explosion will tear Betelgeuse apart, creating an i
 
 The shock wave will travel far more slowly than the radiation, reaching the Solar System only $6$ million years after the explosion. Plasma particles from Betelgeuse will then compress the **heliosphere**, but they will not be able to push their way through to Earth: calculations show that they will reach a stagnation point with the solar wind at about $2.5$ astronomical units from the Sun, well beyond Earth's orbit.
 
-Betelgeuse's violent end, then, _will pose no danger_ to life on our planet. Seen from here, it will simply be a magnificent celestial show and an extraordinary opportunity for astronomers of a fairly distant future. Distant, because the explosion does not seem imminent at all, despite the sudden dimming of late 2019 and early 2020. According to Dolan and colleagues, the red supergiant will explode in about $100\,000$ years, give or take a few thousand years. Bad news for anyone hoping to see it in their lifetime, but in astronomical terms $100\,000$ years is the blink of an eye.
+Betelgeuse's violent end, then, _will pose no danger_ to life on our planet. Seen from here, it will simply be a magnificent celestial show and an extraordinary opportunity for astronomers of a fairly distant future. Distant, because the explosion does not seem imminent at all, despite the sudden dimming of late 2019 and early 2020. According to Dolan and colleagues, the red supergiant will explode in about $100{,}000$ years, give or take a few thousand years. Bad news for anyone hoping to see it in their lifetime, but in astronomical terms $100{,}000$ years is the blink of an eye.
 
 {{< figura 
 src="immagini/supernova.jpg" 
@@ -597,14 +597,14 @@ Yet another possibility is that we are seeing Betelgeuse right in the middle of 
 src="immagini/inclinazione.jpg" 
 width="75%"
 alt="The inclination and direction of Betelgeuse's rotation as seen by an observer on Earth. The data come from spectroscopic observations made with the Hubble Space Telescope in March 1995." 
-caption="The inclination and direction of Betelgeuse's rotation as seen by an observer on Earth. The data come from spectroscopic observations made with the Hubble Space Telescope in March 1995. Assuming an inclination of $20^{\circ}$, the authors of the study calculated that Betelgeuse rotates at $14.6\,\text{km/s}$ at its equator. For the star's ultraviolet radius of $1\,750$ solar radii, about $2.25$ times its radius in visible light, this corresponded to a rotation period of $17$ years. Credit: The Astronomical Journal, 116, 5, pp. 2501–2512"
+caption="The inclination and direction of Betelgeuse's rotation as seen by an observer on Earth. The data come from spectroscopic observations made with the Hubble Space Telescope in March 1995. Assuming an inclination of $20^{\circ}$, the study's authors calculated that Betelgeuse rotates at $14.6\,\text{km/s}$ at its equator. For the star's ultraviolet radius of $1{,}750$ solar radii, about $2.25$ times its radius in visible light, this corresponded to a rotation period of $17$ years. Credit: The Astronomical Journal, 116, 5, pp. 2501–2512"
 >}}
 
 ### A note on the rotation speed
 
 Attentive readers will have noticed that Betelgeuse's rotation period comes up several times in this story, with very different values: $8.4$ years in Dolan's table, $17$ years in the estimates based on Hubble's 1995 observations, and $36 \pm 8$ years according to Kervella and colleagues.
 
-The rotation period is never measured directly. It is derived from $P = 2\pi R / v_{eq}$, which combines the star's radius $R$ and its equatorial velocity $v_{eq}$, two of the most uncertain parameters in the whole study of Betelgeuse (as we have seen, the radius alone ranges from $500$ to more than $1\,100$ solar radii, depending on the study).
+The rotation period is never measured directly. It is derived from $P = 2\pi R / v_{eq}$, which combines the star's radius $R$ and its equatorial velocity $v_{eq}$, two of the most uncertain parameters in the whole study of Betelgeuse (as we have seen, the radius alone ranges from $500$ to more than $1{,}100$ solar radii, depending on the study).
 
 To complicate matters further, the equatorial velocity is rarely measured outright either. Classical spectroscopy gives only the component projected along the line of sight, $v \sin i$, and recovering the true equatorial velocity requires an assumed inclination $i$ for the rotation axis, which varies from one study to the next.
 
@@ -629,9 +629,9 @@ alt="The bow shock ahead of Betelgeuse as it plows through the interstellar medi
 caption="The bow shock ahead of Betelgeuse as it plows through the interstellar medium. Credit: ESA/Herschel/PACS/L. Decin *et al.*"
 >}}
 
-The arc has so far been interpreted as a **bow shock** produced by Betelgeuse's **stellar wind**, which compresses the gas and dust of the interstellar medium as the star plows along its Galactic orbit. Wheeler, however, proposed an alternative: the arc could instead be the visible aftermath of the supergiant's "meal" of an unlucky binary companion. In other words, the arc would be made of material from the outer stellar layers blasted away during the merger, which would since have traveled out to where Herschel observed it. Assuming an ejection speed of about $10\,\text{km/s}$, the arc of debris would be where it is now if the two stars had merged about $100\,000$ years ago.
+The arc has so far been interpreted as a **bow shock** produced by Betelgeuse's **stellar wind**, which compresses the gas and dust of the interstellar medium as the star plows along its Galactic orbit. Wheeler, however, proposed an alternative: the arc could instead be the visible aftermath of the supergiant's "meal" of an unlucky binary companion. In other words, the arc would be made of material from the outer stellar layers blasted away during the merger, which would since have traveled out to where Herschel observed it. Assuming an ejection speed of about $10\,\text{km/s}$, the arc of debris would be where it is now if the two stars had merged about $100{,}000$ years ago.
 
-Inside the arc visible on the left, the image also shows a ring of material only $4$ arcminutes from Betelgeuse. If this inner ring were instead the remains of the hypothetical stellar feast, the merger would have happened much more recently, only $24\,000$ years ago.
+Inside the arc visible on the left, the image also shows a ring of material only $4$ arcminutes from Betelgeuse. If this inner ring were instead the remains of the hypothetical stellar feast, the merger would have happened much more recently, only $24{,}000$ years ago.
 
 {{< figura 
 src="immagini/cannibale.gif" 
@@ -652,7 +652,7 @@ Betelgeuse had been suspected of having a binary companion for many years, but n
 
 ### Two stars or three?
 
-Before turning to Betelgeuse's candidate companion, it is worth clarifying how the **stellar cannibalism** hypothesis described above relates to the companion discussed in this section. The swallowed star and this companion are not the same object, and the two hypotheses should not be confused. Wheeler and colleagues envisaged a third star, of roughly solar mass, engulfed by Betelgeuse and merged with it about $100\,000$ years ago, an event that by definition would have left no surviving companion.
+Before turning to Betelgeuse's candidate companion, it is worth clarifying how the **stellar cannibalism** hypothesis described above relates to the companion discussed in this section. The swallowed star and this companion are not the same object, and the two hypotheses should not be confused. Wheeler and colleagues envisaged a third star, of roughly solar mass, engulfed by Betelgeuse and merged with it about $100{,}000$ years ago, an event that by definition would have left no surviving companion.
 
 Betelgeuse B, the candidate companion recently imaged close to the supergiant, is by contrast a real, observed object, thought to have an orbital period of about six years, with a mass well above the one Wheeler assumed for the "devoured" star. The two scenarios therefore remain logically distinct, and in principle they could even coexist: an initially triple system, in which one component was swallowed while another survives to this day, is not impossible.
 
@@ -675,7 +675,7 @@ caption="A false-color plot showing Betelgeuse at the center and the position of
 
 ### Clearer, almost undeniable evidence
 
-The hypothetical companion's maximum elongation had been predicted for December 2024 from an analysis of the LSP (long secondary period), a cycle of variability lasting more than $2\,000$ days that is hard to explain by processes inside the star.
+The hypothetical companion's maximum elongation had been predicted for December 2024 from an analysis of the LSP (long secondary period), a cycle of variability lasting more than $2{,}000$ days that is hard to explain by processes inside the star.
 
 Maximum elongation, when an orbiting companion appears farthest from its primary as seen from Earth, is the best moment to look: with a star as dazzling as Betelgeuse, a wider separation makes it easier to block the glare and improves the chances of catching the companion's own light. Other research teams therefore prepared to use that observing window to capture a direct image of the companion.
 
@@ -683,13 +683,13 @@ With this in mind, Miguel Montargès and colleagues observed Betelgeuse on the n
 
 The [study](https://www.aanda.org/articles/aa/full_html/2026/07/aa61023-26/aa61023-26.html) reporting the results, published in July 2026 in *Astronomy & Astrophysics*, explicitly refers to images of Betelgeuse's *candidate* companion. In scientific parlance, this means that a star close to the supergiant has definitely been observed, but we do not yet know whether it merely lies along the same line of sight or is gravitationally bound to Betelgeuse.
 
-To settle the question, as the authors of the study explain, we will have to wait until the companion has moved to the other side of Betelgeuse, so that its orbital parameters can be reconstructed.
+To settle the question, as the study's authors explain, we will have to wait until the companion has moved to the other side of Betelgeuse, so that its orbital parameters can be reconstructed.
 
 ### Betelgeuse B
 
 What can be said for now is that, after painstaking image processing to subtract Betelgeuse's dazzling light, a star provisionally called **Betelgeuse B** has been clearly seen at $52.32 \pm 0.18\,\text{mas}$ from the supergiant, at a position angle of $117.12 \pm 0.60^{\circ}$. Nor is it an insignificant star. Its mass is estimated at between $2.6$ and $3.1\,M_{\odot}$, and it has been tentatively classified as spectral type B8.5V to B9.5V, typical of hot stars tens of times more luminous than the Sun. If it formed at the same time as Betelgeuse, it is a young star that has only recently reached the main sequence. Curiously, this newcomer has already received an official name, **Siwarha**, which echoes the etymology[^siwarha] of its big "sister."
 
-Assuming a distance of $168$ parsecs, in line with Joyce's 2020 study cited above, Betelgeuse B, or Siwarha, would lie at a projected separation (measured on the plane of the sky) of about $8.80$ astronomical units from the supergiant, slightly less than Saturn's distance from the Sun. If its orbital period matches Betelgeuse's roughly $2\,200$-day cycle of variability, it is $6.02$ years.
+Assuming a distance of $168$ parsecs, in line with Joyce's 2020 study cited above, Betelgeuse B, or Siwarha, would lie at a projected separation (measured on the plane of the sky) of about $8.80$ astronomical units from the supergiant, slightly less than Saturn's distance from the Sun. If its orbital period matches Betelgeuse's roughly $2{,}200$-day cycle of variability, it is $6.02$ years.
 
 {{< figura 
 src="immagini/bet-b.jpg" 
@@ -764,15 +764,15 @@ caption="The constellation Orion in a DSS2 image. Betelgeuse is the bright orang
 
 [^7]: Helium produced by hydrogen fusion, which powered Betelgeuse during its main-sequence phase, now long over.
 
-[^8]: One solar mass is $1.989\times10^{30}\,\text{kg}$, roughly $333\,000$ times the mass of Earth.
+[^8]: One solar mass is $1.989\times10^{30}\,\text{kg}$, roughly $333{,}000$ times the mass of Earth.
 
 [^9]: In other words, according to these authors, Betelgeuse's radius most probably lies between $702$ and $880$ solar radii.
 
 [^10]: $168$ parsecs is $548$ light-years (or $5.184\times 10^{15}\,\text{km}$).
 
-[^11]: The exact value given in the study is $\log_{10}(L/L_{\odot}) = 4.94$, that is, $87\,096$ solar luminosities. Since one solar luminosity is $3.83\times10^{26}$ watts, Betelgeuse's luminosity is about $3.33\times 10^{31}$ watts ($33\,300$ billion billion billion watts).
+[^11]: The exact value given in the study is $\log_{10}(L/L_{\odot}) = 4.94$, that is, $87{,}096$ solar luminosities. Since one solar luminosity is $3.83\times10^{26}$ watts, Betelgeuse's luminosity is about $3.33\times 10^{31}$ watts ($33{,}300$ billion billion billion watts).
 
-[^12]: The value of $125\,900$ solar luminosities is based on the $197$-parsec distance adopted by Dolan's team. If Betelgeuse were farther away, specifically $222$ parsecs as argued by Harper and colleagues in the 2017 study cited earlier, its luminosity would be correspondingly higher. We can work out how much more luminous the star would be, starting from the radiative flux that reaches Earth. This flux is $1.15\times 10^{-11}\,\text{W/cm}^2$, according to Mike Edmunds in [a 1997 article](https://academic.oup.com/astrogeo/article/38/6/27/194843) in _Astronomy & Geophysics_. Assuming the radiation is emitted isotropically, that is, with the same intensity in all directions, we multiply this flux by the area of a sphere with a radius of $222$ parsecs, Harper's distance. This area is $5.897\times 10^{42}\,\text{cm}^2$. Multiplying gives the total power emitted by Betelgeuse: $6.78\times 10^{31}\,\text{W}$. Dividing this value by the solar luminosity, $3.83\times10^{26}\,\text{W}$, finally gives the luminosity updated to the new distance: about $177\,000$ solar luminosities. If we instead scale Dolan's value directly by the square of the ratio of the two distances, $125\,900 \times (222/197)^2$, we get about $160\,000$ solar luminosities. The difference lies in the starting flux: at a distance of $197$ parsecs, Dolan's luminosity corresponds to a flux of about $1.04\times 10^{-11}\,\text{W/cm}^2$, some $10\%$ lower than the value reported by Edmunds.
+[^12]: The value of $125{,}900$ solar luminosities is based on the $197$-parsec distance adopted by Dolan's team. If Betelgeuse were farther away, specifically $222$ parsecs as argued by Harper and colleagues in the 2017 study cited earlier, its luminosity would be correspondingly higher. We can work out how much more luminous the star would be, starting from the radiative flux that reaches Earth. This flux is $1.15\times 10^{-11}\,\text{W/cm}^2$, according to Mike Edmunds in [a 1997 article](https://academic.oup.com/astrogeo/article/38/6/27/194843) in _Astronomy & Geophysics_. Assuming the radiation is emitted isotropically, that is, with the same intensity in all directions, we multiply this flux by the area of a sphere with a radius of $222$ parsecs, Harper's distance. This area is $5.897\times 10^{42}\,\text{cm}^2$. Multiplying gives the total power emitted by Betelgeuse: $6.78\times 10^{31}\,\text{W}$. Dividing this value by the solar luminosity, $3.83\times10^{26}\,\text{W}$, finally gives the luminosity updated to the new distance: about $177{,}000$ solar luminosities. If we instead scale Dolan's value directly by the square of the ratio of the two distances, $125{,}900 \times (222/197)^2$, we get about $160{,}000$ solar luminosities. The difference lies in the starting flux: at a distance of $197$ parsecs, Dolan's luminosity corresponds to a flux of about $1.04\times 10^{-11}\,\text{W/cm}^2$, some $10\%$ lower than the value reported by Edmunds.
 
 [^13]: An [astronomical unit]({{< relref "/dizionario/unita-astronomica/" >}}) is just under $150$ million kilometers, the mean distance between Earth and the Sun.
 

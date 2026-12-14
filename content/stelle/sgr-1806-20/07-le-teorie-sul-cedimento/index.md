@@ -34,8 +34,8 @@ dove $\theta_{\text{max}}$ è lo sforzo di rottura e $B_{\text{P,15}}$ il campo 
 {{< figura 
 src="../immagini/magnetar2.png" 
 width="" 
-alt="Rappresentazione artistica di una magnetar con fratture crostali" 
-caption="Rappresentazione artistica di una magnetar con fratture crostali. Crediti: Michele Diodati/Qwen3.8"
+alt="Illustrazione di una magnetar con fratture crostali" 
+caption="Illustrazione di una magnetar con fratture crostali. Crediti: Michele Diodati/Qwen3.8"
 >}}
 
 ## Una frattura crostale di 5 km (2005)

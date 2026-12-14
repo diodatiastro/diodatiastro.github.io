@@ -13,7 +13,7 @@ tags = ["variabile Cefeide", "sistema multiplo", "tipo spettrale F7 Ib", "superg
 src="immagini/gemini-polaris-periastro.jpg" 
 width="" 
 alt="La Stella Polare e la sua compagna Polaris Ab" 
-caption="Rappresentazione artistica della Stella Polare, a sinistra, e della sua compagna Polaris Ab, una stella molto più piccola e meno massiccia. Un immaginario arco di plasma congiunge le due stelle, che, al punto più vicino dell'orbita, sono separate da una distanza poco maggiore di quella di Giove dal Sole. Crediti: Michele Diodati/Gemini"
+caption="Illustrazione della Stella Polare, a sinistra, e della sua compagna Polaris Ab, una stella molto più piccola e meno massiccia. Un immaginario arco di plasma congiunge le due stelle, che, al punto più vicino dell'orbita, sono separate da una distanza poco maggiore di quella di Giove dal Sole. Crediti: Michele Diodati/Gemini"
 >}}
 
 {{% box tipo="definizione" titolo="La Stella Polare in breve" %}} 
@@ -304,8 +304,8 @@ Incostante nel cielo, dove scivola lentamente lungo il cerchio tracciato dall’
 {{< figura 
 src="immagini/grok-polaris.jpg" 
 width="" 
-alt="Rappresentazione artistica di Polaris e della sua compagna Polaris Ab" 
-caption="Rappresentazione artistica di Polaris e della sua compagna Polaris Ab. Crediti: Michele Diodati/Grok"
+alt="Illustrazione di Polaris e della sua compagna Polaris Ab" 
+caption="Illustrazione di Polaris e della sua compagna Polaris Ab. Crediti: Michele Diodati/Grok"
 >}}
 
 ## Appendici

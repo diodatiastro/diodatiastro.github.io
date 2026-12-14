@@ -205,7 +205,7 @@ $$
 \Delta p = \frac{\hbar}{2\,\Delta x} = \frac{1.0546 \times 10^{-34}\,\text{J\,s}}{2 \times 10^{-6}\,\text{m}} = 5.27 \times 10^{-29}\,\text{kg\,m/s}
 $$
 
-To get the uncertainty in velocity, it is enough to divide by the mass, since $p = mv$. A spherical dust grain one micrometer in diameter, with a density of $2\,000\,\text{kg/m}^3$, has a mass of about $1.05 \times 10^{-15}\,\text{kg}$:
+To get the uncertainty in velocity, it is enough to divide by the mass, since $p = mv$. A spherical dust grain one micrometer in diameter, with a density of $2{,}000\,\text{kg/m}^3$, has a mass of about $1.05 \times 10^{-15}\,\text{kg}$:
 
 $$
 \Delta v = \frac{\Delta p}{m} = \frac{5.27 \times 10^{-29}\,\text{kg\,m/s}}{1.05 \times 10^{-15}\,\text{kg}} = 5.0 \times 10^{-14}\,\text{m/s}
@@ -324,7 +324,7 @@ $$
 
 The reason is the relation $E = h\nu$: energy is proportional to frequency, so $\Gamma/E = h\,\Delta\nu/(h\,\nu) = \Delta\nu/\nu$, because the Planck constant cancels out.
 
-The natural linewidth is tiny even compared with the other effects at work in a star. In a stellar atmosphere at $10\,000\,\text{K}$, hydrogen atoms move in all directions, and the Doppler effect[^doppler] shifts the wavelength of each photon by a different amount. The full width at half maximum of a line broadened in this way depends on how the velocities of the atoms along the line of sight are distributed. These velocities follow a Gaussian, whose full width at half maximum is $v = \sqrt{8 \ln 2\; k_B T / m_H}$, where $k_B$ is the Boltzmann constant[^boltzmann], $m_H$ the mass of the hydrogen atom, and $\ln 2 \approx 0.693$ the natural logarithm of $2$, a factor that comes from calculating the width at half maximum:
+The natural linewidth is tiny even compared with the other effects at work in a star. In a stellar atmosphere at $10{,}000\,\text{K}$, hydrogen atoms move in all directions, and the Doppler effect[^doppler] shifts the wavelength of each photon by a different amount. The full width at half maximum of a line broadened in this way depends on how the velocities of the atoms along the line of sight are distributed. These velocities follow a Gaussian, whose full width at half maximum is $v = \sqrt{8 \ln 2\; k_B T / m_H}$, where $k_B$ is the Boltzmann constant[^boltzmann], $m_H$ the mass of the hydrogen atom, and $\ln 2 \approx 0.693$ the natural logarithm of $2$, a factor that comes from calculating the width at half maximum:
 
 $$
 v = \sqrt{\frac{8 \times 0.693 \times 1.381 \times 10^{-23}\,\text{J/K} \times 10^{4}\,\text{K}}{1.674 \times 10^{-27}\,\text{kg}}} = 2.14 \times 10^{4}\,\text{m/s}
@@ -340,10 +340,10 @@ $$
 
 [^boltzmann]: The **Boltzmann constant** $k_B$ bridges temperature and energy. It is measured in joules per kelvin ($\text{J/K}$) and acts as a conversion factor: multiplied by an absolute temperature, it turns it into an energy. The product $k_B T$ gives the order of magnitude of the kinetic energy of a particle in a gas at temperature $T$. Since 2019 its value has been fixed by definition at $k_B = 1.380649 \times 10^{-23}\,\text{J/K}$.
 
-Thermal motion broadens the line about $1\,800$ times more than the uncertainty principle does. The velocity $v$ scales as the square root of the temperature, so the Doppler width also scales as $\sqrt{T}$: as the gas cools, the line narrows. To find the temperature at which the Doppler width drops to the natural linewidth, it is enough to multiply $10\,000\,\text{K}$ by the square of the ratio between the two widths:
+Thermal motion broadens the line about $1{,}800$ times more than the uncertainty principle does. The velocity $v$ scales as the square root of the temperature, so the Doppler width also scales as $\sqrt{T}$: as the gas cools, the line narrows. To find the temperature at which the Doppler width drops to the natural linewidth, it is enough to multiply $10{,}000\,\text{K}$ by the square of the ratio between the two widths:
 
 $$
-T = 10\,000\,\text{K} \times \left(\frac{4.92 \times 10^{-15}\,\text{m}}{8.67 \times 10^{-12}\,\text{m}}\right)^2 = 3.2 \times 10^{-3}\,\text{K}
+T = 10{,}000\,\text{K} \times \left(\frac{4.92 \times 10^{-15}\,\text{m}}{8.67 \times 10^{-12}\,\text{m}}\right)^2 = 3.2 \times 10^{-3}\,\text{K}
 $$
 
 that is, about three thousandths of a kelvin, a temperature far lower than that of any astronomical object, reachable only in the laboratory. The natural linewidth, on the other hand, does not depend on temperature: it is the fundamental lower limit on the width of every spectral line.
@@ -351,5 +351,5 @@ that is, about three thousandths of a kelvin, a temperature far lower than that 
 {{< figura 
 src="immagini/lyman-alfa-larghezza-en.svg" 
 width="80%"
-alt="At the top, the natural profile of the Lyman-alpha line, about 100 megahertz wide; at the bottom, on a logarithmic scale, the width due to thermal motion as a function of gas temperature, which is about 176 gigahertz at 10 000 kelvin and drops to the natural linewidth only at around three thousandths of a kelvin"
-caption="The Lyman-alpha line of hydrogen. **At the top**, the profile due to the natural linewidth alone, calculated with the formula $\Delta\nu = 1/(2\pi\tau)$ from the mean lifetime of the upper level: about $100$ megahertz at half maximum. **At the bottom**, the width due to the thermal motion of the atoms (Doppler broadening) as a function of gas temperature, with both axes on a logarithmic scale: at $10\,000$ kelvin it is about $176$ gigahertz, nearly $1800$ times the natural linewidth, and it matches the natural linewidth only at around three thousandths of a kelvin. Credit: Michele Diodati/Claude" >}}
+alt="At the top, the natural profile of the Lyman-alpha line, about 100 megahertz wide; at the bottom, on a logarithmic scale, the width due to thermal motion as a function of gas temperature, which is about 176 gigahertz at 10,000 kelvin and drops to the natural linewidth only at around three thousandths of a kelvin"
+caption="The Lyman-alpha line of hydrogen. **At the top**, the profile due to the natural linewidth alone, calculated with the formula $\Delta\nu = 1/(2\pi\tau)$ from the mean lifetime of the upper level: about $100$ megahertz at half maximum. **At the bottom**, the width due to the thermal motion of the atoms (Doppler broadening) as a function of gas temperature, with both axes on a logarithmic scale: at $10{,}000$ kelvin it is about $176$ gigahertz, nearly $1{,}800$ times the natural linewidth, and it matches the natural linewidth only at around three thousandths of a kelvin. Credit: Michele Diodati/Claude" >}}

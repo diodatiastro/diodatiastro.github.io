@@ -147,8 +147,8 @@ Secondo gli autori la fusione irregolare di queste nane brune è meno efficiente
 {{< figura 
 src="immagini/2mass1626-rappresentazione-artistica.jpg" 
 width="" 
-alt="Rappresentazione artistica di 2MASS 1626+3925: una sfera rosso scuro, attraversata da bande appena accennate, sullo sfondo della Via Lattea." 
-caption="Una rappresentazione artistica di 2MASS 1626+3925. Nessuno sa che aspetto abbia davvero un oggetto come questo: l'immagine si basa sulla sua temperatura di circa $2100\,\text{K}$, sulle dimensioni simili a quelle di Giove e sull'atmosfera probabilmente priva di nubi delle subnane. Crediti: immagine generata con Gemini (Google)"
+alt="Illustrazione di 2MASS 1626+3925: una sfera rosso scuro, attraversata da bande appena accennate, sullo sfondo della Via Lattea." 
+caption="Un'illustrazione di 2MASS 1626+3925. Nessuno sa che aspetto abbia davvero un oggetto come questo: l'immagine si basa sulla sua temperatura di circa $2100\,\text{K}$, sulle dimensioni simili a quelle di Giove e sull'atmosfera probabilmente priva di nubi delle subnane. Crediti: immagine generata con Gemini (Google)"
 >}}
 
 Nella tabella delle nove nane brune di transizione allora note nell'alone, 2MASS 1626+3925 compare con una massa di $0{,}0828$ masse solari, circa $87$ volte quella di Giove, contro un limite di circa $0{,}0855$ per la sua metallicità: sarebbe dunque al $97\%$ circa della massa necessaria per essere una stella vera e propria. L'incertezza sulla massa è di circa $0{,}0015$ masse solari e, secondo gli autori, l'età dell'oggetto conta poco. Le stelle dell'alone hanno fra $10$ e $13$ miliardi di anni e in questo intervallo la temperatura delle nane brune più massicce cambia di poco: l'incertezza sull'età sposta la massa stimata al massimo di $0{,}0005$ masse solari.
