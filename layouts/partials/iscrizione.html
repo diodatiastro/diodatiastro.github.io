@@ -15,13 +15,13 @@
 {{- $azione := site.Params.iscrizioneAzione -}}
 {{- if $azione -}}
 {{- $dove := .dove | default "manuale" -}}
-<aside class="iscrizione iscrizione--{{ $dove }}"{{ if eq $dove "home" }} id="iscrizione"{{ end }} aria-label="Iscrizione agli avvisi via email">
-  <p class="iscrizione-titolo">Iscriviti per rimanere aggiornato</p>
-  <p class="iscrizione-testo">Riceverai una email con un breve avviso ad ogni nuovo articolo pubblicato.</p>
+<aside class="iscrizione iscrizione--{{ $dove }}"{{ if eq $dove "home" }} id="iscrizione"{{ end }} aria-label="{{ i18n "iscrizioneEtichetta" }}">
+  <p class="iscrizione-titolo">{{ i18n "iscrizioneTitolo" }}</p>
+  <p class="iscrizione-testo">{{ i18n "iscrizioneTesto" }}</p>
   <form class="iscrizione-modulo" action="{{ $azione }}" method="post" target="_blank">
-    <input type="email" name="email" required placeholder="Il tuo indirizzo email" aria-label="Il tuo indirizzo email" autocomplete="email">
-    <button type="submit">Iscriviti</button>
+    <input type="email" name="email" required placeholder="{{ i18n "iscrizioneEmail" }}" aria-label="{{ i18n "iscrizioneEmail" }}" autocomplete="email">
+    <button type="submit">{{ i18n "iscrizionePulsante" }}</button>
   </form>
-  <p class="iscrizione-nota">Le iscrizioni sono gestite dal servizio esterno follow.it, che riceve il tuo indirizzo email per inviarti gli avvisi. Puoi cancellarti in qualsiasi momento dal link presente in ogni email.</p>
+  <p class="iscrizione-nota">{{ i18n "iscrizioneNota" }}</p>
 </aside>
 {{- end -}}

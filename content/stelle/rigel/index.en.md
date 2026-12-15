@@ -136,7 +136,7 @@ Rigel Ba, Rigel Bb, and Rigel C are all classified as main-sequence stars of spe
 - a bluish-white **color**;
 - a **radius** between $2$ and $2.4$ times the solar radius.
 
-[A catalog](https://cdsarc.cds.unistra.fr/viz-bin/nph-Cat/html?J/A+AS/124/75/systems.dat.gz) of observations current as of 1999 gives Rigel Ba, Rigel Bb, and Rigel C a visual magnitude of $6.7$, which, at the distance assumed so far, would mean an intrinsic luminosity of about $70$ times the Sun's for each star.
+[A catalog](https://aas.aanda.org/articles/aas/abs/1997/10/ds1218/ds1218.html) of observations current as of 1999 gives Rigel Ba, Rigel Bb, and Rigel C a visual magnitude of $6.7$, which, at the distance assumed so far, would mean an intrinsic luminosity of about $70$ times the Sun's for each star.
 
 The same catalog estimates the masses of Rigel Ba and Rigel C at $3.84$ solar masses each, and that of Rigel Bb at $2.94$ solar masses[^1].
 

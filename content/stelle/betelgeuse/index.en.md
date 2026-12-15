@@ -405,7 +405,7 @@ The diameter of Betelgeuse's extended atmosphere, as it appears in the ALMA imag
 A 2020 study recalculated all of Betelgeuse's parameters using three sets of astrophysical simulations. The red supergiant appears to be somewhat smaller than earlier calculations suggested, and somewhat closer too.
 {{% /box %}}
 
-Few stars have been studied as intensively as Orion's red supergiant. Yet despite [the roughly $1{,}800$ scientific papers](http://simbad.u-strasbg.fr/simbad/sim-id?bibyear1=1850&bibyear2=%24currentYear&submit=Title%7CAbstract%7CKeyword&Ident=%40843879&Name=*+alf+Ori&bibdisplay=refsum#lab_bib) devoted to it since 1850, our knowledge of this magnificent star is still surprisingly imprecise. We have already seen how Betelgeuse's exact distance and radius have been the subject of a long series of estimates, with no consensus yet in sight.
+Few stars have been studied as intensively as Orion's red supergiant. Yet despite [the roughly $1{,}800$ scientific papers](https://simbad.cfa.harvard.edu/simbad/sim-id?bibyear1=1850&bibyear2=%24currentYear&submit=Title%7CAbstract%7CKeyword&Ident=%40843879&Name=*+alf+Ori&bibdisplay=refsum#lab_bib) devoted to it since 1850, our knowledge of this magnificent star is still surprisingly imprecise. We have already seen how Betelgeuse's exact distance and radius have been the subject of a long series of estimates, with no consensus yet in sight.
 
 Among this broad and varied body of research is [a paper](https://iopscience.iop.org/article/10.3847/1538-4357/abb8db) published on October 13, 2020, in *The Astrophysical Journal* by Meridith Joyce and five coauthors, who presented one of the most comprehensive sets of astrophysical simulations ever devoted to Betelgeuse.
 
@@ -493,7 +493,7 @@ Betelgeuse is currently in the **red supergiant** phase, an evolutionary stage t
 
 #### Classification
 
-Since the Morgan–Keenan system was introduced, Betelgeuse [has been assigned](http://simbad.u-strasbg.fr/simbad/sim-id?mescat.mk=on&Ident=%40843879&Name=*+alf+Ori&submit=display+selected+measurements#lab_meas) spectral types spanning **M1-M2Ia-Iab**. The variety of assigned types reflects the intrinsic variability of the star and its spectrum. Whatever the exact type, its general characteristics are those of a **luminous** red supergiant.
+Since the Morgan–Keenan system was introduced, Betelgeuse [has been assigned](https://simbad.cfa.harvard.edu/simbad/sim-id?mescat.mk=on&Ident=%40843879&Name=*+alf+Ori&submit=display+selected+measurements#lab_meas) spectral types spanning **M1-M2Ia-Iab**. The variety of assigned types reflects the intrinsic variability of the star and its spectrum. Whatever the exact type, its general characteristics are those of a **luminous** red supergiant.
 
 #### Mass
 

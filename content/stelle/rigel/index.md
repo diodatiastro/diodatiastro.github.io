@@ -136,7 +136,7 @@ Rigel Ba, Rigel Bb e Rigel C sono classificate tutte e tre come stelle di sequen
 - **colore** bianco-azzurro;
 - **raggio** compreso tra $2$ e $2{,}4$ volte il raggio solare.
 
-Le osservazioni del sistema contenute in [un catalogo](https://cdsarc.cds.unistra.fr/viz-bin/nph-Cat/html?J/A+AS/124/75/systems.dat.gz) aggiornato al 1999 riportano per Rigel Ba, Rigel Bb e Rigel C una magnitudine visuale di $6{,}7$, che, alla distanza dalla Terra che abbiamo finora assunto, corrisponderebbe a una luminosità intrinseca, per ciascuna di queste stelle, pari a circa $70$ volte la luminosità del Sole.
+Le osservazioni del sistema contenute in [un catalogo](https://aas.aanda.org/articles/aas/abs/1997/10/ds1218/ds1218.html) aggiornato al 1999 riportano per Rigel Ba, Rigel Bb e Rigel C una magnitudine visuale di $6{,}7$, che, alla distanza dalla Terra che abbiamo finora assunto, corrisponderebbe a una luminosità intrinseca, per ciascuna di queste stelle, pari a circa $70$ volte la luminosità del Sole.
 
 Nello stesso catalogo, la massa di Rigel Ba e Rigel C è stimata in $3{,}84$ masse solari, mentre quella di Rigel Bb in $2{,}94$ masse solari[^1].
 

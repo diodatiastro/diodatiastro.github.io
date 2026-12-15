@@ -27,6 +27,18 @@ disableLanguages = ['en']
     locale = 'en-us'
     label = 'English'
     title = 'The most fascinating stars in the sky'
+    # Indirizzi inglesi per le pagine inglesi: /en/dictionary/... invece di
+    # /en/dizionario/... e /en/stars/... invece di /en/stelle/...
+    # Le voci del dizionario usano lo slug inglese del front matter (slug = "...");
+    # gli articoli delle stelle lo slug, se c'è, altrimenti il nome della cartella.
+    # I link relref non cambiano: usano il percorso del file, non l'indirizzo.
+    [languages.en.permalinks.page]
+      dizionario = '/dictionary/:slug/'
+      stelle = '/stars/:sections[1:]/:slugorcontentbasename/'
+    [languages.en.permalinks.section]
+      dizionario = '/dictionary/'
+      stelle = '/stars/:sections[1:]/'
+      autore = '/about/'
 
 [taxonomies]
   tag = 'tags'

@@ -2,16 +2,17 @@
        e quella del link "Inizio pagina" (vedi partials/iscrizione.html) */ -}}
 {{- if .IsHome }}{{ partial "iscrizione.html" (dict "pagina" . "dove" "home") }}{{ end }}
 <div class="back-to-top">
-  <a href="#" aria-label="Torna all'inizio della pagina">
-    <span aria-hidden="true">↑</span> Inizio pagina
+  <a href="#" aria-label="{{ i18n "tornaInizioPagina" }}">
+    <span aria-hidden="true">↑</span> {{ i18n "inizioPagina" }}
   </a>
 </div>
 
+{{- /* Nel piè di pagina il nome dell'autore è un link alla sua pagina, tranne che nella pagina dell'autore stessa */}}
 <footer class="site-footer">
   <p>
     © {{ now.Format "2006" }}
-    {{ with site.GetPage "/autore" }}<a href="{{ .RelPermalink }}">Michele Diodati</a>{{ else }}Michele Diodati{{ end }}.
-    Tutti i diritti riservati.
+    {{ with site.GetPage "/autore" }}{{ if eq .RelPermalink $.RelPermalink }}Michele Diodati{{ else }}<a href="{{ .RelPermalink }}">Michele Diodati</a>{{ end }}{{ else }}Michele Diodati{{ end }}.
+    {{ i18n "dirittiRiservati" }}
   </p>
 </footer>
 

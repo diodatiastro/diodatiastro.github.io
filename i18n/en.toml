@@ -26,3 +26,73 @@ other = "Definition"
 
 [boxApprofondimento]
 other = "A closer look"
+
+# Dictionary index (shortcode indice-dizionario)
+[dizionarioLettere]
+other = "Dictionary index by letter"
+
+[tornaInizioPagina]
+other = "Back to top"
+
+# Footer (docs/inject/footer.html)
+[inizioPagina]
+other = "Back to top"
+
+[dirittiRiservati]
+other = "All rights reserved."
+
+# Link to the comments in the side table of contents (docs/inject/body.html)
+[lasciaCommento]
+other = "Leave a comment"
+
+# Email updates sign-up box (partials/iscrizione.html)
+[iscrizioneEtichetta]
+other = "Sign up for email updates"
+
+[iscrizioneTitolo]
+other = "Stay up to date"
+
+[iscrizioneTesto]
+other = "You'll get a short email alert whenever a new article is published."
+
+[iscrizioneEmail]
+other = "Your email address"
+
+[iscrizionePulsante]
+other = "Subscribe"
+
+[iscrizioneNota]
+other = "Subscriptions are handled by follow.it, a third-party service that receives your email address to send you these alerts. You can opt out at any time using the unsubscribe link in every email."
+
+# "stars" and "tags" links above the home page title, and tag page titles
+# (docs/inject/content-before.html)
+[sottolinkEtichetta]
+other = "Star list and tags"
+
+[sottolinkStelle]
+other = "stars"
+
+[sottolinkStelleTitolo]
+other = "All the stars in alphabetical order"
+
+[sottolinkTag]
+other = "tags"
+
+[tuttiTag]
+other = "All tags"
+
+# Home: label of the double-width card and pagination (home.html, partials/home/card-articolo.html)
+[etichettaEvidenza]
+other = "Featured"
+
+[etichettaUltimo]
+other = "Latest article"
+
+[paginazioneEtichetta]
+other = "Article pages"
+
+[piuRecenti]
+other = "Newer"
+
+[menoRecenti]
+other = "Older"

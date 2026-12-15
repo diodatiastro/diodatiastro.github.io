@@ -28,3 +28,73 @@ other = "Definizione"
 
 [boxApprofondimento]
 other = "Approfondimento"
+
+# Indice del dizionario (shortcode indice-dizionario)
+[dizionarioLettere]
+other = "Lettere del dizionario"
+
+[tornaInizioPagina]
+other = "Torna all'inizio della pagina"
+
+# Piè di pagina (docs/inject/footer.html)
+[inizioPagina]
+other = "Inizio pagina"
+
+[dirittiRiservati]
+other = "Tutti i diritti riservati."
+
+# Rimando ai commenti nel sommario laterale (docs/inject/body.html)
+[lasciaCommento]
+other = "Lascia un commento"
+
+# Riquadro d'iscrizione agli avvisi (partials/iscrizione.html)
+[iscrizioneEtichetta]
+other = "Iscrizione agli avvisi via email"
+
+[iscrizioneTitolo]
+other = "Iscriviti per rimanere aggiornato"
+
+[iscrizioneTesto]
+other = "Riceverai una email con un breve avviso ad ogni nuovo articolo pubblicato."
+
+[iscrizioneEmail]
+other = "Il tuo indirizzo email"
+
+[iscrizionePulsante]
+other = "Iscriviti"
+
+[iscrizioneNota]
+other = "Le iscrizioni sono gestite dal servizio esterno follow.it, che riceve il tuo indirizzo email per inviarti gli avvisi. Puoi cancellarti in qualsiasi momento dal link presente in ogni email."
+
+# Link "stelle" e "tag" sopra il titolo della home e titolo delle pagine dei tag
+# (docs/inject/content-before.html)
+[sottolinkEtichetta]
+other = "Elenco delle stelle e tag"
+
+[sottolinkStelle]
+other = "stelle"
+
+[sottolinkStelleTitolo]
+other = "Tutte le stelle in ordine alfabetico"
+
+[sottolinkTag]
+other = "tag"
+
+[tuttiTag]
+other = "Tutti i tag"
+
+# Home: etichetta del riquadro doppio e paginazione (home.html, partials/home/card-articolo.html)
+[etichettaEvidenza]
+other = "In evidenza"
+
+[etichettaUltimo]
+other = "Ultimo articolo"
+
+[paginazioneEtichetta]
+other = "Pagine del catalogo"
+
+[piuRecenti]
+other = "Più recenti"
+
+[menoRecenti]
+other = "Meno recenti"

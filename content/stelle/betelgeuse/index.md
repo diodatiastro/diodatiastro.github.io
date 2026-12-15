@@ -405,7 +405,7 @@ Il diametro dell’atmosfera estesa di Betelgeuse, così come appare nell’imma
 Uno studio del 2020 ricalcolò tutti i parametri di Betelgeuse sulla base di una triplice serie di simulazioni astrofisiche. Il risultato fu che la supergigante rossa sembra essere un po’ meno grande di quanto indicato da calcoli precedenti e anche un po’ più vicina.
 {{% /box %}}
 
-La supergigante rossa in Orione è da sempre una delle stelle più osservate e studiate dagli astronomi. Nonostante [i circa 1.800 articoli scientifici](http://simbad.u-strasbg.fr/simbad/sim-id?bibyear1=1850&bibyear2=%24currentYear&submit=Title%7CAbstract%7CKeyword&Ident=%40843879&Name=*+alf+Ori&bibdisplay=refsum#lab_bib) che le sono stati dedicati dal 1850 ad oggi, è sorprendente quanto le nostre conoscenze su questa magnifica stella siano ancora imprecise. Abbiamo già visto come la distanza esatta e il raggio di Betelgeuse siano stati oggetto di una lunga serie di stime, nessuna delle quali è riuscita finora a mettere d’accordo una volta per tutte i ricercatori interessati alla questione.
+La supergigante rossa in Orione è da sempre una delle stelle più osservate e studiate dagli astronomi. Nonostante [i circa 1.800 articoli scientifici](https://simbad.cfa.harvard.edu/simbad/sim-id?bibyear1=1850&bibyear2=%24currentYear&submit=Title%7CAbstract%7CKeyword&Ident=%40843879&Name=*+alf+Ori&bibdisplay=refsum#lab_bib) che le sono stati dedicati dal 1850 ad oggi, è sorprendente quanto le nostre conoscenze su questa magnifica stella siano ancora imprecise. Abbiamo già visto come la distanza esatta e il raggio di Betelgeuse siano stati oggetto di una lunga serie di stime, nessuna delle quali è riuscita finora a mettere d’accordo una volta per tutte i ricercatori interessati alla questione.
 
 In questo panorama di studi ampio e variegato, si inserisce [un lavoro](https://iopscience.iop.org/article/10.3847/1538-4357/abb8db), pubblicato il 13 ottobre 2020 su *The Astrophysical Journal* a firma di Meridith Joyce e altri cinque. I sei autori presentarono i risultati di una delle più approfondite e complete simulazioni astrofisiche mai dedicate a Betelgeuse.
 
@@ -493,7 +493,7 @@ Betelgeuse si trova attualmente nella fase di **supergigante rossa**, uno stadi
 
 #### Classificazione
 
-Dal punto di vista della classificazione stellare, Betelgeuse [è stata catalogata](http://simbad.u-strasbg.fr/simbad/sim-id?mescat.mk=on&Ident=%40843879&Name=*+alf+Ori&submit=display+selected+measurements#lab_meas), a partire dall’introduzione del sistema Morgan-Keenan, con i tipi spettrali **M1-M2Ia-Iab**. La variabilità nell’attribuzione del tipo rispecchia l’intrinseca variabilità della stella e del suo spettro. Le caratteristiche generali sono in ogni caso quelle di una supergigante rossa **luminosa**.
+Dal punto di vista della classificazione stellare, Betelgeuse [è stata catalogata](https://simbad.cfa.harvard.edu/simbad/sim-id?mescat.mk=on&Ident=%40843879&Name=*+alf+Ori&submit=display+selected+measurements#lab_meas), a partire dall’introduzione del sistema Morgan-Keenan, con i tipi spettrali **M1-M2Ia-Iab**. La variabilità nell’attribuzione del tipo rispecchia l’intrinseca variabilità della stella e del suo spettro. Le caratteristiche generali sono in ogni caso quelle di una supergigante rossa **luminosa**.
 
 #### Massa
 

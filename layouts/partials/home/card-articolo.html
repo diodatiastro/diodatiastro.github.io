@@ -11,7 +11,7 @@
 {{- if reflect.IsMap . -}}
   {{- $p = .pagina -}}
   {{- $evidenza = .evidenza | default false -}}
-  {{- if isset . "etichetta" }}{{ $etichetta = .etichetta }}{{ else }}{{ $etichetta = "Ultimo articolo" }}{{ end -}}
+  {{- if isset . "etichetta" }}{{ $etichetta = .etichetta }}{{ else }}{{ $etichetta = i18n "etichettaUltimo" }}{{ end -}}
 {{- end -}}
 {{- $img := partial "home/copertina.html" $p -}}
 <div class="hc-card hc-card--articolo{{ if $evidenza }} hc-card--evidenza{{ end }}">

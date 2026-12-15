@@ -29,10 +29,10 @@
 {{- $numerati = sort $numerati "Params.ordineevidenza" -}}
 {{- $senzaNumero := complement $numerati $scelti -}}
 {{- $evidenza := $numerati | append $senzaNumero -}}
-{{- $etichetta := "In evidenza" -}}
+{{- $etichetta := i18n "etichettaEvidenza" -}}
 {{- if not $evidenza -}}
   {{- $evidenza = first 1 $tutti -}}
-  {{- $etichetta = "Ultimo articolo" -}}
+  {{- $etichetta = i18n "etichettaUltimo" -}}
 {{- end -}}
 {{- $resto := complement $evidenza $tutti -}}
 {{- $pag := .Paginate $resto $perPagina -}}
@@ -71,9 +71,9 @@
   </div>
 
   {{- if gt $pag.TotalPages 1 }}
-  <nav class="hc-paginazione" aria-label="Pagine del catalogo">
+  <nav class="hc-paginazione" aria-label="{{ i18n "paginazioneEtichetta" }}">
     <span class="hc-pag-lato">
-      {{- with $pag.Prev }}<a href="{{ .URL }}">← Più recenti</a>{{ end -}}
+      {{- with $pag.Prev }}<a href="{{ .URL }}">← {{ i18n "piuRecenti" }}</a>{{ end -}}
     </span>
     <span class="hc-pag-numeri">
       {{- range $pag.Pagers }}
@@ -85,7 +85,7 @@
       {{- end }}
     </span>
     <span class="hc-pag-lato hc-pag-lato--destra">
-      {{- with $pag.Next }}<a href="{{ .URL }}">Meno recenti →</a>{{ end -}}
+      {{- with $pag.Next }}<a href="{{ .URL }}">{{ i18n "menoRecenti" }} →</a>{{ end -}}
     </span>
   </nav>
   {{- end }}
