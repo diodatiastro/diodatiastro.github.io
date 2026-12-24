@@ -23,7 +23,7 @@ Ad esempio, il Sole ha una magnitudine apparente di $-26{,}74$, la Luna piena di
 Per chi ha un po' di dimestichezza con la matematica, la relazione fondamentale tra differenza di magnitudine apparente e [flusso di radiazione]({{< relref "/dizionario/flusso-di-radiazione/" >}}), detta **legge di Pogson**, è:
 
 $$
-m_2 - m_1 = -2.5\log_{10}\left(\frac{F_2}{F_1}\right)
+m_2 - m_1 = -2{,}5\log_{10}\left(\frac{F_2}{F_1}\right)
 $$
 
 dove $m$ è la magnitudine apparente e $F$ il flusso di radiazione ricevuto dall'osservatore. Da essa si ricava con un po' di algebra la formula inversa:
@@ -32,7 +32,7 @@ $$
 {F_1\over F_2} = 100^{m_2 - m_1 \over 5}
 $$
 
-Queste formule, che sono il criterio per definire la scala delle magnitudini che Pogson elaborò nel 1856, sono basate su un postulato che affonda nella fisiologia dell'occhio umano. *Per definizione* $5$ magnitudini di differenza corrispondono a un rapporto tra i flussi pari a $100$. Il coefficiente $−2{,}5$ nella relazione logaritmica è la conseguenza diretta di tale scelta.
+Queste formule, che sono il criterio per definire la scala delle magnitudini che Pogson elaborò nel 1856, sono basate su un postulato che affonda nella fisiologia dell'occhio umano. *Per definizione* $5$ magnitudini di differenza corrispondono a un rapporto tra i flussi pari a $100$. Il coefficiente $-2{,}5$ nella relazione logaritmica è la conseguenza diretta di tale scelta.
 
 ## Alcuni esempi di applicazione della legge
 

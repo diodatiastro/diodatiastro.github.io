@@ -58,7 +58,7 @@ $$
 Calcoliamo ora il fattore di correzione per annullare l'effetto della distanza sulla magnitudine osservata:
 
 $$
-5\log_{10}(1{,}2)=5\cdot 0{,}079\approx 0{,}396.
+5\log_{10}(1{,}2)\approx 5\cdot 0{,}0792=0{,}396.
 $$
 
 Effettuiamo infine la sottrazione per ottenere la magnitudine ridotta:

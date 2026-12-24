@@ -100,7 +100,7 @@ $$
 Sapendo che il raggio angolare del Sole visto dalla Terra è circa $0{,}00465$ radianti ($16$ minuti d'arco), possiamo applicare la formula approssimata per ottenere rapidamente $\Omega$:
 
 $$
-\theta^2=(4{,}65\times10^{-3})^2=2{,}16\times10^{-5}
+\theta^2=(4{,}65\times10^{-3})^2\approx 2{,}16\times10^{-5}
 $$
 
 da cui segue:

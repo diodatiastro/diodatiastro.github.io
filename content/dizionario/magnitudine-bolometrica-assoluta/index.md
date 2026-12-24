@@ -44,8 +44,8 @@ $$
 \begin{aligned}
 M_{\text{bol},\odot}
 &= -2{,}5 \, \log_{10} \! \left( \frac{3{,}828 \times 10^{26}}{3{,}0128 \times 10^{28}} \right) \\[6pt]
-&= -2{,}5 \, \log_{10} \! \left( \frac{1}{78{,}7} \right) \\[6pt]
-&= -2{,}5 \times (-1{,}896) \\[6pt]
+&\approx -2{,}5 \, \log_{10} \! \left( \frac{1}{78{,}7} \right) \\[6pt]
+&\approx -2{,}5 \times (-1{,}896) \\[6pt]
 &\approx +4{,}74
 \end{aligned}
 $$
@@ -64,6 +64,6 @@ Se applichiamo, per esempio, questa formula alla stella Altair, che ha una lumin
 
 $$\begin{aligned}
 M_{\text{bol}} &= -2{,}5 \, \log_{10}(10{,}64) + 4{,}74 \\[6pt]
-               &= -2{,}5 \times 1{,}0269 + 4{,}74 \\[6pt]
+               &\approx -2{,}5 \times 1{,}0269 + 4{,}74 \\[6pt]
                &\approx +2{,}17
 \end{aligned}$$

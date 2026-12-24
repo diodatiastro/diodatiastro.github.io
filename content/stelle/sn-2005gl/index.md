@@ -33,7 +33,7 @@ caption="Illustrazione di una supernova di tipo IIn poche settimane dopo l'esplo
 
 Gli astronomi hanno teorie piuttosto precise su quali stelle concluderanno la propria vita in una supernova. Ma per mettere seriamente alla prova le teorie bisognerebbe osservare come appare davvero una stella condannata all'esplosione, prima che esploda. Il problema è che una supernova cancella quasi ogni traccia di ciò che è stata la stella progenitrice e nessuno, purtroppo, sa in anticipo quale stella, fra i miliardi di una galassia, esploderà di lì a poco. Nel caso della Via Lattea abbiamo delle buone candidate, come [Betelgeuse]({{< relref "/stelle/betelgeuse/" >}}), VY Canis Majoris e UY Scuti, per citarne alcune. Non abbiamo però la minima idea di quando e se esploderanno: potrebbe essere domani, fra centomila anni o mai. Per le altre galassie l'ignoranza è totale. L'unica possibilità è studiare ogni supernova, quando ne scopriamo una, e poi cercare la stella progenitrice nelle immagini d'archivio, se la galassia in cui è esplosa è sufficientemente vicina da consentire di scorgere singole stelle: se, per esempio, il telescopio spaziale Hubble ha fotografato la galassia prima dell'esplosione, la stella potrebbe essere lì, in attesa di essere riconosciuta.
 
-Fino all'inizio del nuovo millennio questa ricerca aveva dato pochi frutti. Il caso più famoso era quello di SN 1987A, esplosa nella Grande Nube di Magellano: la sua progenitrice era una **supergigante blu**[^supergigante], catalogata da tempo con il nome di Sanduleak −69° 202. La sorpresa per il suo colore, blu anziché rosso come previsto, aveva costretto i teorici a rivedere i modelli. Una quindicina d'anni dopo, nei primi anni Duemila, due gruppi di ricerca, uno californiano e uno britannico, erano riusciti a identificare nelle immagini di Hubble le progenitrici di alcune supernove di tipo II esplose in galassie vicine: erano per lo più **supergiganti rosse**, tutte con masse stimate fra circa $8$ e $20$ masse solari, come prevedeva la teoria. Ma SN 2005gl stava per cambiare le cose, sia per quanto riguarda la distanza, molto maggiore, sia per il tipo di progenitrice.
+Fino all'inizio del nuovo millennio questa ricerca aveva dato pochi frutti. Il caso più famoso era quello di SN 1987A, esplosa nella Grande Nube di Magellano: la sua progenitrice era una **supergigante blu**[^supergigante], catalogata da tempo con il nome di Sanduleak -69° 202. La sorpresa per il suo colore, blu anziché rosso come previsto, aveva costretto i teorici a rivedere i modelli. Una quindicina d'anni dopo, nei primi anni Duemila, due gruppi di ricerca, uno californiano e uno britannico, erano riusciti a identificare nelle immagini di Hubble le progenitrici di alcune supernove di tipo II esplose in galassie vicine: erano per lo più **supergiganti rosse**, tutte con masse stimate fra circa $8$ e $20$ masse solari, come prevedeva la teoria. Ma SN 2005gl stava per cambiare le cose, sia per quanto riguarda la distanza, molto maggiore, sia per il tipo di progenitrice.
 
 [^supergigante]: Le **supergiganti** sono stelle massicce che hanno esaurito l'idrogeno nel nucleo e si sono enormemente espanse. Secondo la temperatura della superficie, si distinguono in supergiganti **rosse**, relativamente fredde e grandissime, e supergiganti **blu**, più calde e più compatte. Sono fra le stelle più luminose dell'universo.
 
@@ -243,7 +243,7 @@ La magnitudine alla scoperta fu misurata su immagini riprese con una camera CCD 
 
 La magnitudine assoluta della progenitrice e il limite delle immagini di Hubble del 2007 si ricavano dalla magnitudine apparente $m$ sottraendo il [modulo di distanza]({{< relref "/dizionario/modulo-di-distanza/" >}}) $\mu$ e l'assorbimento della luce dovuto alla polvere della nostra galassia, $A_V = 0{,}23$ magnitudini. Per una distanza $d$ di $66$ milioni di parsec il modulo di distanza vale:
 
-$$\mu = 5 \log_{10}\frac{d}{10\ \text{pc}} = 5 \log_{10}\frac{6{,}6 \times 10^{7}\ \text{pc}}{10\ \text{pc}} = 5 \times 6{,}82 \approx 34{,}1$$
+$$\mu = 5 \log_{10}\frac{d}{10\ \text{pc}} = 5 \log_{10}\frac{6{,}6 \times 10^{7}\ \text{pc}}{10\ \text{pc}} \approx 5 \times 6{,}82 = 34{,}1$$
 
 Per la progenitrice, con $m = 24{,}1$:
 
@@ -251,10 +251,10 @@ $$M_V = m - \mu - A_V = 24{,}1 - 34{,}1 - 0{,}23 \approx -10{,}2$$
 
 valore che coincide entro l'incertezza con il $-10{,}3 \pm 0{,}2$ di Gal-Yam *et al.* 2007, calcolato con una magnitudine apparente di $24{,}04$. Il rapporto fra la luminosità della progenitrice nella luce visibile e quella del Sole, che ha una magnitudine assoluta visuale di $4{,}83$, è:
 
-$$\frac{L}{L_\odot} = 10^{0{,}4\,(4{,}83 - M_V)} = 10^{0{,}4\,(4{,}83 + 10{,}3)} = 10^{6{,}05} \approx 1{,}1 \times 10^{6}$$
+$$\frac{L}{L_\odot} = 10^{0{,}4\,(4{,}83 - M_V)} = 10^{0{,}4\,(4{,}83 + 10{,}3)} = 10^{6{,}052} \approx 1{,}1 \times 10^{6}$$
 
 cioè circa $1{,}1$ milioni di volte il Sole, come riportano Gal-Yam e Leonard. Lo stesso calcolo per il limite delle immagini di Hubble del 2007, $m = 25{,}6$, dà:
 
-$$M_V = 25{,}6 - 34{,}1 - 0{,}23 = -8{,}73 \qquad \frac{L}{L_\odot} = 10^{0{,}4\,(4{,}83 + 8{,}73)} = 10^{5{,}42} \approx 2{,}7 \times 10^{5}$$
+$$M_V = 25{,}6 - 34{,}1 - 0{,}23 = -8{,}73 \qquad \frac{L}{L_\odot} = 10^{0{,}4\,(4{,}83 + 8{,}73)} = 10^{5{,}424} \approx 2{,}7 \times 10^{5}$$
 
 Nella zona di SN 2005gl, quindi, Hubble poteva mostrare come sorgenti distinte soltanto le stelle circa $270\,000$ volte più luminose del Sole nella luce visibile o anche di più.

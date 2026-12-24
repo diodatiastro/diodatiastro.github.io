@@ -33,7 +33,7 @@ caption="An illustration of a Type IIn supernova a few weeks after the explosion
 
 Astronomers have fairly precise theories about which stars will end their lives as supernovae. But to put those theories to a serious test, they would need to see what a doomed star actually looks like before it explodes. The problem is that a supernova wipes out almost every trace of its progenitor, and no one, unfortunately, knows in advance which of a galaxy's billions of stars is about to explode. In the Milky Way we have some good candidates, such as [Betelgeuse]({{< relref "/stelle/betelgeuse/" >}}), VY Canis Majoris, and UY Scuti. But we have no idea when, or whether, they will explode: it could be tomorrow, a hundred thousand years from now, or never. For other galaxies we are completely in the dark. The only option is to study every supernova as we find it and then look for the progenitor in archival images, provided the host galaxy is close enough for individual stars to be seen: if, for example, the Hubble Space Telescope happened to photograph the galaxy before the explosion, the star may be there in the archive, waiting to be recognized.
 
-Until the start of the new millennium, this search had yielded little. The most famous case was SN 1987A, which exploded in the Large Magellanic Cloud: its progenitor was a **blue supergiant**[^supergigante], long cataloged as Sanduleak −69° 202. Its color, blue rather than the expected red, came as a surprise and forced theorists to revise their models. About fifteen years later, in the early 2000s, two research groups, one in California and one in Britain, had used Hubble images to identify the progenitors of several Type II supernovae in nearby galaxies: they were mostly **red supergiants**, all with estimated masses between about $8$ and $20$ solar masses, as theory predicted. But SN 2005gl, far more distant and with a different kind of progenitor, was about to change the picture.
+Until the start of the new millennium, this search had yielded little. The most famous case was SN 1987A, which exploded in the Large Magellanic Cloud: its progenitor was a **blue supergiant**[^supergigante], long cataloged as Sanduleak -69° 202. Its color, blue rather than the expected red, came as a surprise and forced theorists to revise their models. About fifteen years later, in the early 2000s, two research groups, one in California and one in Britain, had used Hubble images to identify the progenitors of several Type II supernovae in nearby galaxies: they were mostly **red supergiants**, all with estimated masses between about $8$ and $20$ solar masses, as theory predicted. But SN 2005gl, far more distant and with a different kind of progenitor, was about to change the picture.
 
 [^supergigante]: **Supergiants** are massive stars that have exhausted the hydrogen in their cores and have expanded enormously. Depending on their surface temperature, they are divided into **red** supergiants, relatively cool and extremely large, and **blue** supergiants, hotter and more compact. They are among the most luminous stars in the universe.
 
@@ -243,7 +243,7 @@ The magnitude at discovery was measured from images taken with an unfiltered CCD
 
 The progenitor's absolute magnitude and the detection limit of the 2007 Hubble images are obtained from the apparent magnitude $m$ by subtracting the [distance modulus]({{< relref "/dizionario/modulo-di-distanza/" >}}) $\mu$ and the extinction caused by dust in our galaxy, $A_V = 0.23$ magnitudes. For a distance $d$ of $66$ million parsecs, the distance modulus is:
 
-$$\mu = 5 \log_{10}\frac{d}{10\ \text{pc}} = 5 \log_{10}\frac{6.6 \times 10^{7}\ \text{pc}}{10\ \text{pc}} = 5 \times 6.82 \approx 34.1$$
+$$\mu = 5 \log_{10}\frac{d}{10\ \text{pc}} = 5 \log_{10}\frac{6.6 \times 10^{7}\ \text{pc}}{10\ \text{pc}} \approx 5 \times 6.82 = 34.1$$
 
 For the progenitor, with $m = 24.1$:
 
@@ -251,10 +251,10 @@ $$M_V = m - \mu - A_V = 24.1 - 34.1 - 0.23 \approx -10.2$$
 
 a figure that agrees, within the uncertainty, with the value of $-10.3 \pm 0.2$ reported by Gal-Yam *et al.* 2007, who used an apparent magnitude of $24.04$. The ratio of the progenitor's luminosity in visible light to that of the Sun, whose absolute visual magnitude is $4.83$, is:
 
-$$\frac{L}{L_\odot} = 10^{0.4\,(4.83 - M_V)} = 10^{0.4\,(4.83 + 10.3)} = 10^{6.05} \approx 1.1 \times 10^{6}$$
+$$\frac{L}{L_\odot} = 10^{0.4\,(4.83 - M_V)} = 10^{0.4\,(4.83 + 10.3)} = 10^{6.052} \approx 1.1 \times 10^{6}$$
 
 that is, about $1.1$ million times the Sun, as reported by Gal-Yam and Leonard. The same calculation for the detection limit of the 2007 Hubble images, $m = 25.6$, gives:
 
-$$M_V = 25.6 - 34.1 - 0.23 = -8.73 \qquad \frac{L}{L_\odot} = 10^{0.4\,(4.83 + 8.73)} = 10^{5.42} \approx 2.7 \times 10^{5}$$
+$$M_V = 25.6 - 34.1 - 0.23 = -8.73 \qquad \frac{L}{L_\odot} = 10^{0.4\,(4.83 + 8.73)} = 10^{5.424} \approx 2.7 \times 10^{5}$$
 
 In the area of SN 2005gl, then, Hubble could show as separate sources only stars about $270{,}000$ times as luminous as the Sun in visible light, or more luminous still.

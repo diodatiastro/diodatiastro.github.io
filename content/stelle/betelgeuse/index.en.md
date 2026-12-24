@@ -533,7 +533,7 @@ Whatever the exact values, the parameters in the table above give us a sense of 
 
 Betelgeuse's mass-loss rate is just as impressive: about eight orders of magnitude greater than the Sun's. Through its stellar wind, the red supergiant sheds about $2$ millionths of a solar mass per year. Put that way, it may sound negligible, but two millionths of a solar mass is just under $4\times10^{24}\,\text{kg}$, or $66\%$ of the mass of our planet. In just three years, then, Betelgeuse loses as much matter as two Earths into circumstellar space!
 
-Everything about Betelgeuse, in short, is *oversized* compared with the yardsticks astronomers use to measure stars, which are, of course, calibrated against the Sun. The price of such power is paid in **time**: the red supergiant has had, and still has, little of it. It is burning through its huge reserve of nuclear fuel at a frantic pace, far faster than the Sun does. That is why, at only $8.5$ million years old, barely $1/537$ of the Sun's age ($4.57$ billion years), Betelgeuse is already nearing its end, which will come in a destructive supernova explosion.
+Everything about Betelgeuse, in short, is *oversized* compared with the yardsticks astronomers use to measure stars, which are, of course, calibrated against the Sun. The price of such power is paid in **time**: the red supergiant has had, and still has, little of it. It is burning through its huge reserve of nuclear fuel at a frantic pace, far faster than the Sun does. That is why, at only $8.5$ million years old, barely $1/538$ of the Sun's age ($4.57$ billion years), Betelgeuse is already nearing its end, which will come in a destructive supernova explosion.
 
 {{< figura 
 src="immagini/2mass.jpg" 

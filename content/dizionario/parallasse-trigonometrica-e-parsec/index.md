@@ -182,7 +182,7 @@ Vediamo adesso se la distanza così ottenuta corrisponde a quella che avevamo ca
 
 Se vogliamo infine conoscere la distanza di una stella in anni luce, basta moltiplicare la distanza in parsec per il fattore di conversione $3{,}262$:
 
-$$ \text{Distanza Alfa Cen. in anni luce} = 1{,}346 \times 3{,}262 = 4{,}39 \tag{15} $$
+$$ \text{Distanza Alfa Cen. in anni luce} = 1{,}346 \times 3{,}262 \approx 4{,}39 \tag{15} $$
 
 Anche in questo caso, ovviamente, il valore ottenuto corrisponde a quello che avevamo calcolato in precedenza, trasformando le unità astronomiche in anni luce.
 

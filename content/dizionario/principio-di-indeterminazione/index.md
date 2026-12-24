@@ -202,13 +202,13 @@ $$
 Il principio di indeterminazione vale per qualunque corpo, ma i suoi effetti sono rilevanti solo nel mondo delle particelle. Supponiamo di conoscere la posizione di un oggetto con una precisione di un micrometro, cioè $\Delta x = 10^{-6}\,\text{m}$. L'indeterminazione minima sulla quantità di moto è:
 
 $$
-\Delta p = \frac{\hbar}{2\,\Delta x} = \frac{1{,}0546 \times 10^{-34}\,\text{J\,s}}{2 \times 10^{-6}\,\text{m}} = 5{,}27 \times 10^{-29}\,\text{kg\,m/s}
+\Delta p = \frac{\hbar}{2\,\Delta x} = \frac{1{,}0546 \times 10^{-34}\,\text{J\,s}}{2 \times 10^{-6}\,\text{m}} \approx 5{,}27 \times 10^{-29}\,\text{kg\,m/s}
 $$
 
 Per passare all'indeterminazione sulla velocità basta dividere per la massa, poiché $p = mv$. Un granello di polvere sferico di un micrometro di diametro, con una densità di $2\,000\,\text{kg/m}^3$, ha una massa di circa $1{,}05 \times 10^{-15}\,\text{kg}$:
 
 $$
-\Delta v = \frac{\Delta p}{m} = \frac{5{,}27 \times 10^{-29}\,\text{kg\,m/s}}{1{,}05 \times 10^{-15}\,\text{kg}} = 5{,}0 \times 10^{-14}\,\text{m/s}
+\Delta v = \frac{\Delta p}{m} = \frac{5{,}27 \times 10^{-29}\,\text{kg\,m/s}}{1{,}05 \times 10^{-15}\,\text{kg}} \approx 5{,}0 \times 10^{-14}\,\text{m/s}
 $$
 
 A una velocità pari a questa incertezza, il granello impiegherebbe più di seicentomila anni per percorrere un metro: nessuno strumento potrebbe accorgersi di un moto simile. Per un elettrone, la cui massa è $9{,}109 \times 10^{-31}\,\text{kg}$, lo stesso calcolo dà:
@@ -242,7 +242,7 @@ dove $k = e^2/4\pi\varepsilon_0$ è una costante che riassume l'intensità della
 {{< figura 
 src="immagini/energia-idrogeno.svg" 
 width="90%"
-alt="A sinistra, l'energia cinetica, l'energia elettrica e l'energia totale dell'elettrone di un atomo di idrogeno in funzione del raggio r, con il minimo dell'energia totale a −13,6 elettronvolt e circa 53 picometri. A destra, la stessa energia in funzione di u uguale a 1 su r: una parabola che attraversa lo zero in due punti e ha il vertice a metà fra i due"
+alt="A sinistra, l'energia cinetica, l'energia elettrica e l'energia totale dell'elettrone di un atomo di idrogeno in funzione del raggio r, con il minimo dell'energia totale a -13,6 elettronvolt e circa 53 picometri. A destra, la stessa energia in funzione di u uguale a 1 su r: una parabola che attraversa lo zero in due punti e ha il vertice a metà fra i due"
 caption="A sinistra, l'energia dell'elettrone di un atomo di idrogeno in funzione del raggio $r$ della regione in cui è confinato. L'energia cinetica cresce rapidamente quando $r$ diminuisce e anche l'energia elettrica, di segno negativo, aumenta in valore assoluto, ma più lentamente. La loro somma, l'energia totale, ha un minimo di $-13{,}6$ elettronvolt a circa $53$ picometri, cioè $5{,}3 \times 10^{-11}$ metri. A destra, la stessa energia in funzione di $u = 1/r$, con i raggi corrispondenti indicati sotto l'asse: la curva diventa una parabola, il cui vertice, a metà fra i due punti in cui attraversa lo zero, corrisponde al minimo del pannello di sinistra. Crediti: Michele Diodati/Claude" >}}
 
 Trovare il punto più basso della curva di sinistra richiederebbe il calcolo differenziale. Si può però usare un artificio che semplifica il problema: invece del raggio, si usa come variabile il suo inverso, $u = 1/r$. Poiché $1/r^2 = u^2$, l'energia diventa:
@@ -260,12 +260,12 @@ $$
 Il vertice della parabola cade a metà strada, in $u = m_e k/\hbar^2$. Tornando al raggio, con $r = 1/u$, si ottiene il raggio per cui l'energia è minima:
 
 $$
-r = \frac{\hbar^2}{m_e\, k} = \frac{(1{,}0546 \times 10^{-34}\,\text{J\,s})^2}{9{,}109 \times 10^{-31}\,\text{kg} \times 2{,}307 \times 10^{-28}\,\text{J\,m}} = 5{,}29 \times 10^{-11}\,\text{m}
+r = \frac{\hbar^2}{m_e\, k} = \frac{(1{,}0546 \times 10^{-34}\,\text{J\,s})^2}{9{,}109 \times 10^{-31}\,\text{kg} \times 2{,}307 \times 10^{-28}\,\text{J\,m}} \approx 5{,}29 \times 10^{-11}\,\text{m}
 $$
 
 [^energiaelettrica]: Per convenzione, l'energia elettrica di due cariche di segno opposto vale zero quando sono infinitamente lontane. Avvicinandole, l'attrazione fra le cariche libera energia, quindi l'energia elettrica scende sotto lo zero e diventa tanto più negativa quanto più le cariche sono vicine. Per separarle di nuovo bisogna fornire energia dall'esterno.
 
-[^costantek]: Nella formula $e = 1{,}602 \times 10^{-19}\,\text{C}$ è la carica dell'elettrone e $\varepsilon_0 = 8{,}854 \times 10^{-12}\,\text{F/m}$ è la permittività elettrica del vuoto, misurata in farad al metro. Con questi valori, $k = 2{,}307 \times 10^{-28}\,\text{J\,m}$.
+[^costantek]: Nella formula $e \approx 1{,}602 \times 10^{-19}\,\text{C}$ è la carica dell'elettrone e $\varepsilon_0 \approx 8{,}854 \times 10^{-12}\,\text{F/m}$ è la permittività elettrica del vuoto, misurata in farad al metro. Con questi valori, $k \approx 2{,}307 \times 10^{-28}\,\text{J\,m}$.
 
 È il raggio dell'atomo di idrogeno nello stato fondamentale, noto come **raggio di Bohr**. Per calcolare l'energia corrispondente conviene notare che, dalla formula del raggio, si ricava $\hbar^2/m_e = k\,r$. Il termine dell'energia cinetica si semplifica quindi così:
 
@@ -276,7 +276,7 @@ $$
 cioè, al raggio di Bohr, l'energia cinetica vale esattamente la metà dell'energia elettrica ($-k/r$) in valore assoluto. L'energia totale è allora:
 
 $$
-E = \frac{k}{2r} - \frac{k}{r} = -\frac{k}{2r} = -\frac{2{,}307 \times 10^{-28}\,\text{J\,m}}{2 \times 5{,}29 \times 10^{-11}\,\text{m}} = -2{,}18 \times 10^{-18}\,\text{J} \approx -13{,}6\,\text{eV}
+E = \frac{k}{2r} - \frac{k}{r} = -\frac{k}{2r} = -\frac{2{,}307 \times 10^{-28}\,\text{J\,m}}{2 \times 5{,}29 \times 10^{-11}\,\text{m}} \approx -2{,}18 \times 10^{-18}\,\text{J} \approx -13{,}6\,\text{eV}
 $$
 
 che è l'energia dello **stato fondamentale**: per strappare l'elettrone all'atomo occorrono $13{,}6$ elettronvolt[^ev]. I due valori coincidono con quelli esatti, che si ricavano dall'equazione di Schrödinger[^schrodinger]. Poiché la stima della quantità di moto come $\hbar/r$ vale solo come ordine di grandezza, stime altrettanto ragionevoli darebbero valori un po' diversi, ma sempre dello stesso ordine. Il ragionamento mostra quindi l'essenziale: è il principio di indeterminazione a impedire all'elettrone di precipitare sul nucleo, mentre le dimensioni degli atomi dipendono dal compromesso fra l'energia cinetica imposta dall'indeterminazione e l'attrazione elettrica del nucleo, che fissa il raggio nello stato di minima energia.
@@ -287,25 +287,25 @@ che è l'energia dello **stato fondamentale**: per strappare l'elettrone all'ato
 
 ### La larghezza naturale della riga Lyman alfa
 
-La riga Lyman alfa, a $121{,}57\,\text{nm}$ nel lontano ultravioletto, è emessa quando l'elettrone dell'atomo di idrogeno passa dal secondo livello allo stato fondamentale. Lo stato fondamentale è stabile, per cui la larghezza della riga dipende solo dalla vita media del livello superiore, che vale $\tau = 1{,}596 \times 10^{-9}\,\text{s}$[^nist]. La larghezza naturale in frequenza è:
+La riga Lyman alfa, a $121{,}57\,\text{nm}$ nel lontano ultravioletto, è emessa quando l'elettrone dell'atomo di idrogeno passa dal secondo livello allo stato fondamentale. Lo stato fondamentale è stabile, per cui la larghezza della riga dipende solo dalla vita media del livello superiore, che vale $\tau \approx 1{,}596 \times 10^{-9}\,\text{s}$[^nist]. La larghezza naturale in frequenza è:
 
 $$
-\Delta\nu = \frac{1}{2\pi\tau} = \frac{1}{2\pi \times 1{,}596 \times 10^{-9}\,\text{s}} = 9{,}97 \times 10^{7}\,\text{Hz}
+\Delta\nu = \frac{1}{2\pi\tau} = \frac{1}{2\pi \times 1{,}596 \times 10^{-9}\,\text{s}} \approx 9{,}972 \times 10^{7}\,\text{Hz}
 $$
 
 [^nist]: La vita media è l'inverso della probabilità di transizione per unità di tempo, che per questa riga vale $6{,}2649 \times 10^{8}\,\text{s}^{-1}$ secondo i dati spettroscopici del NIST, l'istituto di metrologia degli Stati Uniti.
 
-cioè circa cento megahertz. Per tradurla in lunghezza d'onda si parte dalla relazione $\lambda = c/\nu$, dove $c$ è la velocità della luce nel vuoto. Qui la frequenza della riga vale $c/\lambda = 2{,}466 \times 10^{15}\,\text{Hz}$, circa $25$ milioni di volte la larghezza naturale. Quando la variazione di frequenza è così piccola rispetto alla frequenza stessa, la **larghezza relativa** della riga, cioè la sua larghezza divisa per il valore centrale, è la stessa in frequenza e in lunghezza d'onda: $\Delta\lambda/\lambda = \Delta\nu/\nu$. Moltiplicando entrambi i membri per $\lambda$ si ha $\Delta\lambda = \lambda\,\Delta\nu/\nu$. Dalla relazione $\lambda = c/\nu$ si ricava poi $1/\nu = \lambda/c$ e, sostituendo, si ottiene $\Delta\lambda = \lambda \times \Delta\nu \times \lambda/c = \lambda^2\,\Delta\nu/c$, cioè:
+cioè circa cento megahertz. Per tradurla in lunghezza d'onda si parte dalla relazione $\lambda = c/\nu$, dove $c$ è la velocità della luce nel vuoto. Qui la frequenza della riga vale $c/\lambda \approx 2{,}466 \times 10^{15}\,\text{Hz}$, circa $25$ milioni di volte la larghezza naturale. Quando la variazione di frequenza è così piccola rispetto alla frequenza stessa, la **larghezza relativa** della riga, cioè la sua larghezza divisa per il valore centrale, è la stessa in frequenza e in lunghezza d'onda: $\Delta\lambda/\lambda = \Delta\nu/\nu$. Moltiplicando entrambi i membri per $\lambda$ si ha $\Delta\lambda = \lambda\,\Delta\nu/\nu$. Dalla relazione $\lambda = c/\nu$ si ricava poi $1/\nu = \lambda/c$ e, sostituendo, si ottiene $\Delta\lambda = \lambda \times \Delta\nu \times \lambda/c = \lambda^2\,\Delta\nu/c$, cioè:
 
 $$
-\Delta\lambda = \frac{(1{,}2157 \times 10^{-7}\,\text{m})^2 \times 9{,}97 \times 10^{7}\,\text{Hz}}{2{,}998 \times 10^{8}\,\text{m/s}} = 4{,}92 \times 10^{-15}\,\text{m}
+\Delta\lambda = \frac{(1{,}2157 \times 10^{-7}\,\text{m})^2 \times 9{,}972 \times 10^{7}\,\text{Hz}}{2{,}998 \times 10^{8}\,\text{m/s}} \approx 4{,}92 \times 10^{-15}\,\text{m}
 $$
 
 pari a circa cinque milionesimi di nanometro. È la larghezza minima che la riga può avere, imposta dal principio di indeterminazione: il livello superiore esiste in media per appena $1{,}6$ nanosecondi e, per la relazione fra energia e tempo, la sua energia non può essere definita meglio di così. Il confronto fra le due larghezze relative conferma che sono uguali:
 
 $$
 \begin{aligned}
-\frac{\Delta\nu}{\nu} &= \frac{9{,}97 \times 10^{7}\,\text{Hz}}{2{,}466 \times 10^{15}\,\text{Hz}} \approx 4{,}04 \times 10^{-8} \\[6pt]
+\frac{\Delta\nu}{\nu} &= \frac{9{,}972 \times 10^{7}\,\text{Hz}}{2{,}466 \times 10^{15}\,\text{Hz}} \approx 4{,}04 \times 10^{-8} \\[6pt]
 \frac{\Delta\lambda}{\lambda} &= \frac{4{,}92 \times 10^{-15}\,\text{m}}{1{,}2157 \times 10^{-7}\,\text{m}} \approx 4{,}05 \times 10^{-8}
 \end{aligned}
 $$
@@ -313,7 +313,7 @@ $$
 La piccola differenza nell'ultima cifra dipende solo dagli arrotondamenti. L'intervallo di energie corrispondente alla larghezza della riga è:
 
 $$
-\Gamma = \frac{\hbar}{\tau} = \frac{1{,}0546 \times 10^{-34}\,\text{J\,s}}{1{,}596 \times 10^{-9}\,\text{s}} = 6{,}61 \times 10^{-26}\,\text{J} \approx 4{,}1 \times 10^{-7}\,\text{eV}
+\Gamma = \frac{\hbar}{\tau} = \frac{1{,}0546 \times 10^{-34}\,\text{J\,s}}{1{,}596 \times 10^{-9}\,\text{s}} \approx 6{,}61 \times 10^{-26}\,\text{J} \approx 4{,}1 \times 10^{-7}\,\text{eV}
 $$
 
 circa quaranta miliardesimi dell'energia del fotone emesso quando l'elettrone passa dal secondo livello allo stato fondamentale, che vale $10{,}2\,\text{eV}$. È di nuovo la stessa larghezza relativa trovata in frequenza e in lunghezza d'onda:
@@ -327,13 +327,13 @@ Il motivo è la relazione $E = h\nu$: l'energia è proporzionale alla frequenza,
 La larghezza naturale è minuscola anche rispetto agli altri effetti presenti in una stella. In un'atmosfera stellare a $10\,000\,\text{K}$, gli atomi di idrogeno si muovono in tutte le direzioni e l'effetto Doppler[^doppler] sposta la lunghezza d'onda di ciascun fotone di una quantità diversa. La larghezza a metà altezza della riga allargata in questo modo dipende da come sono distribuite le velocità degli atomi lungo la linea di vista. Queste velocità seguono una gaussiana, la cui larghezza a metà altezza è $v = \sqrt{8 \ln 2\; k_B T / m_H}$, dove $k_B$ è la costante di Boltzmann[^boltzmann], $m_H$ la massa dell'atomo di idrogeno e $\ln 2 \approx 0{,}693$ il logaritmo naturale di $2$, un fattore che nasce dal calcolo della larghezza a metà altezza:
 
 $$
-v = \sqrt{\frac{8 \times 0{,}693 \times 1{,}381 \times 10^{-23}\,\text{J/K} \times 10^{4}\,\text{K}}{1{,}674 \times 10^{-27}\,\text{kg}}} = 2{,}14 \times 10^{4}\,\text{m/s}
+v = \sqrt{\frac{8 \times 0{,}693 \times 1{,}381 \times 10^{-23}\,\text{J/K} \times 10^{4}\,\text{K}}{1{,}674 \times 10^{-27}\,\text{kg}}} \approx 2{,}139 \times 10^{4}\,\text{m/s}
 $$
 
 e vale:
 
 $$
-\Delta\lambda_D = \lambda\, \frac{v}{c} = 1{,}2157 \times 10^{-7}\,\text{m} \times \frac{2{,}14 \times 10^{4}\,\text{m/s}}{2{,}998 \times 10^{8}\,\text{m/s}} = 8{,}67 \times 10^{-12}\,\text{m}
+\Delta\lambda_D = \lambda\, \frac{v}{c} = 1{,}2157 \times 10^{-7}\,\text{m} \times \frac{2{,}139 \times 10^{4}\,\text{m/s}}{2{,}998 \times 10^{8}\,\text{m/s}} \approx 8{,}67 \times 10^{-12}\,\text{m}
 $$
 
 [^doppler]: L'**effetto Doppler** è la variazione della lunghezza d'onda di una radiazione dovuta al moto della sorgente lungo la linea di vista: la lunghezza d'onda si accorcia se la sorgente si avvicina e si allunga se si allontana, in proporzione al rapporto fra la velocità della sorgente e quella della luce.
@@ -343,7 +343,7 @@ $$
 L'agitazione termica allarga la riga circa $1\,800$ volte più del principio di indeterminazione. La velocità $v$ scala con la radice quadrata della temperatura, quindi anche la larghezza Doppler scala con $\sqrt{T}$: raffreddando il gas, la riga si restringe. Per trovare la temperatura alla quale la larghezza Doppler scende fino a eguagliare quella naturale basta moltiplicare $10\,000\,\text{K}$ per il quadrato del rapporto fra le due larghezze:
 
 $$
-T = 10\,000\,\text{K} \times \left(\frac{4{,}92 \times 10^{-15}\,\text{m}}{8{,}67 \times 10^{-12}\,\text{m}}\right)^2 = 3{,}2 \times 10^{-3}\,\text{K}
+T = 10\,000\,\text{K} \times \left(\frac{4{,}92 \times 10^{-15}\,\text{m}}{8{,}67 \times 10^{-12}\,\text{m}}\right)^2 \approx 3{,}2 \times 10^{-3}\,\text{K}
 $$
 
 cioè circa tre millesimi di kelvin, una temperatura molto più bassa di quella di qualunque oggetto astronomico, che si raggiunge solo in laboratorio. La larghezza naturale, invece, non dipende dalla temperatura: è il limite di fondo, al di sotto del quale nessuna riga spettrale può scendere.

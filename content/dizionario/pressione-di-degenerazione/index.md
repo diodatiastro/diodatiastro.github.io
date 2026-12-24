@@ -170,7 +170,7 @@ Fin qui abbiamo espresso la pressione di degenerazione in funzione della densit�
 
 $$n = \frac{\rho}{\mu_e m_u}$$
 
-Qui $m_u = 1{,}6605 \times 10^{-27}\ \mathrm{kg}$ è l'**unità di massa atomica**, circa la massa di un protone o di un neutrone. Il numero $\mu_e$, detto **peso molecolare medio per elettrone**[^pesomolecolare], indica quante unità di massa atomica ci sono, in media, per ogni elettrone libero. Si ottiene dividendo il numero di protoni e neutroni del nucleo per il numero di elettroni dell'atomo, che è uguale a quello dei protoni:
+Qui $m_u \approx 1{,}6605 \times 10^{-27}\ \mathrm{kg}$ è l'**unità di massa atomica**, circa la massa di un protone o di un neutrone. Il numero $\mu_e$, detto **peso molecolare medio per elettrone**[^pesomolecolare], indica quante unità di massa atomica ci sono, in media, per ogni elettrone libero. Si ottiene dividendo il numero di protoni e neutroni del nucleo per il numero di elettroni dell'atomo, che è uguale a quello dei protoni:
 
 - idrogeno: 1 protone, 1 elettrone, quindi $\mu_e = 1/1 = 1$;
 - elio: 2 protoni e 2 neutroni, 2 elettroni, quindi $\mu_e = 4/2 = 2$;
@@ -459,7 +459,7 @@ mentre per elettroni ultrarelativistici è:
 
 $$P_{\text{deg, rel}} \approx 0{,}77\,\hbar c\, n^{4/3}$$
 
-Entrambe contengono una potenza della densità numerica degli elettroni, che per Sirio B vale $n = 8{,}4 \times 10^{35}\ \mathrm{m^{-3}}$. Conviene calcolare prima la radice cubica, $n^{1/3} \approx 9{,}4 \times 10^{11}\ \mathrm{m^{-1}}$, da cui si ottengono $n^{5/3} = (n^{1/3})^5 \approx 7{,}5 \times 10^{59}\ \mathrm{m^{-5}}$ e $n^{4/3} = n \cdot n^{1/3} \approx 7{,}9 \times 10^{47}\ \mathrm{m^{-4}}$. Sostituendo i valori nella prima formula si ottiene:
+Entrambe contengono una potenza della densità numerica degli elettroni, che per Sirio B vale $n \approx 8{,}4 \times 10^{35}\ \mathrm{m^{-3}}$. Conviene calcolare prima la radice cubica, $n^{1/3} \approx 9{,}4 \times 10^{11}\ \mathrm{m^{-1}}$, da cui si ottengono $n^{5/3} = (n^{1/3})^5 \approx 7{,}5 \times 10^{59}\ \mathrm{m^{-5}}$ e $n^{4/3} = n \cdot n^{1/3} \approx 7{,}9 \times 10^{47}\ \mathrm{m^{-4}}$. Sostituendo i valori nella prima formula si ottiene:
 
 $$P_{\text{deg}} \approx 1{,}91 \times \frac{(1{,}055 \times 10^{-34})^2}{9{,}11 \times 10^{-31}} \times 7{,}5 \times 10^{59} \approx 1{,}7 \times 10^{22}\ \mathrm{Pa}$$
 

@@ -23,7 +23,7 @@ $$
 A titolo di esempio, applichiamo la formula all’orbita terrestre, usando i dati noti per il semiasse maggiore dell’orbita $a$, che corrisponde all’unità astronomica ($\text{au}$), e il semiasse minore dell’orbita $b$, entrambi espressi in km:
 
 $$
-e_{\text{Terra}} = \sqrt{1 - \frac{{(\approx 149\,577\,000)}^2}{{(\approx 149\,598\,000)}^2}}\approx 0{,}01675
+e_{\text{Terra}} = \sqrt{1 - \frac{{(\approx 149\,577\,000)}^2}{{(\approx 149\,598\,000)}^2}}\approx 0{,}01676
 $$
 
 Il risultato ottenuto è in ottimo accordo con il valore canonico di **$0{,}0167$**.
@@ -42,10 +42,10 @@ In pratica, $c$ si ottiene applicando il teorema di Pitagora alle misure dei due
 
 $$
 e_{\text{Terra}}=  \frac{c}{a} = \frac{\sqrt{(149\,598\,000) 
-^2 - (149\,577\,000)^2}}{149\,598\,000}\approx 0{,}01675
+^2 - (149\,577\,000)^2}}{149\,598\,000}\approx 0{,}01676
 $$
 
-Otteniamo lo stesso risultato del calcolo precedente, $e \approx 0{,}01675$, con in più la determinazione della distanza focale $c$, che per l’orbita terrestre, è uguale a:
+Otteniamo lo stesso risultato del calcolo precedente, $e \approx 0{,}01676$, con in più la determinazione della distanza focale $c$, che per l’orbita terrestre, è uguale a:
 
 $$
 c\approx\sqrt{(149\,598\,000) 
@@ -73,7 +73,7 @@ $$
 Anche qui, usiamo i dati della Terra per un calcolo esemplificativo:
 
 $$
-e_{\text{Terra}} = \frac{152\,105\,000 - 147\,091\,000}{{152\,105\,000 + 147\,091\,000}}\approx 0{,}01675
+e_{\text{Terra}} = \frac{152\,105\,000 - 147\,091\,000}{{152\,105\,000 + 147\,091\,000}}\approx 0{,}01676
 $$
 
 Otteniamo anche in questo caso un valore di $e$ perfettamente in linea con il dato ufficiale citato in letteratura ($e = 0{,}0167$).

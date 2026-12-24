@@ -120,15 +120,15 @@ $$P_{\text{anni}} \approx a^{3/2} = 39{,}33866^{3/2} \approx 246{,}73\; \text{an
 
 L’applicazione della formula ci dice che un giro completo di Plutone intorno al Sole dura poco meno di 247 anni! Moltiplicando per la durata dell’anno terrestre, otteniamo il periodo orbitale di Plutone in giorni terrestri:
 
-$$246{,}73\times365{,}25=90118\;\text{giorni}.$$
+$$246{,}73\times365{,}25\approx 90118\;\text{giorni}.$$
 
 Possiamo ora calcolare il moto medio giornaliero $n$ dividendo l’angolo giro per il periodo orbitale di Plutone espresso in giorni:
 
-$$n=\frac{360^{\circ}}{90118}\approx 0{,}0039947^{\circ} \;\text{al giorno}$$
+$$n=\frac{360^{\circ}}{90118}\approx 0{,}0039948^{\circ} \;\text{al giorno}$$
 
 Ora abbiamo tutti gli elementi per calcolare l’anomalia media al 7 luglio 2026:
 
-$$M = M_0 + (n \cdot \Delta t) = 53{,}93394^{\circ} + (0{,}0039947^{\circ} \times 28) \approx \mathbf{54{,}0458^{\circ}}$$
+$$M = M_0 + (n \cdot \Delta t) = 53{,}93394^{\circ} + (0{,}0039948^{\circ} \times 28) \approx \mathbf{54{,}0458^{\circ}}$$
 
 Per chi si fosse perso nei calcoli, abbiamo aggiunto al valore di $M$ riportato nel database della IAU, indicato nell’equazione con $M_0$, le frazioni di grado di moto medio percorse da Plutone nei 28 giorni trascorsi dal 9 giugno 2026. L’anomalia media $M$ odierna è dunque approssimativamente pari a $54{,}0458^{\circ}$.
 
@@ -136,61 +136,61 @@ Siamo arrivati al punto in cui possiamo applicare l’equazione di Keplero per r
 
 $$M_{\text{rad}} = 54{,}0458 \times \frac{\pi}{180} \approx \mathbf{0{,}94328 \text{ rad}}$$
 
-Ora abbiamo il tempo medio $M$ in radianti (circa $0{,}94328$) e lo “schiacciamento” dell’ellisse orbitale di Plutone ($e = 0{,}247652$). Per ricavare l’**anomalia eccentrica** $E$, dobbiamo risolvere l’equazione trascendente $M = E−e \sin ⁡E$, con il metodo iterativo, per via di successive approssimazioni. La riscriviamo pertanto come:
+Ora abbiamo il tempo medio $M$ in radianti (circa $0{,}94328$) e lo “schiacciamento” dell’ellisse orbitale di Plutone ($e = 0{,}247652$). Per ricavare l’**anomalia eccentrica** $E$, dobbiamo risolvere l’equazione trascendente $M = E-e \sin ⁡E$, con il metodo iterativo, per via di successive approssimazioni. La riscriviamo pertanto come:
 
 $$E_{n+1} =M+e \sin E_n$$
 
 Come prima ipotesi, proviamo a vedere se $E$ può essere uguale a $M$:
 
-$$\begin{aligned} E_1 &= 0{,}94328 + 0{,}247652 \cdot \sin(0{,}94328) \\ &= 0{,}94328 + 0{,}247652 \cdot 0{,}80953 \approx \mathbf{1{,}14376 \text{ rad}} \end{aligned}$$
+$$\begin{aligned} E_1 &= 0{,}94328 + 0{,}247652 \cdot \sin(0{,}94328) \\ &\approx 0{,}94328 + 0{,}247652 \cdot 0{,}80949 \approx \mathbf{1{,}14375 \text{ rad}} \end{aligned}$$
 
 Nella seconda iterazione, ripetiamo il calcolo, sostituendo $E_1$ alla prima ipotesi (il numero tra parentesi):
 
-$$\begin{aligned} E_2 &= 0{,}94328 + 0{,}247652 \cdot \sin(1{,}14376) \\ &= 0{,}94328 + 0{,}247652 \cdot 0{,}91024 \approx \mathbf{1{,}16870 \text{ rad}} \end{aligned}$$
+$$\begin{aligned} E_2 &= 0{,}94328 + 0{,}247652 \cdot \sin(1{,}14375) \\ &\approx 0{,}94328 + 0{,}247652 \cdot 0{,}91019 \approx \mathbf{1{,}16869 \text{ rad}} \end{aligned}$$
 
 Continuiamo il ciclo di iterazioni in base allo stesso principio:
 
-$$\begin{aligned} E_3 &= 0{,}94328 + 0{,}247652 \cdot \sin(1{,}16870) \\ &= 0{,}94328 + 0{,}247652 \cdot 0{,}92015 \approx \mathbf{1{,}17115 \text{ rad}} \end{aligned}$$
+$$\begin{aligned} E_3 &= 0{,}94328 + 0{,}247652 \cdot \sin(1{,}16869) \\ &\approx 0{,}94328 + 0{,}247652 \cdot 0{,}92024 \approx \mathbf{1{,}17118 \text{ rad}} \end{aligned}$$
 
 Alla quarta iterazione notiamo che i valori di $E$ stanno convergendo rapidamente verso un punto preciso:
 
-$$E_4 = 0{,}94328 + 0{,}247652 \cdot \sin(1{,}17115) \approx \mathbf{1{,}17139 \text{ rad}}$$
+$$E_4 = 0{,}94328 + 0{,}247652 \cdot \sin(1{,}17118) \approx \mathbf{1{,}17142 \text{ rad}}$$
 
 Possiamo fermarci a $\approx \mathbf{1{,}1714}$ **radianti**, perché ogni successiva iterazione aumenterebbe la precisione solo di pochi decimali. Ora, per comodità visiva, riconvertiamo il risultato in gradi:
 
-$$1{,}1714 \times \frac{180}{\pi} \approx \mathbf{67{,}11^\circ}$$
+$$1{,}1714 \times \frac{180}{\pi} \approx \mathbf{67{,}12^\circ}$$
 
-L’anomalia eccentrica $E$ di Plutone alla data odierna è dunque di circa $\mathbf{67{,}11^\circ}$. Abbiamo finalmente tutti gli elementi necessari per calcolare l’anomalia vera, ovvero l'angolo reale Plutone-Sole-Perielio sul piano dell'orbita, usando la formula trigonometrica standard citata più sopra, ovvero:
+L’anomalia eccentrica $E$ di Plutone alla data odierna è dunque di circa $\mathbf{67{,}12^\circ}$. Abbiamo finalmente tutti gli elementi necessari per calcolare l’anomalia vera, ovvero l'angolo reale Plutone-Sole-Perielio sul piano dell'orbita, usando la formula trigonometrica standard citata più sopra, ovvero:
 
 $$\tan \left(\frac{\nu}{2}\right)=\sqrt{\frac{1+e}{1-e}\cdot} \tan \left(\frac{E}{2}\right)$$
 
 Cominciamo col risolvere la radice quadrata basata sull’eccentricità:
 
-$$\sqrt{\frac{1+0{,}247652}{1-0{,}247652}} = \sqrt{\frac{1{,}247652}{0{,}752348}} = \sqrt{1{,}65834} \approx \mathbf{1{,}28776}$$
+$$\sqrt{\frac{1+0{,}247652}{1-0{,}247652}} = \sqrt{\frac{1{,}247652}{0{,}752348}} \approx \sqrt{1{,}65834} \approx \mathbf{1{,}28777}$$
 
 Passiamo ora al calcolo della tangente di $E\over 2$. Dal passo precedente sappiamo che:
 
-$${E\over2} = {67{,}11^\circ \over 2} = 33{,}555^\circ$$
+$${E\over2} = {67{,}12^\circ \over 2} = 33{,}56^\circ$$
 
 Da cui segue:
 
-$$\tan(33{,}555^\circ) \approx \mathbf{0{,}66329}$$
+$$\tan(33{,}56^\circ) \approx \mathbf{0{,}66339}$$
 
 Non ci resta che moltiplicare i due fattori:
 
-$$\tan\left(\frac{\nu}{2}\right) = 1{,}28776 \times 0{,}66329 \approx \mathbf{0{,}85416}$$
+$$\tan\left(\frac{\nu}{2}\right) = 1{,}28777 \times 0{,}66339 \approx \mathbf{0{,}85429}$$
 
 A questo punto troviamo l'arcotangente per isolare $\nu\over 2$:
 
-$$\frac{\nu}{2} = \arctan(0{,}85416) \approx 40{,}50^\circ$$
+$$\frac{\nu}{2} = \arctan(0{,}85429) \approx 40{,}507^\circ$$
 
 Siamo all'ultimo passaggio. Portiamo $2$ al secondo membro dell’equazione e moltiplichiamo per $2$ per avere l'angolo finale:
 
-$$\nu = 40{,}50^\circ \times 2 = \mathbf{81{,}00^\circ}$$
+$$\nu \approx 40{,}507^\circ \times 2 \approx \mathbf{81{,}01^\circ}$$
 
-Grazie a questa lunga sequenza di calcoli, abbiamo estratto alla fine il dato geometrico puro: alla data in cui questo articolo è stato scritto **(7 luglio 2026)** l’anomalia vera di Plutone è di circa $\mathbf{81{,}00^\circ}$ [^4]. Significa che Plutone, nel suo lunghissimo viaggio di oltre $246$ anni intorno al Sole, ha superato il perielio - evento che sappiamo accadde esattamente il 5 settembre 1989 - e da allora è progredito lungo la sua ellisse orbitale di un angolo effettivo di $81^\circ$ rispetto alla direzione del suo punto di massimo avvicinamento al Sole.
+Grazie a questa lunga sequenza di calcoli, abbiamo estratto alla fine il dato geometrico puro: alla data in cui questo articolo è stato scritto **(7 luglio 2026)** l’anomalia vera di Plutone è di circa $\mathbf{81{,}01^\circ}$ [^4]. Significa che Plutone, nel suo lunghissimo viaggio di oltre $246$ anni intorno al Sole, ha superato il perielio - evento che sappiamo accadde esattamente il 5 settembre 1989 - e da allora è progredito lungo la sua ellisse orbitale di un angolo effettivo di $81^\circ$ rispetto alla direzione del suo punto di massimo avvicinamento al Sole.
 
-È degna di nota l’enorme differenza tra anomalia media ed anomalia vera, dovuta alla seconda legge di Keplero: se l’orbita fosse stata circolare, Plutone oggi si troverebbe a $\mathbf{54{,}04^\circ}$ dal perielio. Poiché invece l’orbita è molto eccentrica e Plutone si sta muovendo nella prima parte dell’orbita, dove è più vicino al Sole e quindi corre più velocemente, l’anomalia vera è drasticamente maggiore di quella media!
+È degna di nota l’enorme differenza tra anomalia media ed anomalia vera, dovuta alla seconda legge di Keplero: se l’orbita fosse stata circolare, Plutone oggi si troverebbe a $\mathbf{54{,}05^\circ}$ dal perielio. Poiché invece l’orbita è molto eccentrica e Plutone si sta muovendo nella prima parte dell’orbita, dove è più vicino al Sole e quindi corre più velocemente, l’anomalia vera è drasticamente maggiore di quella media!
 
 ## I necessari fattori di correzione
 

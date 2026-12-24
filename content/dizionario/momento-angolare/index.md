@@ -80,7 +80,7 @@ Si tratta di un numero enorme: oltre $26\,000$ miliardi di kg per metro quadro a
 Se spostiamo il calcolo del momento angolare a livello planetario otteniamo infatti numeri incredibili, quasi incomprensibili per la mente umana. Calcoliamo ad esempio il momento angolare orbitale della Terra attorno al Sole[^3]. I dati di massa, raggio e velocità orbitale del nostro pianeta sono i seguenti:
 
 - massa della Terra: $m = 5{,}972\times10^{24}\,\text{kg}$
-- raggio orbitale: $r = 1{,}496\times10^{11}\,\text{m} = 1\,\text{au}$
+- raggio orbitale: $r = 1{,}496\times10^{11}\,\text{m} \approx 1\,\text{au}$
 - velocità orbitale media: $v = 29{,}78\,\text{km/s} = 2{,}978\times10^{4}\,\text{m/s}$
 
 Svolgendo i calcoli, otteniamo:

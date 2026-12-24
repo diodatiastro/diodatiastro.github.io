@@ -92,15 +92,15 @@ Calcoliamo dunque l'area $\pi R^2$ di questo disco immaginario, sapendo che il r
 $$
 \begin{aligned}
 R &\approx 6371 \, \mathrm{km} = 6{,}371 \times 10^6 \, \mathrm{m} \\
-\pi R^2 &\approx 1{,}274 \times 10^{14} \, \mathrm{m^2}\\
-P &\approx 1361 \times 1{,}274 \times 10^{14} \approx 1{,}735 \times 10^{17} \, \mathrm{W}
+\pi R^2 &\approx 1{,}275 \times 10^{14} \, \mathrm{m^2}\\
+P &\approx 1361 \times 1{,}275 \times 10^{14} \approx 1{,}735 \times 10^{17} \, \mathrm{W}
 \end{aligned}
 $$
 
-Dai calcoli ricaviamo un numero enorme, intorno ai $173$ milioni di miliardi di watt, ma se lo moltiplichiamo per un'ora, cioè $3\,600$ secondi, otteniamo un valore davvero impressionante, circa $624$ *miliardi di miliardi* di joule:
+Dai calcoli ricaviamo un numero enorme, intorno ai $174$ milioni di miliardi di watt, ma se lo moltiplichiamo per un'ora, cioè $3\,600$ secondi, otteniamo un valore davvero impressionante, circa $625$ *miliardi di miliardi* di joule:
 
 $$
-{\text{Energia}\cdot \text{ora}} \approx 1{,}734 \times 10^{17} \times 3600 \approx 6{,}24 \times 10^{20} \, \text{J}
+{\text{Energia}\cdot \text{ora}} \approx 1{,}735 \times 10^{17} \times 3600 \approx 6{,}25 \times 10^{20} \, \text{J}
 $$
 
 ## Una fame di energia "stellare"

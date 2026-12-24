@@ -131,7 +131,7 @@ C'è un apparente paradosso in questa storia. La massa di 2MASS 1626+3925 calcol
 src="immagini/2mass1626-limite-fusione-metallicita.png" 
 width="" 
 alt="Grafico della massa minima per la fusione stabile dell'idrogeno in funzione della metallicità, con le due stime della massa di 2MASS 1626+3925 e le altre nane brune di transizione dell'alone." 
-caption="Il limite di massa per la fusione stabile dell'idrogeno sale al diminuire della metallicità (Zhang *et al.* 2017). Nel 2009 la stima della massa di 2MASS 1626+3925 cadeva proprio sul limite; con la metallicità rivista nel 2017 l'oggetto si trova appena sotto, fra le nane brune di transizione dell'alone (Zhang *et al.* 2018). La stima del 2009, ottenuta con modelli per $[\text{M/H}] = −1{,}0$, è collocata a $[\text{Fe/H}] = −1{,}3$, il valore a cui Zhang *et al.* fanno corrispondere quei modelli. Grafico: Claude."
+caption="Il limite di massa per la fusione stabile dell'idrogeno sale al diminuire della metallicità (Zhang *et al.* 2017). Nel 2009 la stima della massa di 2MASS 1626+3925 cadeva proprio sul limite; con la metallicità rivista nel 2017 l'oggetto si trova appena sotto, fra le nane brune di transizione dell'alone (Zhang *et al.* 2018). La stima del 2009, ottenuta con modelli per $[\text{M/H}] = -1{,}0$, è collocata a $[\text{Fe/H}] = -1{,}3$, il valore a cui Zhang *et al.* fanno corrispondere quei modelli. Grafico: Claude."
 >}}
 
 ## Una nana bruna di transizione

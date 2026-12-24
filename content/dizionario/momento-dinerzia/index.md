@@ -130,7 +130,7 @@ Otteniamo dunque:
 $$I_\oplus = 0{,}3307 \times M_\oplus R_\oplus^2 \approx 8{,}0\times10^{37}\,\text{kg}\,\text{m}^2$$
 È da notare che, se avessimo approssimato la Terra a una sfera omogenea, avremmo ottenuto un valore di $I$ pari a $9{,}7\times10^{37}\,\text{kg}\,\text{m}^2$. È uno scarto di circa il $17\%$ in meno, coerente con il fatto che il pianeta ha un nucleo ferroso molto più denso del mantello. In altre parole, influire sulla velocità di rotazione della Terra è *più facile* che se fosse una sfera omogenea, perché la massa è più concentrata verso il centro del pianeta.
 
-Nel caso del **Sole** lo scarto è ancora più drastico, e di molto. [Modelli strutturali solari](https://radiojove.gsfc.nasa.gov/education/sun/basics/material/sunfacts.htm) danno un fattore $I/MR^2$ di circa $0{,}059$, contro lo $0{,}4$ di una sfera omogenea. Con valori di massa e raggio pari a $M_\odot = 1{,}989\times10^{30}\,\text{kg}$ e $R_\odot = 6{,}957\times10^{8}\,\text{m}$, otteniamo per il Sole un momento d'inerzia di:
+Nel caso del **Sole** lo scarto è ancora più drastico, e di molto. [Modelli strutturali solari](https://radiojove.gsfc.nasa.gov/education/sun/basics/material/sunfacts.htm) danno un fattore $I/MR^2$ di circa $0{,}059$, contro lo $0{,}4$ di una sfera omogenea. Con valori di massa e raggio pari a $M_\odot \approx 1{,}989\times10^{30}\,\text{kg}$ e $R_\odot = 6{,}957\times10^{8}\,\text{m}$, otteniamo per il Sole un momento d'inerzia di:
 $$
 I_\odot = 0{,}059 \times M_\odot R_\odot^2 \approx 5{,}7\times10^{46}\,\text{kg}\,\text{m}^2
 $$

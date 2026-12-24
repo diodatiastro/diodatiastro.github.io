@@ -68,25 +68,25 @@ $$
 Facciamo un esempio concreto, applicando questa formula a Sirio, di cui conosciamo esattamente il raggio ($1{,}711$ raggi solari) e la temperatura ($9\,900\,\mathrm{K}$). Calcoliamo prima il quadrato del rapporto tra i raggi:
 
 $$
-\left(\frac{R}{R_\odot}\right)^2 = (1{,}711)^2 = 2{,}928
+\left(\frac{R}{R_\odot}\right)^2 = (1{,}711)^2 \approx 2{,}928
 $$
 
 Calcoliamo ora il rapporto tra le temperature di Sirio e del Sole:
 
 $$
-\frac{T}{T_\odot} = \frac{9900}{5772} = 1{,}715
+\frac{T}{T_\odot} = \frac{9900}{5772} \approx 1{,}715
 $$
 
 Calcoliamo poi la quarta potenza del risultato ottenuto:
 
 $$
-\left(\frac{T}{T_\odot}\right)^4 = (1{,}715)^4 = 8{,}651
+\left(\frac{T}{T_\odot}\right)^4 \approx (1{,}715)^4 \approx 8{,}651
 $$
 
 Moltiplichiamo infine il risultato delle due operazioni secondo quanto richiesto dalla formula:
 
 $$
-\frac{L_{Sirio}}{L_\odot} = 2{,}928 \times 8{,}651= 25{,}33
+\frac{L_{Sirio}}{L_\odot} = 2{,}928 \times 8{,}651\approx 25{,}33
 $$
 
 La legge di Stefan-Boltzmann ci dice, dunque, che Sirio è intrinsecamente circa $25$ volte più luminosa del Sole.
@@ -103,25 +103,25 @@ $$
 
 Possiamo applicare la legge del quadrato della distanza a Sirio, per cercare una conferma osservativa del valore calcolato con la legge di Stefan-Boltzmann.
 
-Sirio ha una magnitudine apparente visuale di $-1{,}46$. In base al tipo spettrale (A1V) e alla temperatura $(T_{eff} \approx 9\,900\,\mathrm{K})$, la correzione bolometrica $BC$ da applicare è approssimativamente $−0{,}30$. Sommando i due valori, si ottiene una magnitudine bolometrica apparente di $-1{,}76$. Da questo dato, attraverso calcoli che esulano dallo scopo di questo articolo, si ottiene il flusso di radiazione ricevuto da Sirio sulla Terra, che è:
+Sirio ha una magnitudine apparente visuale di $-1{,}46$. In base al tipo spettrale (A1V) e alla temperatura $(T_{eff} \approx 9\,900\,\mathrm{K})$, la correzione bolometrica $BC$ da applicare è approssimativamente $-0{,}30$. Sommando i due valori, si ottiene una magnitudine bolometrica apparente di $-1{,}76$. Da questo dato, attraverso calcoli che esulano dallo scopo di questo articolo, si ottiene il flusso di radiazione ricevuto da Sirio sulla Terra, che è:
 
 $$\approx 1{,}27 \times 10^{-7} \, \text{W/m}^2.$$
 
 La parallasse trigonometrica misurata dal satellite Hipparcos ci fornisce poi la distanza: $2{,}637$ parsec $(8{,}6$ anni luce$)$, corrispondente a $8{,}137 \times 10^{16}\,\mathrm{m}$. Possiamo ora finalmente applicare la formula che ci darà la luminosità di Sirio partendo dalla sua distanza e dal flusso apparente:
 
 $$
-4\pi d^2 = 4\pi \times (8{,}137 \times 10^{16})^2 = 4\pi \times 6{,}621 \times 10^{33} = 8{,}319 \times 10^{34} \, \text{m}^2
+4\pi d^2 = 4\pi \times (8{,}137 \times 10^{16})^2 \approx 4\pi \times 6{,}621 \times 10^{33} \approx 8{,}320 \times 10^{34} \, \text{m}^2
 $$
 
 Da ciò segue la luminosità della stella in watt:
 
 $$
-L_{Sirio} = 8{,}319 \times 10^{34} \times 1{,}27 \times 10^{-7} \approx 1{,}06 \times 10^{28} \, \text{W}
+L_{Sirio} = 8{,}320 \times 10^{34} \times 1{,}27 \times 10^{-7} \approx 1{,}057 \times 10^{28} \, \text{W}
 $$
 
 Infine ricaviamo il rapporto di luminosità con il Sole:
 
-$$\frac{L_{Sirio}}{L_\odot} = \frac{1{,}06 \times 10^{28}}{3{,}828 \times 10^{26}} \approx 27{,}6 \, L_\odot$$
+$$\frac{L_{Sirio}}{L_\odot} = \frac{1{,}057 \times 10^{28}}{3{,}828 \times 10^{26}} \approx 27{,}6$$
 
 Il valore ottenuto - circa $27{,}6$ luminosità solari - è in buon accordo con quello calcolato usando la legge di Stefan-Boltzmann $(25{,}33\;L_\odot)$, leggermente superiore ma entro il margine di incertezza legato alla correzione bolometrica applicata, un valore che non è mai definito con precisione assoluta.
 

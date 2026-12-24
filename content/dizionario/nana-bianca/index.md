@@ -369,9 +369,9 @@ caption="Una rappresentazione artistica di Sirio A e Sirio B. Crediti: [NASA](ht
 
 ### Lo spostamento verso il rosso di Sirio B
 
-Sirio B ha una [massa](https://doi.org/10.3847/1538-4357/aa6af8) di $1{,}018$ masse solari, cioè $M = 1{,}018 \times 1{,}989 \times 10^{30} \approx 2{,}025 \times 10^{30}\,\text{kg}$, e un [raggio](https://doi.org/10.1093/mnras/sty2404) di $0{,}00803$ raggi solari, cioè $R = 0{,}00803 \times 6{,}957 \times 10^{8} \approx 5{,}587 \times 10^{6}\,\text{m}$, circa $5\,590\,\text{km}$. Lo spostamento gravitazionale verso il rosso previsto, espresso come velocità, è:
+Sirio B ha una [massa](https://doi.org/10.3847/1538-4357/aa6af8) di $1{,}018$ masse solari, cioè $M = 1{,}018 \times 1{,}989 \times 10^{30} \approx 2{,}025 \times 10^{30}\,\text{kg}$, e un [raggio](https://doi.org/10.1093/mnras/sty2404) di $0{,}00803$ raggi solari, cioè $R = 0{,}00803 \times 6{,}957 \times 10^{8} \approx 5{,}586 \times 10^{6}\,\text{m}$, circa $5\,590\,\text{km}$. Lo spostamento gravitazionale verso il rosso previsto, espresso come velocità, è:
 
-$$v \approx \frac{G M}{R c} = \frac{6{,}674 \times 10^{-11} \times 2{,}025 \times 10^{30}}{5{,}587 \times 10^{6} \times 2{,}998 \times 10^{8}} = \frac{1{,}351 \times 10^{20}}{1{,}675 \times 10^{15}} \approx 8{,}07 \times 10^{4}\ \text{m/s}$$
+$$v \approx \frac{G M}{R c} = \frac{6{,}674 \times 10^{-11} \times 2{,}025 \times 10^{30}}{5{,}586 \times 10^{6} \times 2{,}998 \times 10^{8}} \approx \frac{1{,}351 \times 10^{20}}{1{,}675 \times 10^{15}} \approx 8{,}07 \times 10^{4}\ \text{m/s}$$
 
 cioè circa $80{,}7\,\text{km/s}$, in ottimo accordo con gli $80{,}65 \pm 0{,}77\,\text{km/s}$ misurati da Joyce e colleghi. Per il Sole, con una massa $1{,}018$ volte minore e un raggio $125$ volte maggiore, lo stesso calcolo dà circa $0{,}64\,\text{km/s}$.
 
@@ -379,7 +379,7 @@ cioè circa $80{,}7\,\text{km/s}$, in ottimo accordo con gli $80{,}65 \pm 0{,}77
 
 Con gli stessi valori:
 
-$$g = \frac{G M}{R^2} = \frac{6{,}674 \times 10^{-11} \times 2{,}025 \times 10^{30}}{(5{,}587 \times 10^{6})^2} = \frac{1{,}351 \times 10^{20}}{3{,}121 \times 10^{13}} \approx 4{,}33 \times 10^{6}\ \text{m/s}^2$$
+$$g = \frac{G M}{R^2} = \frac{6{,}674 \times 10^{-11} \times 2{,}025 \times 10^{30}}{(5{,}586 \times 10^{6})^2} \approx \frac{1{,}351 \times 10^{20}}{3{,}120 \times 10^{13}} \approx 4{,}33 \times 10^{6}\ \text{m/s}^2$$
 
 circa $440\,000$ volte l'accelerazione di gravità sulla superficie della Terra ($9{,}81\,\text{m/s}^2$). Una persona di $70\,\text{kg}$ peserebbe su Sirio B intorno alle $31\,000$ tonnellate. In unità CGS, $g \approx 4{,}33 \times 10^{8}\,\text{cm/s}^2$; quindi:
 
@@ -407,7 +407,7 @@ $$T \approx \left(\frac{0{,}026}{1{,}018}\right)^{2/7} \times 10^{8}\ \text{K} \
 
 cioè circa $35$ milioni di kelvin, un valore che ricade nello stesso ordine di grandezza di quello dei modelli moderni, che calcolano per Sirio B una temperatura del nucleo di circa $23$ milioni di kelvin. 
 
-Per il tempo di raffreddamento conviene lavorare in unità CGS, come Mestel: $\mathcal{R} = 8{,}314 \times 10^{7}\,\mathrm{erg\,mol^{-1}\,K^{-1}}$, $M = 2{,}025 \times 10^{33}\,\text{g}$ e $L = 0{,}026 \times 3{,}828 \times 10^{33} \approx 9{,}95 \times 10^{31}\,\text{erg/s}$. Con un nucleo di carbonio, $A = 12$:
+Per il tempo di raffreddamento conviene lavorare in unità CGS, come Mestel: $\mathcal{R} \approx 8{,}314 \times 10^{7}\,\mathrm{erg\,mol^{-1}\,K^{-1}}$, $M = 2{,}025 \times 10^{33}\,\text{g}$ e $L = 0{,}026 \times 3{,}828 \times 10^{33} \approx 9{,}95 \times 10^{31}\,\text{erg/s}$. Con un nucleo di carbonio, $A = 12$:
 
 $$t \approx 0{,}6\,\frac{\mathcal{R}\,M\,T}{A\,L} = 0{,}6 \times \frac{8{,}314 \times 10^{7} \times 2{,}025 \times 10^{33} \times 3{,}5 \times 10^{7}}{12 \times 9{,}95 \times 10^{31}} \approx 3{,}0 \times 10^{15}\ \text{s}$$
 

@@ -79,7 +79,7 @@ Impostiamo ora i valori noti di massa e raggio solare:
 
 $$
 \begin{aligned}
-M_\odot &= 1{,}989 \times 10^{30}\,\mathrm{kg} \\[4pt]
+M_\odot &\approx 1{,}989 \times 10^{30}\,\mathrm{kg} \\[4pt]
 R_\odot &= 6{,}957 \times 10^{8}\,\mathrm{m}
 \end{aligned}
 $$
@@ -88,9 +88,9 @@ e passiamo finalmente a eseguire i calcoli:
 
 $$
 \begin{aligned}
-M_\odot^2 &= 3{,}956 \times 10^{60}\,\mathrm{kg}^2 \\[4pt]
-G\,M_\odot^2 &= 2{,}640 \times 10^{50}\,\mathrm{kg\,m^3\,s^{-2}}  \\[4pt]
-R_\odot^4 &= 2{,}343 \times 10^{35}\,\mathrm{m}^4 \\[4pt]
+M_\odot^2 &\approx 3{,}956 \times 10^{60}\,\mathrm{kg}^2 \\[4pt]
+G\,M_\odot^2 &\approx 2{,}640 \times 10^{50}\,\mathrm{kg\,m^3\,s^{-2}}  \\[4pt]
+R_\odot^4 &\approx 2{,}343 \times 10^{35}\,\mathrm{m}^4 \\[4pt]
 P_c &\approx \frac{3 \times 2{,}640 \times 10^{50}}{4\pi \times 2{,}343 \times 10^{35}} \\[4pt]
 P_c &\approx 2{,}7 \times 10^{14}\,\mathrm{Pa}
 \end{aligned}

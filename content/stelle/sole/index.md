@@ -76,12 +76,12 @@ Numeri a parte, parleremo di fenomeni che hanno a che fare con il calore, la pre
 | $\text{kWh}$  | $1$ kilowattora $=10^3\,\text{Wh} = 3{,}6 \times 10^6\,\text{J}$ |
 | $\text{MWh}$  |$1$ megawattora $=10^6\,\text{Wh} = 3{,}6 \times 10^9\,\text{J}$ |
 | $\text{GWh}$  | $1$ gigawattora $=10^9\,\text{Wh} = 3{,}6 \times 10^{12}\,\text{J}$ |
-| $\text{toe}$  | $1$ tonnellata equivalente di petrolio $=4{,}187 \times 10^{10}\,\text{J}$ |
-| $\text{Mtoe}$ | $1\,\text{Mtoe}=10^6\,\text{toe} = 4{,}187 \times 10^{16}\,\text{J}$ |
+| $\text{toe}$  | $1$ tonnellata equivalente di petrolio $\approx 4{,}187 \times 10^{10}\,\text{J}$ |
+| $\text{Mtoe}$ | $1\,\text{Mtoe}=10^6\,\text{toe} \approx 4{,}187 \times 10^{16}\,\text{J}$ |
 | $\text{Mt TNT}$  | $1$ megaton di TNT $=4{,}184 \times 10^{15}\,\text{J}$ |
-| $\text{eV}$  | $1$ elettronvolt $=1{,}602 \times 10^{-19}\,\text{J}$ |
-| $\text{keV}$  |$1$ kiloelettronvolt $=10^3\,\text{eV} = 1{,}602 \times 10^{-16}\,\text{J}$ |
-| $\text{MeV}$  |$1$ megaelettronvolt $=10^6\,\text{eV} = 1{,}602 \times 10^{-13}\,\text{J}$ |
+| $\text{eV}$  | $1$ elettronvolt $\approx 1{,}602 \times 10^{-19}\,\text{J}$ |
+| $\text{keV}$  |$1$ kiloelettronvolt $=10^3\,\text{eV} \approx 1{,}602 \times 10^{-16}\,\text{J}$ |
+| $\text{MeV}$  |$1$ megaelettronvolt $=10^6\,\text{eV} \approx 1{,}602 \times 10^{-13}\,\text{J}$ |
 | $\text{Pa}$ | $1$ pascal è la pressione esercitata da una forza di un newton distribuita uniformemente su una superficie di un metro quadrato $1\,\text{Pa}=1\,\text{N}/\text{m}^2$ |
 | $\text{bar}$ | $1\,\text{bar}= 10^5\,\text{Pa} = 100\,000 \,\text{Pa}$, simile alla pressione atmosferica al livello del mare ($101{,}325\,\text{kPa}$) |
 | $\text{kg}$  | $1$ chilogrammo $=10^3\,\text{g}$ (mille grammi) |
@@ -283,7 +283,7 @@ L'equivalenza tra massa ed energia racchiusa nell'equazione di Einstein ci perme
 A quale prezzo il Sole può sostenere un simile ritmo di produzione dell'energia? La risposta va cercata nell'equivalenza tra massa ed energia, che Einstein racchiuse nell'equazione più citata della storia della fisica, enunciata nel 1905: $E = mc^2$.
 
 L'energia — dice l'equazione — è uguale (almeno nei corpi in stato di quiete) alla massa per il quadrato della velocità della luce. Ma noi conosciamo, ormai, grazie alla costante solare moltiplicata per la superficie della sfera con raggio uguale a $1$ unità astronomica, qual è l'energia totale emessa dal Sole in un secondo: $3{,}827 \times 10^{26}\,\text{J}$. Possiamo ricavare, dunque, dall'equazione di Einstein il termine che non conosciamo, cioè la quantità di massa solare che deve essere trasformata ogni secondo in energia. Ci basta a tal fine modificare i membri dell'equazione, in modo che l'incognita sia la massa invece che l'energia. Avremo così: $m = E/c^2$, e cioè:
-$$\text{Massa (kg)} = \frac{3{,}827 \times 10^{26}\,\text{J}}{(2{,}997 \times 10^8\,\text{m/s})^2}$$
+$$\text{Massa (kg)} = \frac{3{,}827 \times 10^{26}\,\text{J}}{(2{,}998 \times 10^8\,\text{m/s})^2}$$
 Eseguendo il calcolo, otteniamo che la massa che il Sole "perde" di secondo in secondo trasformandola in energia è pari a $4{,}26 \times 10^9\,\text{kg}$: come dire che $4\,260\,000$ tonnellate di massa solare scompaiono nel tempo di dire "Ciao", trasformate in luce, calore e neutrini. Ad un simile ritmo, il Sole "dimagrisce" nell'arco di un solo giorno di $368$ miliardi di tonnellate ($3{,}68 \times 10^{11}\,\text{t}$). In un anno la perdita di massa arriva ad oltre $134$ bilioni di tonnellate ($1{,}343 \times 10^{14}\,\text{t}$).
 
 Sembra tanto, ma rispetto alla massa gigantesca del Sole si tratta di bruscolini. Il rapporto tra la quantità di massa trasformata in energia in un anno e la massa totale del Sole è $6{,}754 \times 10^{-14}$. Grazie al vantaggioso fattore di conversione della massa in energia, il Sole, per produrre i $12$ quintiliardi di joule che irradia nello spazio in un anno, deve consumare appena $6{,}754$ centomillesimi di miliardesimo della sua massa. Dividete la massa del Sole in un miliardo di parti uguali per densità e volume. Prendete una sola di quelle parti e dividetela, a sua volta, in centomila porzioni uguali. Di quelle centomila, prendetene poco meno di sette ed avrete la quantità di massa che deve scomparire perché possa essere prodotta la radiazione emessa dal Sole in un anno intero.
@@ -624,8 +624,8 @@ Tutte le fonti sono concordi nel definire in dieci miliardi di anni la permanenz
 Concludiamo con una curiosità. Tutti gli autori concordano nell'indicare la durata della permanenza del Sole sulla sequenza principale in **dieci miliardi** di anni. Ma come si arriva a questa cifra?
 
 Si parte dall'assunto che l'idrogeno utilizzabile nel nucleo per le reazioni di fusione sia il $10\%$ della massa totale del Sole, cioè $1{,}988 \times 10^{29}\,\text{kg}$ (la massa totale è, lo ricordiamo, $1{,}988 \times 10^{30}\,\text{kg}$). Il passo successivo consiste nel calcolare quanta energia può essere prodotta con le reazioni della catena p-p convertendo completamente questa massa di idrogeno in elio. Sappiamo che la massa convertita in energia è solo lo $0{,}71\%$ del totale e che dobbiamo moltiplicarla per il quadrato della velocità della luce, se vogliamo conoscere l'energia generata dal Sole durante l'intera sequenza principale. Svolgiamo dunque i calcoli appropriati:
-$$(0{,}0071)(1{,}988 \times 10^{29}\,\text{kg})(2{,}997 \times 10^8\,\text{m/s})^2=1{,}268 \times 10^{44}\,\text{J}$$
-Il risultato è una quantità di energia spaventosa: $126{,}8$ settilioni di joule. Se volessimo scrivere il numero per intero, senza usare la notazione scientifica, sarebbe così: $126\,800\,000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,\text{J}$. Questo numero quasi incomprensibile rappresenta la produzione totale (presunta) di energia da parte del Sole durante l'intera sequenza principale.
+$$(0{,}0071)(1{,}988 \times 10^{29}\,\text{kg})(2{,}998 \times 10^8\,\text{m/s})^2\approx 1{,}269 \times 10^{44}\,\text{J}$$
+Il risultato è una quantità di energia spaventosa: $126{,}9$ settilioni di joule. Se volessimo scrivere il numero per intero, senza usare la notazione scientifica, sarebbe così: $126\,900\,000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,\text{J}$. Questo numero quasi incomprensibile rappresenta la produzione totale (presunta) di energia da parte del Sole durante l'intera sequenza principale.
 
 {{< figura
 src="immagini/sole27.jpg"
@@ -635,10 +635,10 @@ caption="Schema strutturale di una stella in equilibrio idrostatico durante la s
 >}}
 
 Ma quanto dura infine questa benedetta sequenza principale? Per saperlo, non ci resta che dividere l'energia totale prodotta dal Sole per l'energia emessa in un secondo, che già conosciamo:
-$$\frac{1{,}268 \times 10^{44}\,\text{J}}{3{,}827 \times 10^{26}\,\text{J}}$$
-Ne ricaviamo una durata totale di $3{,}311 \times 10^{17}$ secondi. Poiché un anno contiene $3{,}154 \times 10^7$ secondi, un'ultima divisione ci indicherà la durata in anni della sequenza principale:
+$$\frac{1{,}269 \times 10^{44}\,\text{J}}{3{,}827 \times 10^{26}\,\text{J}}$$
+Ne ricaviamo una durata totale di $3{,}316 \times 10^{17}$ secondi. Poiché un anno contiene $3{,}154 \times 10^7$ secondi, un'ultima divisione ci indicherà la durata in anni della sequenza principale:
 $$
-\frac{3{,}311 \times 10^{17}}{3{,}154 \times 10^7}=1{,}05 \times 10^{10}
+\frac{3{,}316 \times 10^{17}}{3{,}154 \times 10^7}\approx 1{,}05 \times 10^{10}
 $$
 Il risultato che otteniamo è $1{,}05 \times 10^{10}$, cioè poco più di dieci miliardi di anni, in buon accordo con il valore indicato dalla quasi totalità delle fonti.
 
@@ -650,10 +650,10 @@ Non potevamo concludere questa lunga "abbuffata" di numeri senza una ricca **tab
 
 | Parametro                                                               | Valore                                                                      |
 | ----------------------------------------------------------------------- | --------------------------------------------------------------------------- |
-| Raggio                                                                  | $696\,342\, (\pm 65)\,\text{km} = 109$ raggi terrestri                      |
-| Massa                                                                   | $1{,}988 \times 10^{30}\,\text{kg} = 332\,946$ masse terrestri              |
-| Area della fotosfera                                                    | $6{,}093 \times 10^{18}\,\text{m}^2 = 11\,946$ aree terrestri               |
-| Volume                                                                  | $1{,}412 \times 10^{27}\,\text{m}^3 = 1{,}304 \times 10^6$ volumi terrestri |
+| Raggio                                                                  | $696\,342\, (\pm 65)\,\text{km} \approx 109$ raggi terrestri                      |
+| Massa                                                                   | $1{,}988 \times 10^{30}\,\text{kg} \approx 332\,946$ masse terrestri              |
+| Area della fotosfera                                                    | $6{,}093 \times 10^{18}\,\text{m}^2 \approx 11\,946$ aree terrestri               |
+| Volume                                                                  | $1{,}412 \times 10^{27}\,\text{m}^3 \approx 1{,}304 \times 10^6$ volumi terrestri |
 | Irradiazione solare totale                                              | $1361\,\text{W/m}^2$                                                        |
 | [Temperatura efficace]({{< relref "/dizionario/temperatura-efficace/" >}})                                                    | $5\,772\,\text{K}$                                                          |
 | Luminosità bolometrica                                                  | $3{,}827 \times 10^{26}\,\text{W}$                                          |
@@ -664,8 +664,8 @@ Non potevamo concludere questa lunga "abbuffata" di numeri senza una ricca **tab
 | Temperatura centrale                                                    | $15\,620\,000\,\text{K}$                                                    |
 | Temperatura d'innesco della fusione                                     | $10\,000\,000\,\text{K}$                                                    |
 | Raggio del nucleo                                                       | $175\,000\,\text{km}$                                                       |
-| Volume del nucleo                                                       | $2{,}245 \times 10^{25}\,\text{m}^3 = 20\,730$ volumi terrestri             |
-| Massa del nucleo                                                        | $9{,}942 \times 10^{29}\,\text{kg} = 50\%$ massa solare                     |
+| Volume del nucleo                                                       | $2{,}245 \times 10^{25}\,\text{m}^3 \approx 20\,730$ volumi terrestri             |
+| Massa del nucleo                                                        | $9{,}942 \times 10^{29}\,\text{kg} \approx 50\%$ massa solare                     |
 | Raggio di $1$ protone                                                   | $0{,}8\,\text{fm}$                                                          |
 | Raggio d'azione dell'interazione forte                                  | $1{,}4\,\text{fm}$                                                          |
 | Barriera di Coulomb tra due protoni distanti $1\,\text{fm}$             | $2{,}3\times10^{-13}\,\text{J}$                                             |
@@ -677,9 +677,9 @@ Non potevamo concludere questa lunga "abbuffata" di numeri senza una ricca **tab
 | Interazioni tra protoni nel nucleo                                      | $\sim10^{64}/\text{s}$                                                      |
 | Numero di protoni che entrano in reazioni di fusione nucleare           | $3{,}574 \times 10^{38}/\text{s}$                                           |
 | Numero di nuclei di elio creati in reazioni di fusione nucleare         | $8{,}932 \times 10^{37}/\text{s}$                                           |
-| Massa convertita in energia in un ciclo della catena p-p                | $0{,}0477 \times 10^{-27}\,\text{kg} = 0{,}71\%$ della massa di $4$ protoni |
+| Massa convertita in energia in un ciclo della catena p-p                | $0{,}0477 \times 10^{-27}\,\text{kg} \approx 0{,}71\%$ della massa di $4$ protoni |
 | Energia prodotta in un ciclo della catena p-p                           | $4{,}287 \times 10^{-12}\,\text{J}$                                         |
-| Energia ricavata dalla fusione di $1\,\text{kg}$ di idrogeno            | $6{,}381 \times 10^{14}\,\text{J} = 177{,}3\,\text{GWh}$                    |
+| Energia ricavata dalla fusione di $1\,\text{kg}$ di idrogeno            | $6{,}381 \times 10^{14}\,\text{J} \approx 177{,}3\,\text{GWh}$                    |
 | Massa convertita in energia nella fusione di $1\,\text{kg}$ di idrogeno | $7{,}1\,\text{g}$                                                           |
 | Massa convertita in elio nella fusione di $1\,\text{kg}$ di idrogeno    | $992{,}9\,\text{g}$                                                         |
 | Idrogeno usato nella fusione nucleare nel Sole                          | $5{,}9796875 \times 10^{11}\,\text{kg/s}$                                   |
@@ -689,10 +689,10 @@ Non potevamo concludere questa lunga "abbuffata" di numeri senza una ricca **tab
 | Energia media prodotta dalla fusione nel nucleo                         | $16{,}84\,\text{W/m}^3$                                                     |
 | Energia prodotta dal Sole in un anno                                    | $1{,}207 \times 10^{34}\,\text{J}$                                          |
 | Energia prodotta dal Sole in un miliardo di anni                        | $1{,}207 \times 10^{43}\,\text{J}$                                          |
-| Energia prodotta nell'intera sequenza principale                        | $1{,}267 \times 10^{44}\,\text{J}$                                          |
-| Durata della sequenza principale in miliardi di anni                    | $1{,}05 \times 10^{10}$                                                     |
+| Energia prodotta nell'intera sequenza principale                        | $1{,}269 \times 10^{44}\,\text{J}$                                          |
+| Durata della sequenza principale in anni                                | $1{,}05 \times 10^{10}$                                                     |
 | Perdita di massa dovuta alle reazioni di fusione                        | $6{,}754 \times 10^{-14}$ masse solari/anno                                 |
-| Perdita di massa in reazioni di fusione in $4{,}57$ miliardi di anni    | $6{,}14 \times 10^{26}\,\text{kg} = 102{,}8$ masse terrestri                |
+| Perdita di massa in reazioni di fusione in $4{,}57$ miliardi di anni    | $6{,}14 \times 10^{26}\,\text{kg} \approx 102{,}8$ masse terrestri                |
 
 
 [^scala]: La tabella adotta la cosiddetta **scala lunga**, tradizionalmente utilizzata in italiano per la denominazione dei grandi numeri. In tale sistema, ogni termine in *-ione* vale un milione di volte il precedente: per esempio, un bilione corrisponde a $10^{12}$, un trilione a $10^{18}$ e un quadrilione a $10^{24}$. I termini in *-iardo* indicano invece il valore intermedio, mille volte superiore al corrispondente termine in *-ione*: un biliardo vale $10^{15}$, un triliardo $10^{21}$. Nell’inglese degli Stati Uniti si usa invece generalmente la **scala corta**, nella quale *billion* corrisponde a $10^9$, *trillion* a $10^{12}$ e *quadrillion* a $10^{15}$. Di conseguenza, il termine italiano bilione non equivale all’inglese americano *billion*, bensì a *trillion*; analogamente, trilione equivale a *quintillion*.

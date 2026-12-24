@@ -28,7 +28,7 @@ $$
 L = 4\pi R^2 \sigma T^4
 $$
 
-dove $4\pi R^2$ è l'area della superficie e $\sigma = 5{,}670 \times 10^{-8}\,\text{W}\,\text{m}^{-2}\,\text{K}^{-4}$ è la **costante di Stefan-Boltzmann**. Per una stella la stessa relazione diventa la **definizione** della temperatura efficace:
+dove $4\pi R^2$ è l'area della superficie e $\sigma \approx 5{,}670 \times 10^{-8}\,\text{W}\,\text{m}^{-2}\,\text{K}^{-4}$ è la **costante di Stefan-Boltzmann**. Per una stella la stessa relazione diventa la **definizione** della temperatura efficace:
 
 $$
 T_{\text{eff}} = \left( \frac{L}{4\pi R^2 \sigma} \right)^{1/4}
@@ -57,13 +57,13 @@ Gli astronomi esprimono spesso luminosità, raggi e temperature delle stelle in 
 Calcoliamo prima l'area della superficie solare:
 
 $$
-4\pi R_\odot^2 = 4\pi \times (6{,}957 \times 10^{8})^2 = 6{,}082 \times 10^{18}\,\text{m}^2
+4\pi R_\odot^2 = 4\pi \times (6{,}957 \times 10^{8})^2 \approx 6{,}082 \times 10^{18}\,\text{m}^2
 $$
 
 Sostituiamo poi i valori nella formula della temperatura efficace:
 
 $$
-T_{\text{eff},\odot} = \left( \frac{3{,}828 \times 10^{26}}{6{,}082 \times 10^{18} \times 5{,}670 \times 10^{-8}} \right)^{1/4} = \left( 1{,}110 \times 10^{15} \right)^{1/4} \approx 5\,772\,\text{K}
+T_{\text{eff},\odot} = \left( \frac{3{,}828 \times 10^{26}}{6{,}082 \times 10^{18} \times 5{,}670 \times 10^{-8}} \right)^{1/4} \approx \left( 1{,}110 \times 10^{15} \right)^{1/4} \approx 5\,772\,\text{K}
 $$
 
 La stima migliore disponibile al momento dell'adozione era $5\,772{,}0 \pm 0{,}8\,\text{K}$: il valore nominale ne è il troncamento all'unità.
@@ -115,7 +115,7 @@ Nel 2009 Absil e colleghi [rianalizzarono](https://doi.org/10.1088/0004-637X/704
 Rifacciamo i calcoli. Convertiamo prima il diametro angolare in radianti:
 
 $$
-\theta = \frac{2{,}223 \times 10^{-3}}{206\,265} = 1{,}0777 \times 10^{-8}\,\text{rad}
+\theta = \frac{2{,}223 \times 10^{-3}}{206\,265} \approx 1{,}0777 \times 10^{-8}\,\text{rad}
 $$
 
 Sostituiamo poi i valori nella formula:
@@ -123,7 +123,7 @@ Sostituiamo poi i valori nella formula:
 $$
 \begin{align*}
 T_{\text{eff}} &= \left( \frac{4 \times 8{,}96 \times 10^{-9}}{5{,}670 \times 10^{-8} \times (1{,}0777 \times 10^{-8})^2} \right)^{1/4} \\
-&= \left( \frac{3{,}584 \times 10^{-8}}{6{,}585 \times 10^{-24}} \right)^{1/4} = \left( 5{,}442 \times 10^{15} \right)^{1/4} \approx 8\,590\,\text{K}
+&\approx \left( \frac{3{,}584 \times 10^{-8}}{6{,}585 \times 10^{-24}} \right)^{1/4} \approx \left( 5{,}442 \times 10^{15} \right)^{1/4} \approx 8\,590\,\text{K}
 \end{align*}
 $$
 
@@ -136,13 +136,13 @@ $$
 Il diametro di Absil e colleghi è più grande di quello di Davis e colleghi di circa il $5{,}4\%$:
 
 $$
-\frac{2{,}223}{2{,}109} = 1{,}054
+\frac{2{,}223}{2{,}109} \approx 1{,}054
 $$
 
 A parità di flusso, la temperatura si riduce quindi di un fattore
 
 $$
-\left( \frac{1}{1{,}054} \right)^{1/2} = 0{,}974
+\left( \frac{1}{1{,}054} \right)^{1/2} \approx 0{,}974
 $$
 
 cioè di circa il $2{,}6\%$. Applicato alla temperatura di Davis e colleghi, questo fattore dà $8\,819 \times 0{,}974 \approx 8\,590\,\text{K}$: oltre $200$ gradi in meno, proprio il valore di Mamajek.

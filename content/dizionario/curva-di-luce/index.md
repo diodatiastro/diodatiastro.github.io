@@ -32,7 +32,7 @@ Consideriamo a titolo di esempio Algol, nota anche come *Beta Persei*. È in rea
 
 $$\begin{align*}
 \varphi &= \frac{2\,460\,010{,}0 - 2\,460\,000{,}0}{2{,}867} - \left\lfloor \frac{2\,460\,010{,}0 - 2\,460\,000{,}0}{2{,}867} \right\rfloor \\
-&= \frac{10}{2{,}867} - \left\lfloor \frac{10}{2{,}867} \right\rfloor = 3{,}488 - 3 = 0{,}488
+&= \frac{10}{2{,}867} - \left\lfloor \frac{10}{2{,}867} \right\rfloor \approx 3{,}488 - 3 = 0{,}488
 \end{align*}$$
 
 In quei dieci giorni Algol ha compiuto tre cicli completi, e la misura cade poco prima della metà del quarto. Nella curva in fase questo punto va quindi a $\varphi = 0{,}488$, vicino a tutte le altre misure con fase uguale o simile, anche se raccolte in cicli diversi.
@@ -128,19 +128,19 @@ $$
 Per un pianeta come Giove ($R_p = 71\,492\;\mathrm{km}$) in transito davanti a una stella come il Sole ($R_\star = 695\,700\;\mathrm{km}$):
 
 $$
-\delta = \left(\frac{71\,492\;\mathrm{km}}{695\,700\;\mathrm{km}}\right)^2 = (0{,}1028)^2 \simeq 0{,}0106
+\delta = \left(\frac{71\,492\;\mathrm{km}}{695\,700\;\mathrm{km}}\right)^2 \approx (0{,}1028)^2 \simeq 0{,}0106
 $$
 
 si osserva, cioè, un calo della luminosità di circa l'$1\%$, pari a:
 
 $$
-\Delta m = -2{,}5\,\log_{10}(1-0{,}0106) = -2{,}5 \times (-0{,}00463) \simeq 0{,}012\;\text{magnitudini}
+\Delta m = -2{,}5\,\log_{10}(1-0{,}0106) \approx -2{,}5 \times (-0{,}00463) \simeq 0{,}012\;\text{magnitudini}
 $$
 
 Per un pianeta come la Terra ($R_p = 6\,378\;\mathrm{km}$):
 
 $$
-\delta = \left(\frac{6\,378\;\mathrm{km}}{695\,700\;\mathrm{km}}\right)^2 = (0{,}00917)^2 \simeq 8{,}4 \times 10^{-5}
+\delta = \left(\frac{6\,378\;\mathrm{km}}{695\,700\;\mathrm{km}}\right)^2 \approx (0{,}00917)^2 \simeq 8{,}4 \times 10^{-5}
 $$
 
 il calo di luminosità è di appena $84$ parti per milione, meno di un decimillesimo di magnitudine. La differenza tra un transito di Giove e uno della Terra spiega perché i primi pianeti scoperti con questo metodo fossero tutti giganti gassosi e perché, per trovare pianeti di taglia terrestre, siano stati necessari i telescopi spaziali.
@@ -148,7 +148,7 @@ il calo di luminosità è di appena $84$ parti per milione, meno di un decimille
 Il ragionamento si può anche rovesciare: dalla profondità misurata si ricava il raggio del pianeta, purché si conosca quello della stella. Henry e colleghi [osservarono](https://doi.org/10.1086/312458) l'inizio di un transito di HD 209458 b la notte del 7 novembre 1999, con un telescopio automatico da $0{,}80$ metri in Arizona. Misurarono un calo di $0{,}017$ magnitudini, pari all'$1{,}58\%$ del flusso. Con un raggio stellare calcolato in $1{,}15$ raggi solari si ottiene:
 
 $$
-R_p = R_\star\sqrt{\delta} = 1{,}15 \times 695\,700\;\mathrm{km} \times \sqrt{0{,}0158} = 800\,055\;\mathrm{km} \times 0{,}1257 \simeq 100\,600\;\mathrm{km}
+R_p = R_\star\sqrt{\delta} = 1{,}15 \times 695\,700\;\mathrm{km} \times \sqrt{0{,}0158} \approx 800\,055\;\mathrm{km} \times 0{,}1257 \simeq 100\,600\;\mathrm{km}
 $$
 
 circa $1{,}4$ volte il raggio di Giove, in accordo con il valore di $1{,}42$ raggi gioviani pubblicato dagli autori. Qualche settimana prima, David Charbonneau e colleghi [osservarono](https://doi.org/10.1086/312457) due transiti completi dello stesso pianeta, il 9 e il 16 settembre 1999, con una piccola camera Schmidt di circa $10$ centimetri di apertura. Con un modello che teneva conto dell'oscuramento al bordo e dell'inclinazione dell'orbita e con un raggio stellare di $1{,}1$ raggi solari, ottennero $1{,}27$ raggi gioviani. La differenza tra i due valori mostra quanto il risultato dipenda dalla completezza della curva, dal modello adottato e soprattutto dal raggio della stella, che gli stessi autori indicarono come la principale fonte di incertezza.

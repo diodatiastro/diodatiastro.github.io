@@ -67,7 +67,7 @@ Esistono diversi metodi. Il più comune e potente è il **metodo radiometrico**,
 Una volta noto il diametro, si usa la magnitudine assoluta $H$, cioè la luminosità nel visibile, per calcolare l'albedo. La relazione matematica classica tra albedo geometrica $p_V$, diametro $D$ e magnitudine assoluta $H$ è la seguente:
 
 $$
-p_V \approx \left(\frac{1329}{D}\right)^2 \times 10^{-0.4H}
+p_V \approx \left(\frac{1329}{D}\right)^2 \times 10^{-0{,}4H}
 $$
 
 o, riarrangiata per estrarre $D$:
@@ -193,4 +193,4 @@ L'analisi di questa formula ci rivela una proprietà sottile di questo parametro
 
 [^2]: Tuttavia, la temperatura superficiale effettiva dipende anche da altri fattori, come l'effetto serra: Venere, nonostante la sua alta albedo, è il pianeta più caldo del Sistema Solare proprio per la sua densa atmosfera, che intrappola la radiazione solare.
 
-[^3]: Il numero **1329** che compare nelle due formule riportate non è un numero magico, ma semplicemente un coefficiente di conversione che nasce dalla combinazione di diversi parametri: 1) la definizione di magnitudine assoluta $H$ degli asteroidi; 2) la legge dell'inverso del quadrato della distanza; 3) la luminosità del Sole nel filtro $V$ ($m_{\odot,V} \approx -26.76$); 4) il fatto che il diametro $D$ è espresso in chilometri; 5) il fatto che l'albedo geometrica $p_V$ è riferita alla banda fotometrica $V$.
+[^3]: Il numero **1329** che compare nelle due formule riportate non è un numero magico, ma semplicemente un coefficiente di conversione che nasce dalla combinazione di diversi parametri: 1) la definizione di magnitudine assoluta $H$ degli asteroidi; 2) la legge dell'inverso del quadrato della distanza; 3) la luminosità del Sole nel filtro $V$ ($m_{\odot,V} \approx -26{,}76$); 4) il fatto che il diametro $D$ è espresso in chilometri; 5) il fatto che l'albedo geometrica $p_V$ è riferita alla banda fotometrica $V$.

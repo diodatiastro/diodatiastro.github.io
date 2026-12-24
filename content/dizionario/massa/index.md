@@ -101,7 +101,7 @@ Questa distinzione è importante perché **la massa non aumenta quando un corpo 
 
 ### Unità di misura della massa
 
-Nel Sistema Internazionale l'unità di massa è il **chilogrammo** ($\text{kg}$), oggi definito tramite la costante di Planck. In fisica atomica e nucleare si usa spesso l'**unità di massa atomica** $u$ (o dalton), definita come $1/12$ della massa di un atomo di carbonio-12: $1\,u = 1{,}66054\times10^{-27}\,\text{kg}$, equivalente a $931{,}494\,\text{MeV}/c^2$. In fisica delle particelle le masse si esprimono direttamente in $\text{eV}/c^2$ (o suoi multipli, come nel caso del bosone di Higgs). In astrofisica l'unità naturale è la **massa solare** $M_\odot \approx 1{,}989\times10^{30}\,\text{kg}$.
+Nel Sistema Internazionale l'unità di massa è il **chilogrammo** ($\text{kg}$), oggi definito tramite la costante di Planck. In fisica atomica e nucleare si usa spesso l'**unità di massa atomica** $u$ (o dalton), definita come $1/12$ della massa di un atomo di carbonio-12: $1\,u \approx 1{,}66054\times10^{-27}\,\text{kg}$, equivalente a $931{,}494\,\text{MeV}/c^2$. In fisica delle particelle le masse si esprimono direttamente in $\text{eV}/c^2$ (o suoi multipli, come nel caso del bosone di Higgs). In astrofisica l'unità naturale è la **massa solare** $M_\odot \approx 1{,}989\times10^{30}\,\text{kg}$.
 
 ### Massa inerziale (seconda legge di Newton)
 
@@ -117,7 +117,7 @@ La massa gravitazionale $m_g$ compare invece nella legge di gravitazione univers
 $$
 F = G\,\frac{m_g M}{r^2}
 $$
-dove $G = 6{,}674\times10^{-11}\,\text{m}^3\,\text{kg}^{-1}\,\text{s}^{-2}$ è la costante di gravitazione universale. 
+dove $G \approx 6{,}674\times10^{-11}\,\text{m}^3\,\text{kg}^{-1}\,\text{s}^{-2}$ è la costante di gravitazione universale. 
 
 ### Principio di equivalenza
 
@@ -218,9 +218,9 @@ L'energia di legame nucleare equivalente $E_b$ rilasciata è:
 $$E_b = \Delta m \cdot c^2 = (3{,}965 \times 10^{-30}\text{ kg}) \times (2{,}998 \times 10^8\text{ m/s})^2 \approx 3{,}56 \times 10^{-13}\text{ J} \approx 2{,}224\text{ MeV}$$
 ### L'energia a riposo di un elettrone
 
-Con $m_e = 9{,}109\times10^{-31}\,\text{kg}$:
+Con $m_e \approx 9{,}109\times10^{-31}\,\text{kg}$:
 $$
-E_0 = m_ec^2 = (9{,}109\times10^{-31})\times(2{,}998\times10^8)^2 \approx 8{,}187\times10^{-14}\,\text{J} = 0{,}511\,\text{MeV}
+E_0 = m_ec^2 = (9{,}109\times10^{-31})\times(2{,}998\times10^8)^2 \approx 8{,}187\times10^{-14}\,\text{J} \approx 0{,}511\,\text{MeV}
 $$
 È l'energia liberata sotto forma di due fotoni gamma in ogni evento di annichilazione elettrone-positrone. È lo stesso valore, non a caso, dei fotoni gamma prodotti nella [catena p-p]({{< relref "/stelle/sole/" >}}#leffetto-tunnel-e-il-picco-di-gamow) all'interno del Sole.
 
@@ -273,4 +273,4 @@ Il prodotto dell'annichilazione sarebbe pari a $90$ mila miliardi di joule, un'e
 
 [^fotoni]: Il concetto è più generale di quanto sembri a prima vista: due fotoni che si allontanano in direzioni diverse hanno, individualmente, massa nulla, ma il sistema che formano ha una massa invariante positiva, legata alla loro energia e ai loro impulsi combinati. In generale, la massa invariante di un sistema composto non è la somma delle masse dei suoi costituenti.
 
-[^quadri]: Il quadrimpulso è la versione relativistica della [quantità di moto]({{< relref "/dizionario/quantita-di-moto-o-momento-lineare/" >}}): un oggetto a quattro componenti - una legata all'energia, le altre tre alla quantità di moto ordinaria $\vec p$ - che nella teoria della relatività si comportano come un'unica entità, un "quadrivettore" nello spaziotempo. Le sue componenti dipendono dal sistema di riferimento, esattamente come $E$ e $\vec p$ singolarmente; ma la sua "lunghezza" nello spaziotempo, cioè la grandezza invariante che si ottiene combinandole secondo $E^2−p^2c^2$, no: è la stessa in ogni sistema di riferimento, ed è proprio quella grandezza, divisa per $c^4$, a definire la massa.
+[^quadri]: Il quadrimpulso è la versione relativistica della [quantità di moto]({{< relref "/dizionario/quantita-di-moto-o-momento-lineare/" >}}): un oggetto a quattro componenti - una legata all'energia, le altre tre alla quantità di moto ordinaria $\vec p$ - che nella teoria della relatività si comportano come un'unica entità, un "quadrivettore" nello spaziotempo. Le sue componenti dipendono dal sistema di riferimento, esattamente come $E$ e $\vec p$ singolarmente; ma la sua "lunghezza" nello spaziotempo, cioè la grandezza invariante che si ottiene combinandole secondo $E^2-p^2c^2$, no: è la stessa in ogni sistema di riferimento, ed è proprio quella grandezza, divisa per $c^4$, a definire la massa.

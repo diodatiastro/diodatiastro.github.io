@@ -52,7 +52,7 @@ Nel sistema **Terra-Sole** abbiamo invece (senza eseguire esplicitamente i calco
 
 $$
 \begin{aligned}
-a &= 1\, \text{au} = 149\,597\,870\, \text{km,} \\
+a &= 1\, \text{au} \approx 149\,597\,870\, \text{km,} \\
 e &= 0{,}0167: \\
 r_{\text{perielio}} &\approx 147{,}1 \times 10^{6}\,\text{km} \\
 r_{\text{afelio}} &\approx 152{,}1 \times 10^{6}\,\text{km} 
@@ -119,10 +119,10 @@ Eseguiamo infine i calcoli che ci daranno le due velocità orbitali cercate:
 
 $$
 \begin{aligned}
-v_{\text{peri}} &= \sqrt{8{,}87128 \times 10^8\ \text{m}^2/\text{s}^2 \times 1{,}03397} = \sqrt{9{,}17261 \times 10^8\ \text{m}^2/\text{s}^2} \\
+v_{\text{peri}} &= \sqrt{8{,}87128 \times 10^8\ \text{m}^2/\text{s}^2 \times 1{,}03397} \approx \sqrt{9{,}17261 \times 10^8\ \text{m}^2/\text{s}^2} \\
 &\approx 3{,}02863 \times 10^4\ \text{m/s} \approx \textbf{30{,}29 km/s} 
 \\\\
-v_{\text{apo}} &= \sqrt{8{,}87128 \times 10^8\ \text{m}^2/\text{s}^2 \times 0{,}96715} = \sqrt{8{,}57981 \times 10^8\ \text{m}^2/\text{s}^2} \\
+v_{\text{apo}} &= \sqrt{8{,}87128 \times 10^8\ \text{m}^2/\text{s}^2 \times 0{,}96715} \approx \sqrt{8{,}57981 \times 10^8\ \text{m}^2/\text{s}^2} \\
 &\approx 2{,}92917 \times 10^4\ \text{m/s} \approx \textbf{29{,}29 km/s}
 \end{aligned}
 $$

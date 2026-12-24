@@ -101,7 +101,7 @@ $$
 in cui $a$ è la costante di radiazione:
 
 $$
-a = 7{,}5657 \times 10^{-16}\ \mathrm{J\,m^{-3}\,K^{-4}}
+a \approx 7{,}5657 \times 10^{-16}\ \mathrm{J\,m^{-3}\,K^{-4}}
 $$
 
 e $T$ è la temperatura. Combinando le due espressioni si ottiene la formula fondamentale:

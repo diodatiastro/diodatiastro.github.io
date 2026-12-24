@@ -500,7 +500,7 @@ $$
 Con $m = 1{,}155$ e $d = 7{,}704\,\text{pc}$:
 
 $$
-M = 1{,}155 - 5 \log_{10} 0{,}7704 = 1{,}155 - 5 \times (-0{,}1133) = 1{,}155 + 0{,}566 = 1{,}72
+M = 1{,}155 - 5 \log_{10} 0{,}7704 \approx 1{,}155 - 5 \times (-0{,}1133) \approx 1{,}155 + 0{,}566 \approx 1{,}72
 $$
 
 che è il valore della tabella. Il segno della correzione ha senso: Fomalhaut è più vicina di $10$ parsec, quindi alla distanza di riferimento apparirebbe più debole, con una magnitudine più grande.
@@ -514,7 +514,7 @@ $$
 Sostituendo il raggio e la temperatura di Fomalhaut A:
 
 $$
-\frac{L}{L_\odot} = (1{,}842)^2 \times \left(\frac{8590}{5772}\right)^4 = 3{,}393 \times (1{,}4882)^4 = 3{,}393 \times 4{,}905 = 16{,}6
+\frac{L}{L_\odot} = (1{,}842)^2 \times \left(\frac{8590}{5772}\right)^4 \approx 3{,}393 \times (1{,}4882)^4 \approx 3{,}393 \times 4{,}905 \approx 16{,}6
 $$
 
 Il risultato coincide con la luminosità ricavata da Mamajek dal flusso misurato e dalla distanza. Non è una coincidenza: Mamajek aveva calcolato la temperatura proprio a partire dal flusso e dal diametro angolare, quindi la verifica conferma soprattutto la coerenza interna dei dati. Mostra però bene quanto pesi la temperatura: una stella poco meno di due volte più grande del Sole, ma una volta e mezza più calda, è quasi diciassette volte più luminosa.

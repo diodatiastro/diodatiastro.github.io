@@ -28,7 +28,7 @@ Applicata a temperature molto più alte, dava risultati irrealistici. Claude Pou
 Nel 1879 il fisico austriaco Josef Stefan [presentò](https://viewer.acdh.oeaw.ac.at/viewer/metadata/MN_2Abt_79_1879/1/-/) all'Accademia delle Scienze di Vienna una formula diversa, altrettanto semplice: il calore irradiato da un corpo è proporzionale alla **quarta potenza** della sua temperatura assoluta. Stefan racconta che l'idea gli era venuta leggendo il manuale di fisica di Adolph Wüllner, che riportava gli esperimenti di John Tyndall con un filo di platino reso incandescente dalla corrente elettrica. Tyndall misurava l'intensità della radiazione con una termopila, uno strumento sensibilissimo che trasforma il calore ricevuto in una corrente elettrica, mentre la temperatura del filo non la misurava affatto: indicava soltanto il colore dell'incandescenza. Wüllner [osservava](https://www.digitale-sammlungen.de/de/view/bsb11320713?page=227) che, passando dal rosso debole, a circa $525$ gradi Celsius, al bianco pieno, a circa $1200$ gradi, l'intensità della radiazione cresceva da $10{,}4$ a $122$ unità, cioè di quasi $12$ volte. Stefan ricalcolò il valore con più precisione, $11{,}7$, e notò che il rapporto fra le due temperature assolute, elevato alla quarta potenza, dà quasi lo stesso numero:
 
 $$
-\left( \frac{273 + 1200}{273 + 525} \right)^4 = \left( \frac{1473}{798} \right)^4 = (1{,}846)^4 \approx 11{,}6
+\left( \frac{273 + 1200}{273 + 525} \right)^4 = \left( \frac{1473}{798} \right)^4 \approx (1{,}846)^4 \approx 11{,}6
 $$
 
 Wüllner aveva ricavato quelle temperature dagli esperimenti di John William Draper, ma erano troppo incerte per una prova decisiva e Stefan stesso le considerava solo uno spunto. La verifica vera la fece sulle misure di raffreddamento di Dulong e Petit, condotte con termometri precisi fra $0$ e $280$ gradi. Stefan non scrisse la legge con una costante universale, come si fa oggi: nei suoi calcoli confrontava differenze di quarte potenze delle temperature, misurando il calore in unità pratiche riferite a un centimetro quadrato di superficie nera e a un minuto di tempo. Esaminò anche gli esperimenti ad alta temperatura di Draper e di Ericsson, nei quali le temperature erano stimate in modo approssimativo: la sua formula li riproduceva abbastanza bene, mentre quella di Dulong e Petit se ne discostava di molto. In conclusione, la legge di Stefan riproduceva le misure precise ottenute da Dulong e Petit a bassa temperatura altrettanto bene della loro formula, mentre era la sola ad accordarsi anche con le misure ottenute ad alta temperatura negli esperimenti di Draper e di Ericsson. 
@@ -74,7 +74,7 @@ In generale l'emissività cambia con la lunghezza d'onda: nella formula, $\varep
 La legge si può scrivere anche per la **densità di energia** $u$ della radiazione all'interno di una cavità, la grandezza da cui era partito Boltzmann. Anche questa cresce con la quarta potenza della temperatura e il suo coefficiente si ricava direttamente dalla costante di Stefan-Boltzmann:
 
 $$
-u = a T^4 \qquad \text{con} \qquad a = \frac{4\sigma}{c} = 7{,}566 \times 10^{-16}\,\text{J}\,\text{m}^{-3}\,\text{K}^{-4}
+u = a T^4 \qquad \text{con} \qquad a = \frac{4\sigma}{c} \approx 7{,}566 \times 10^{-16}\,\text{J}\,\text{m}^{-3}\,\text{K}^{-4}
 $$
 
 La grandezza $a$, chiamata **costante di radiazione**, compare nel calcolo della pressione di radiazione all'interno delle stelle.
@@ -116,7 +116,7 @@ dove $k$ è la costante di Boltzmann, $h$ la costante di Planck e $c$ la velocit
 La velocità della luce ha un valore esatto per definizione dal 1983, quando fu usata per definire il metro. Con la revisione del Sistema Internazionale di unità entrata in vigore nel 2019, anche la costante di Planck e la costante di Boltzmann hanno ricevuto valori esatti, fissati per definire il chilogrammo e il kelvin. Di conseguenza anche $\sigma$, che si calcola soltanto da queste tre costanti, ha oggi un valore esatto e non più misurato. Sostituendo i valori:
 
 $$
-\sigma = \frac{2\pi^5 \times (1{,}380\,649 \times 10^{-23})^4}{15 \times (6{,}626\,070\,15 \times 10^{-34})^3 \times (299\,792\,458)^2} = \frac{2{,}2239 \times 10^{-89}}{3{,}9219 \times 10^{-82}}
+\sigma = \frac{2\pi^5 \times (1{,}380\,649 \times 10^{-23})^4}{15 \times (6{,}626\,070\,15 \times 10^{-34})^3 \times (299\,792\,458)^2} \approx \frac{2{,}2239 \times 10^{-89}}{3{,}9219 \times 10^{-82}}
 $$
 
 si ottiene
@@ -132,7 +132,7 @@ I puntini indicano che il valore, pur esatto, ha infinite cifre decimali: è il 
 La quarta potenza rende il flusso estremamente sensibile alla temperatura. [Rigel]({{< relref "/stelle/rigel/" >}}) ha una temperatura efficace di circa $12\,100\,\text{K}$, poco più del doppio di quella del Sole. Il rapporto fra i flussi emessi da un metro quadrato delle due superfici stellari è:
 
 $$
-\frac{F_{\text{Rigel}}}{F_\odot} = \left( \frac{12\,100}{5\,772} \right)^4 = (2{,}096)^4 \approx 19{,}3
+\frac{F_{\text{Rigel}}}{F_\odot} = \left( \frac{12\,100}{5\,772} \right)^4 \approx (2{,}096)^4 \approx 19{,}3
 $$
 
 Ogni metro quadrato della superficie di Rigel irradia dunque circa $19$ volte più energia di un metro quadrato della superficie del Sole, anche se la sua temperatura non arriva a due volte e mezza quella del Sole.
@@ -151,10 +151,10 @@ $$
 L = F \times A \qquad \Rightarrow \qquad \text{W} = \frac{\text{W}}{\cancel{\text{m}^2}} \times \cancel{\text{m}^2}
 $$
 
-Nel caso del Sole il flusso alla superficie, calcolato con la temperatura efficace di $5\,772\,\text{K}$, è $\sigma T^4 = 6{,}294 \times 10^{7}\,\text{W/m}^2$, e l'area della superficie solare è $6{,}082 \times 10^{18}\,\text{m}^2$. Moltiplicando le due grandezze si ottiene la luminosità:
+Nel caso del Sole il flusso alla superficie, calcolato con la temperatura efficace di $5\,772\,\text{K}$, è $\sigma T^4 \approx 6{,}294 \times 10^{7}\,\text{W/m}^2$, e l'area della superficie solare è $6{,}082 \times 10^{18}\,\text{m}^2$. Moltiplicando le due grandezze si ottiene la luminosità:
 
 $$
-L_\odot = 6{,}294 \times 10^{7}\,\frac{\text{W}}{\cancel{\text{m}^2}} \times 6{,}082 \times 10^{18}\,\cancel{\text{m}^2} = 3{,}828 \times 10^{26}\,\text{W}
+L_\odot = 6{,}294 \times 10^{7}\,\frac{\text{W}}{\cancel{\text{m}^2}} \times 6{,}082 \times 10^{18}\,\cancel{\text{m}^2} \approx 3{,}828 \times 10^{26}\,\text{W}
 $$
 
 ## La cavità come corpo nero

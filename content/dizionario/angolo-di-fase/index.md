@@ -146,7 +146,7 @@ La variazione dell'angolo di fase, insieme a quella della distanza, determina un
 **a) La distanza geocentrica $\Delta$**, che scala il flusso in base a $\Delta^{-2}$ ed è il fattore dominante per tutti i pianeti oltre Marte. Per Giove, il rapporto tra distanza alla congiunzione e all'opposizione è:
 
 $$
-(5{,}2 + 1)/(5{,}2 - 1) \approx 1{,}49,
+(5{,}2 + 1)/(5{,}2 - 1) \approx 1{,}48,
 $$
 
 per cui il flusso varia di un fattore di circa $2{,}2$ tra i due estremi, equivalente più o meno a $0{,}85$ magnitudini[^3].

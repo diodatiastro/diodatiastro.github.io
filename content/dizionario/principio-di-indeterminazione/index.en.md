@@ -203,13 +203,13 @@ This is the **natural linewidth**, the minimum width a line can have. In stars t
 The uncertainty principle applies to any body, but its effects matter only in the world of particles. Suppose we know the position of an object to within one micrometer, that is, $\Delta x = 10^{-6}\,\text{m}$. The minimum uncertainty in momentum is:
 
 $$
-\Delta p = \frac{\hbar}{2\,\Delta x} = \frac{1.0546 \times 10^{-34}\,\text{J\,s}}{2 \times 10^{-6}\,\text{m}} = 5.27 \times 10^{-29}\,\text{kg\,m/s}
+\Delta p = \frac{\hbar}{2\,\Delta x} = \frac{1.0546 \times 10^{-34}\,\text{J\,s}}{2 \times 10^{-6}\,\text{m}} \approx 5.27 \times 10^{-29}\,\text{kg\,m/s}
 $$
 
 To get the uncertainty in velocity, it is enough to divide by the mass, since $p = mv$. A spherical dust grain one micrometer in diameter, with a density of $2{,}000\,\text{kg/m}^3$, has a mass of about $1.05 \times 10^{-15}\,\text{kg}$:
 
 $$
-\Delta v = \frac{\Delta p}{m} = \frac{5.27 \times 10^{-29}\,\text{kg\,m/s}}{1.05 \times 10^{-15}\,\text{kg}} = 5.0 \times 10^{-14}\,\text{m/s}
+\Delta v = \frac{\Delta p}{m} = \frac{5.27 \times 10^{-29}\,\text{kg\,m/s}}{1.05 \times 10^{-15}\,\text{kg}} \approx 5.0 \times 10^{-14}\,\text{m/s}
 $$
 
 At a speed equal to this uncertainty, the grain would take more than six hundred thousand years to travel one meter: no instrument could detect such a motion. For an electron, whose mass is $9.109 \times 10^{-31}\,\text{kg}$, the same calculation gives:
@@ -243,7 +243,7 @@ where $k = e^2/4\pi\varepsilon_0$ is a constant that sums up the strength of the
 {{< figura 
 src="immagini/energia-idrogeno-en.svg" 
 width="90%"
-alt="On the left, the kinetic energy, the potential energy, and the total energy of the electron in a hydrogen atom as functions of the radius r, with the minimum of the total energy at −13.6 electronvolts and about 53 picometers. On the right, the same energy as a function of u equal to 1 over r: a parabola that crosses zero at two points and has its vertex halfway between them"
+alt="On the left, the kinetic energy, the potential energy, and the total energy of the electron in a hydrogen atom as functions of the radius r, with the minimum of the total energy at -13.6 electronvolts and about 53 picometers. On the right, the same energy as a function of u equal to 1 over r: a parabola that crosses zero at two points and has its vertex halfway between them"
 caption="On the left, the energy of the electron in a hydrogen atom as a function of the radius $r$ of the region in which it is confined. The kinetic energy grows rapidly as $r$ decreases, and the potential energy, which is negative, also grows in absolute value, but more slowly. Their sum, the total energy, has a minimum of $-13.6$ electronvolts at about $53$ picometers, that is, $5.3 \times 10^{-11}$ meters. On the right, the same energy as a function of $u = 1/r$, with the corresponding radii shown below the axis: the curve becomes a parabola, whose vertex, halfway between the two points where it crosses zero, corresponds to the minimum in the left panel. Credit: Michele Diodati/Claude" >}}
 
 Finding the lowest point of the curve on the left would require differential calculus. There is, however, a trick that simplifies the problem: instead of the radius, we use its reciprocal, $u = 1/r$, as the variable. Since $1/r^2 = u^2$, the energy becomes:
@@ -261,12 +261,12 @@ $$
 The vertex of the parabola lies halfway between the two zeros, at $u = m_e k/\hbar^2$. Going back to the radius, with $r = 1/u$, we obtain the radius at which the energy is at a minimum:
 
 $$
-r = \frac{\hbar^2}{m_e\, k} = \frac{(1.0546 \times 10^{-34}\,\text{J\,s})^2}{9.109 \times 10^{-31}\,\text{kg} \times 2.307 \times 10^{-28}\,\text{J\,m}} = 5.29 \times 10^{-11}\,\text{m}
+r = \frac{\hbar^2}{m_e\, k} = \frac{(1.0546 \times 10^{-34}\,\text{J\,s})^2}{9.109 \times 10^{-31}\,\text{kg} \times 2.307 \times 10^{-28}\,\text{J\,m}} \approx 5.29 \times 10^{-11}\,\text{m}
 $$
 
 [^energiaelettrica]: By convention, the electric potential energy of two charges of opposite sign is zero when they are infinitely far apart. As they are brought closer, the attraction between the charges releases energy, so the potential energy drops below zero and becomes more negative the closer the charges are. To separate them again, energy must be supplied from outside.
 
-[^costantek]: In the formula, $e = 1.602 \times 10^{-19}\,\text{C}$ is the charge of the electron and $\varepsilon_0 = 8.854 \times 10^{-12}\,\text{F/m}$ is the vacuum electric permittivity, measured in farads per meter. With these values, $k = 2.307 \times 10^{-28}\,\text{J\,m}$.
+[^costantek]: In the formula, $e \approx 1.602 \times 10^{-19}\,\text{C}$ is the charge of the electron and $\varepsilon_0 \approx 8.854 \times 10^{-12}\,\text{F/m}$ is the vacuum electric permittivity, measured in farads per meter. With these values, $k \approx 2.307 \times 10^{-28}\,\text{J\,m}$.
 
 This is the radius of the hydrogen atom in its ground state, known as the **Bohr radius**. To calculate the corresponding energy, note that the formula for the radius gives $\hbar^2/m_e = k\,r$. The kinetic energy term then simplifies as follows:
 
@@ -277,7 +277,7 @@ $$
 that is, at the Bohr radius, the kinetic energy is exactly half the potential energy ($-k/r$) in absolute value. The total energy is then:
 
 $$
-E = \frac{k}{2r} - \frac{k}{r} = -\frac{k}{2r} = -\frac{2.307 \times 10^{-28}\,\text{J\,m}}{2 \times 5.29 \times 10^{-11}\,\text{m}} = -2.18 \times 10^{-18}\,\text{J} \approx -13.6\,\text{eV}
+E = \frac{k}{2r} - \frac{k}{r} = -\frac{k}{2r} = -\frac{2.307 \times 10^{-28}\,\text{J\,m}}{2 \times 5.29 \times 10^{-11}\,\text{m}} \approx -2.18 \times 10^{-18}\,\text{J} \approx -13.6\,\text{eV}
 $$
 
 which is the energy of the **ground state**: tearing the electron away from the atom takes $13.6$ electronvolts[^ev]. Both values match the exact ones, obtained from the Schrödinger equation[^schrodinger]. Since the estimate of the momentum as $\hbar/r$ is valid only as an order of magnitude, equally reasonable estimates would give somewhat different values, but always of the same order. The argument therefore shows what matters: it is the uncertainty principle that prevents the electron from plunging into the nucleus, while the size of atoms depends on the trade-off between the kinetic energy imposed by uncertainty and the electric attraction of the nucleus, which settles the radius in the state of lowest energy.
@@ -288,25 +288,25 @@ which is the energy of the **ground state**: tearing the electron away from the 
 
 ### The natural linewidth of the Lyman-alpha line
 
-The Lyman-alpha line, at $121.57\,\text{nm}$ in the far ultraviolet, is emitted when the electron of the hydrogen atom drops from the second level to the ground state. The ground state is stable, so the width of the line depends only on the mean lifetime of the upper level, which is $\tau = 1.596 \times 10^{-9}\,\text{s}$[^nist]. The natural linewidth in frequency is:
+The Lyman-alpha line, at $121.57\,\text{nm}$ in the far ultraviolet, is emitted when the electron of the hydrogen atom drops from the second level to the ground state. The ground state is stable, so the width of the line depends only on the mean lifetime of the upper level, which is $\tau \approx 1.596 \times 10^{-9}\,\text{s}$[^nist]. The natural linewidth in frequency is:
 
 $$
-\Delta\nu = \frac{1}{2\pi\tau} = \frac{1}{2\pi \times 1.596 \times 10^{-9}\,\text{s}} = 9.97 \times 10^{7}\,\text{Hz}
+\Delta\nu = \frac{1}{2\pi\tau} = \frac{1}{2\pi \times 1.596 \times 10^{-9}\,\text{s}} \approx 9.972 \times 10^{7}\,\text{Hz}
 $$
 
 [^nist]: The mean lifetime is the reciprocal of the transition probability per unit time, which for this line is $6.2649 \times 10^{8}\,\text{s}^{-1}$ according to the spectroscopic data of NIST, the national metrology institute of the United States.
 
-that is, about a hundred megahertz. To convert it into wavelength, we start from the relation $\lambda = c/\nu$, where $c$ is the speed of light in a vacuum. Here the frequency of the line is $c/\lambda = 2.466 \times 10^{15}\,\text{Hz}$, about $25$ million times the natural linewidth. When the change in frequency is this small compared with the frequency itself, the **relative width** of the line, that is, its width divided by the central value, is the same in frequency and in wavelength: $\Delta\lambda/\lambda = \Delta\nu/\nu$. Multiplying both sides by $\lambda$ gives $\Delta\lambda = \lambda\,\Delta\nu/\nu$. From the relation $\lambda = c/\nu$ we then get $1/\nu = \lambda/c$ and, substituting, we obtain $\Delta\lambda = \lambda \times \Delta\nu \times \lambda/c = \lambda^2\,\Delta\nu/c$, that is:
+that is, about a hundred megahertz. To convert it into wavelength, we start from the relation $\lambda = c/\nu$, where $c$ is the speed of light in a vacuum. Here the frequency of the line is $c/\lambda \approx 2.466 \times 10^{15}\,\text{Hz}$, about $25$ million times the natural linewidth. When the change in frequency is this small compared with the frequency itself, the **relative width** of the line, that is, its width divided by the central value, is the same in frequency and in wavelength: $\Delta\lambda/\lambda = \Delta\nu/\nu$. Multiplying both sides by $\lambda$ gives $\Delta\lambda = \lambda\,\Delta\nu/\nu$. From the relation $\lambda = c/\nu$ we then get $1/\nu = \lambda/c$ and, substituting, we obtain $\Delta\lambda = \lambda \times \Delta\nu \times \lambda/c = \lambda^2\,\Delta\nu/c$, that is:
 
 $$
-\Delta\lambda = \frac{(1.2157 \times 10^{-7}\,\text{m})^2 \times 9.97 \times 10^{7}\,\text{Hz}}{2.998 \times 10^{8}\,\text{m/s}} = 4.92 \times 10^{-15}\,\text{m}
+\Delta\lambda = \frac{(1.2157 \times 10^{-7}\,\text{m})^2 \times 9.972 \times 10^{7}\,\text{Hz}}{2.998 \times 10^{8}\,\text{m/s}} \approx 4.92 \times 10^{-15}\,\text{m}
 $$
 
 or about five millionths of a nanometer. This is the minimum width the line can have, imposed by the uncertainty principle: the upper level exists on average for just $1.6$ nanoseconds and, by the energy-time relation, its energy cannot be defined any better than this. Comparing the two relative widths confirms that they are equal:
 
 $$
 \begin{aligned}
-\frac{\Delta\nu}{\nu} &= \frac{9.97 \times 10^{7}\,\text{Hz}}{2.466 \times 10^{15}\,\text{Hz}} \approx 4.04 \times 10^{-8} \\[6pt]
+\frac{\Delta\nu}{\nu} &= \frac{9.972 \times 10^{7}\,\text{Hz}}{2.466 \times 10^{15}\,\text{Hz}} \approx 4.04 \times 10^{-8} \\[6pt]
 \frac{\Delta\lambda}{\lambda} &= \frac{4.92 \times 10^{-15}\,\text{m}}{1.2157 \times 10^{-7}\,\text{m}} \approx 4.05 \times 10^{-8}
 \end{aligned}
 $$
@@ -314,7 +314,7 @@ $$
 The small difference in the last digit is due only to rounding. The range of energies corresponding to the width of the line is:
 
 $$
-\Gamma = \frac{\hbar}{\tau} = \frac{1.0546 \times 10^{-34}\,\text{J\,s}}{1.596 \times 10^{-9}\,\text{s}} = 6.61 \times 10^{-26}\,\text{J} \approx 4.1 \times 10^{-7}\,\text{eV}
+\Gamma = \frac{\hbar}{\tau} = \frac{1.0546 \times 10^{-34}\,\text{J\,s}}{1.596 \times 10^{-9}\,\text{s}} \approx 6.61 \times 10^{-26}\,\text{J} \approx 4.1 \times 10^{-7}\,\text{eV}
 $$
 
 about forty billionths of the energy of the photon emitted when the electron drops from the second level to the ground state, which is $10.2\,\text{eV}$. It is once again the same relative width found in frequency and in wavelength:
@@ -328,13 +328,13 @@ The reason is the relation $E = h\nu$: energy is proportional to frequency, so $
 The natural linewidth is tiny even compared with the other effects at work in a star. In a stellar atmosphere at $10{,}000\,\text{K}$, hydrogen atoms move in all directions, and the Doppler effect[^doppler] shifts the wavelength of each photon by a different amount. The full width at half maximum of a line broadened in this way depends on how the velocities of the atoms along the line of sight are distributed. These velocities follow a Gaussian, whose full width at half maximum is $v = \sqrt{8 \ln 2\; k_B T / m_H}$, where $k_B$ is the Boltzmann constant[^boltzmann], $m_H$ the mass of the hydrogen atom, and $\ln 2 \approx 0.693$ the natural logarithm of $2$, a factor that comes from calculating the width at half maximum:
 
 $$
-v = \sqrt{\frac{8 \times 0.693 \times 1.381 \times 10^{-23}\,\text{J/K} \times 10^{4}\,\text{K}}{1.674 \times 10^{-27}\,\text{kg}}} = 2.14 \times 10^{4}\,\text{m/s}
+v = \sqrt{\frac{8 \times 0.693 \times 1.381 \times 10^{-23}\,\text{J/K} \times 10^{4}\,\text{K}}{1.674 \times 10^{-27}\,\text{kg}}} \approx 2.139 \times 10^{4}\,\text{m/s}
 $$
 
 and is equal to:
 
 $$
-\Delta\lambda_D = \lambda\, \frac{v}{c} = 1.2157 \times 10^{-7}\,\text{m} \times \frac{2.14 \times 10^{4}\,\text{m/s}}{2.998 \times 10^{8}\,\text{m/s}} = 8.67 \times 10^{-12}\,\text{m}
+\Delta\lambda_D = \lambda\, \frac{v}{c} = 1.2157 \times 10^{-7}\,\text{m} \times \frac{2.139 \times 10^{4}\,\text{m/s}}{2.998 \times 10^{8}\,\text{m/s}} \approx 8.67 \times 10^{-12}\,\text{m}
 $$
 
 [^doppler]: The **Doppler effect** is the change in the wavelength of radiation caused by the motion of the source along the line of sight: the wavelength gets shorter if the source is approaching and longer if it is receding, in proportion to the ratio between the source's velocity and the speed of light.
@@ -344,7 +344,7 @@ $$
 Thermal motion broadens the line about $1{,}800$ times more than the uncertainty principle does. The velocity $v$ scales as the square root of the temperature, so the Doppler width also scales as $\sqrt{T}$: as the gas cools, the line narrows. To find the temperature at which the Doppler width drops to the natural linewidth, it is enough to multiply $10{,}000\,\text{K}$ by the square of the ratio between the two widths:
 
 $$
-T = 10{,}000\,\text{K} \times \left(\frac{4.92 \times 10^{-15}\,\text{m}}{8.67 \times 10^{-12}\,\text{m}}\right)^2 = 3.2 \times 10^{-3}\,\text{K}
+T = 10{,}000\,\text{K} \times \left(\frac{4.92 \times 10^{-15}\,\text{m}}{8.67 \times 10^{-12}\,\text{m}}\right)^2 \approx 3.2 \times 10^{-3}\,\text{K}
 $$
 
 that is, about three thousandths of a kelvin, a temperature far lower than that of any astronomical object, reachable only in the laboratory. The natural linewidth, on the other hand, does not depend on temperature: it is the fundamental lower limit on the width of every spectral line.
