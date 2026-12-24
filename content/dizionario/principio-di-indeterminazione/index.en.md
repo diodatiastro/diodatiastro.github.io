@@ -235,7 +235,7 @@ $$
 The closer the electron gets to the proton, the more tightly it is bound to it: its electric potential energy, equal to $-k/r$[^energiaelettrica], becomes ever more negative, that is, ever larger in absolute value. At the same time, however, the electron's kinetic energy grows. The total energy, the sum of the two, is a function of the radius $r$, that is, it changes as $r$ changes, and for this reason it is written $E(r)$:
 
 $$
-E(r) = \underbrace{\frac{\hbar^2}{2 m_e r^2}}_{\text{kinetic energy}} + \underbrace{\left(-\frac{k}{r}\right)}_{\text{potential energy}}
+E(r) \approx \underbrace{\frac{\hbar^2}{2 m_e r^2}}_{\text{kinetic energy}} + \underbrace{\left(-\frac{k}{r}\right)}_{\text{potential energy}}
 $$
 
 where $k = e^2/4\pi\varepsilon_0$ is a constant that sums up the strength of the electric force between electron and proton[^costantek]. The first term grows rapidly as $r$ decreases; the second grows more slowly in absolute value. Far from the proton the potential energy dominates and, as the electron approaches, the total energy goes down. Close to the proton, by contrast, the kinetic energy dominates and, if the electron moves even closer, the total energy rises again. Between these two situations there is a radius at which the energy is at a minimum, as the left panel of the next figure shows. A physical system tends to settle into its lowest-energy state, and it is this tendency, together with the effects of uncertainty, that sets the radius and, therefore, the size of the atom.

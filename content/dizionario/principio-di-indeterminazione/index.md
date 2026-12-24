@@ -234,7 +234,7 @@ $$
 Più l'elettrone si avvicina al protone, più è legato a esso da un'energia elettrica sempre maggiore, che vale $-k/r$[^energiaelettrica] e si esprime con numeri negativi sempre più grandi in valore assoluto. Al tempo stesso, però, cresce l'energia cinetica dell'elettrone. L'energia totale, somma delle due, è una funzione del raggio $r$, cioè cambia al variare di $r$, e per questo si indica con $E(r)$:
 
 $$
-E(r) = \underbrace{\frac{\hbar^2}{2 m_e r^2}}_{\text{energia cinetica}} + \underbrace{\left(-\frac{k}{r}\right)}_{\text{energia elettrica}}
+E(r) \approx \underbrace{\frac{\hbar^2}{2 m_e r^2}}_{\text{energia cinetica}} + \underbrace{\left(-\frac{k}{r}\right)}_{\text{energia elettrica}}
 $$
 
 dove $k = e^2/4\pi\varepsilon_0$ è una costante che riassume l'intensità della forza elettrica fra elettrone e protone[^costantek]. Il primo termine cresce rapidamente quando $r$ diminuisce, il secondo cresce più lentamente in valore assoluto. Lontano dal protone prevale l'energia elettrica e, quando l'elettrone si avvicina, l'energia totale scende. Vicino al protone prevale invece l'energia cinetica e, se l'elettrone si avvicina ancora, l'energia totale torna a salire. Fra queste due situazioni esiste un raggio per cui l'energia è minima, come mostra il pannello di sinistra della figura seguente. Un sistema fisico tende a portarsi proprio nello stato di minore energia ed è questa tendenza, insieme agli effetti dell'indeterminazione, a fissare il raggio e, perciò, le dimensioni dell'atomo.
